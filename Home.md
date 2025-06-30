@@ -31,4 +31,4 @@ scripts
 
 After running the scripts, a folder called "output" will be created automatically. This will contain the output for the scripts. 
 
-Depending on whether you choose the freight path or the travel path, more input will be needed. 
+No matter what you're doing, the MHN will be needed, but depending on whether you choose the freight path or the travel path, more input will be needed. 
