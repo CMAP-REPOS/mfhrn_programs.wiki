@@ -1,6 +1,6 @@
 If you don't know anything about the MHN, check out the [MHN Wiki Page](http://wiki.cmap.local/mediawiki/index.php/MHN). It's an excellent source to get started. 
 
-Now, if you do know about the MHN, I will be elaborating a little bit about the network (hwynet) and the projects (hwyproj_coding). 
+Now, if you do know about the MHN, I will be elaborating a little bit about the highway network (hwynet) and the projects (hwyproj_coding). 
 
 ### Network 
 
@@ -14,9 +14,11 @@ The undirected representation of that same graph is shown at the right of the fi
 
 **NOTE: The undirected version of the graph should NOT be a multigraph. That means we can't have an edge 1->2 with a directions flag of 1 and an edge 2->1 with a directions flag of 1; that would mess things up. That edge should instead be saved as edge 1->2 OR 2->1 with a directions flag of 2 or 3. A Jupyter notebook analysis.ipynb has been created in the analysis folder to look for this situation in the highway network. If that situation exists, an override file will be necessary.** 
 
-### Action Codes
+### Projects
 
-All highway links of the past, present, and future are saved in hwy_net. Each link is either in the state of 0 (a skeleton link) or 1 (a regular link). The traditional definition for skeleton links is that skeleton links "represent future roadway improvements" (according to the MHN wiki), but I will imagine skeleton links as being any link which does not currently exist. With my expanded definition, we can represent the action codes as this: 
+All highway links of the past, present, and future are saved in hwy_net. Each link is either in the state of 0 (a skeleton link) or 1 (a regular link). The traditional definition for skeleton links is that skeleton links "represent future roadway improvements" (according to the MHN wiki), but I will imagine skeleton links as being any link which does not currently exist. 
+
+The projects consist of an action code being applied to a link. With my expanded definition of a skeleton link, we can represent the action codes as this: 
 
 ![A graphic describing the project action codes](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/action_codes.jpg)
 
