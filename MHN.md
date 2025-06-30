@@ -12,7 +12,7 @@ A directed graph is shown at the left of the figure. ANODE indicates the source 
 
 The undirected representation of that same graph is shown at the right of the figure. ANODE still indicates the source node, and BNODE still indicates the target node, but there is now a "DIRECTIONS" flag. The flag of 1 means it's one way from source to target, and the flag of 2 means it's both ways. The MHN links (hwynet_arc) basically follow this scheme, but with an additional flag of 3 which means that it's both ways but that some attribute differs between the directions (ex. a road with 3 lanes one way and 2 lanes the other). 
 
-**NOTE: Occasionally in the MHN, there will be two links that have the same two endpoint nodes, and instead of coding it as 1 link with direction flag 2 or 3, it will be coded as 2 links each with direction flag 1, ex. US 41 / LAKE SHORE DR is separated into NB and SB arcs. Doing it like this causes the underlying undirected graph to be a multigraph. A Jupyter notebook analysis.ipynb has been created in the analysis folder to look for this situation in the highway network. It isn't necessarily a cause for concern, but it should be minded.** 
+**NOTE: Occasionally in the MHN, there will be two links that have the same two endpoint nodes, and instead of coding it as 1 link with direction flag 2 or 3, it will be coded as 2 links each with direction flag 1, ex. US 41 / LAKE SHORE DR is separated into NB and SB arcs. Doing it like this causes the underlying undirected graph to be a multigraph. It isn't necessarily a cause for concern, but it should be minded.** 
 
 ### Projects
 
@@ -29,17 +29,18 @@ The projects consist of an action code being applied to a link. With my expanded
 
 If you think about the action codes like this, being applied to a number of links, then the **total number of links does not change**. Each link is either in a state of 0 or 1, and only the state changes. 
 
-Action Code 2 is special, because two things are happening. In the diagram above, links B and C have Code 2 applied to them; this means that they go from skeleton to regular links, but they get their attributes from link A. However, link A goes from a regular link to a skeleton link, and this means that A has Code 3 applied to it. 
+Action code 2 is special, because two things are happening. In the diagram above, links B and C have action code 2 applied to them; this means that they go from skeleton to regular links, but they get their attributes from link A. However, link A goes from a regular link to a skeleton link, and this means that A has action code 3 applied to it. 
 
-In the project table, only regular links (ABB ending with 1) are allowed to have Codes 1 and 3 applied to them; conversely, Codes 1 and 3 are only allowed to be applied to regular links. Only skeleton links (ABB ending with 0) are allowed to have Codes 2 and 4 applied to them; conversely, Codes 2 and 4 are only allowed to be applied to skeleton links. 
+In the project table, only regular links (ABB ending with 1) are allowed to have action codes 1 and 3 applied to them; conversely, action codes 1 and 3 are only allowed to be applied to regular links. Only skeleton links (ABB ending with 0) are allowed to have action codes 2 and 4 applied to them; conversely, action codes 2 and 4 are only allowed to be applied to skeleton links. 
 
 Now that we understand the rules and restrictions, let's consider special situations. 
 
-- If a skeleton link is replacing a regular link, then that regular link MUST be deleted along with it.
-- If a skeleton link has action code 2 applied to it, then it MUST have a regular link that it gets its attributes from. That means the regular link it replaces cannot have been deleted in a previous year. 
 - Any link should only be replaced once.
 - Any link should only be deleted once. 
+- If a skeleton link is replacing a regular link, then that regular link MUST be deleted along with it.
+- If a skeleton link has action code 2 applied to it, then it MUST have a regular link that it gets its attributes from. That means the regular link it replaces cannot have been deleted (code 3) in a previous year. 
+- If a skeleton link has action code 2 applied to it, then it should not already exist. That means the skeleton link cannot have been added (code 4) in a previous year. 
 - Since action code 2 does not allow attribute changes, action code 1 would be applied to the regular link first, ex. if you're adding a new lane AND creating a new intersection. 
 - Since action code 1 cannot be applied to skeleton links, skeleton links are updated with action code 4. For example, if you are adding a new lane in year 2027, and then changing the mode in 2030, you'd have to code both of these actions as 4. However, once the new lane is added in 2027, it's no longer a skeleton link, which means that changing the mode in 2030 should be coded as 1 instead. 
 
-Changes which only apply to a certain time of day (TOD) will be considered later. 
+Changes which only apply to a certain time of day (TOD) will be considered separately. 
