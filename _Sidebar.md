@@ -1,7 +1,7 @@
 - [[Home]]
-- Paths
+- [[Paths]]
   - [[Freight]]
   - [[Travel]]
-- Input
+- [[Input]]
   - [[MHN]]
 - [[References]] 
