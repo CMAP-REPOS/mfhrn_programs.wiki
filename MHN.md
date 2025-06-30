@@ -32,3 +32,6 @@ Action Code 2 is special, because two things are happening. In the diagram above
 In the project table, only regular links (ABB ending with 1) are allowed to have Codes 1 and 3 applied to them; conversely, Codes 1 and 3 are only allowed to be applied to regular links. Only skeleton links (ABB ending with 0) are allowed to have Codes 2 and 4 applied to them; conversely, Codes 2 and 4 are only allowed to be applied to skeleton links. 
 
 Now that we understand the rules and restrictions, let's consider special situations. 
+
+- If a skeleton link is replacing a regular link, then that regular link MUST be deleted along with it.
+- If a skeleton link has action code 2 applied to it, then it MUST have a regular link that it gets its attributes from. That means the regular link it replaces cannot have been deleted in a previous year. 
