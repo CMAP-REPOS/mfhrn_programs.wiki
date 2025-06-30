@@ -37,7 +37,7 @@ Now that we understand the rules and restrictions, let's consider special situat
 
 <details> 
 <summary>The project table will be checked for these things in the code.</summary>
-
+<br>
 <ul>
 <li>Any link should only be replaced once.</li>
 <li>Any link should only be deleted once. </li>
