@@ -18,7 +18,7 @@ The undirected representation of that same graph is shown at the right of the fi
 
 All highway links of the past, present, and future are saved in hwy_net. Each link is either in the state of 0 (a skeleton link) or 1 (a regular link). The traditional definition for skeleton links is that skeleton links "represent future roadway improvements" (according to the MHN wiki), but I will imagine skeleton links as being any link which does not currently exist. 
 
-The projects consist of an action code being applied to a link. With my expanded definition of a skeleton link, we can represent the action codes as this: 
+The projects consist of an action code being applied to a link and the project table is well maintained as long as the project hasn't been discontinued (completion year 9999). With my expanded definition of a skeleton link, we can represent the action codes as this: 
 
 ![A graphic describing the project action codes](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/action_codes.jpg)
 
