@@ -16,7 +16,7 @@ input
 |-- MHN.gdb (not provided!) 
 scripts 
 `-- 1_MHN 
-    `-- modules 
+    `-- MHN_modules 
 `-- 2_Freight 
 `-- 3_Travel
 ```
@@ -25,5 +25,7 @@ scripts
 - **images** - this folder contains images which are shown in the README.md and the wiki.
 - **input** - this folder contains data which the programs use as input. You MUST put your clean, up-to-date copy of the MHN into the input folder, and you name it "MHN.gdb." 
 - **scripts** - this folder contains scripts for running the programs. 
-  - 1_MHN- this contains files for processing the MHN. It's a fairly direct translation of Noel Peterson's GitHub repository mhn_programs, except the parts which process rail. 
+  - **1_MHN** - this contains scripts for processing the MHN. It's a fairly direct translation of Noel Peterson's GitHub repository mhn_programs, except the parts which process rail are not done here (as the MRN is not involved in this step of the process). This contains a subdirectory MHN_modules which contains Python classes/functions for processing the MHN. 
+  - **2_Freight** - this contains scripts for outputting files for the freight model. The scripts here will depend on output from running the scripts in 1_MHN. For more information, go the [[Freight]] page. 
+  - **3_Travel** - this contains scripts for outputting files for the travel model. The scripts here will depend on output from running the scripts in 1_MHN. For more information, go to the [[Travel]] page. 
  
