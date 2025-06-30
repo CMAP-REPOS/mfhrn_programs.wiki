@@ -7,7 +7,7 @@ Welcome to the mfhrn_programs wiki!
 I personally use the environment arcgispro-py3 which comes installed with ArcGIS. 
 
 ### File Structure 
-'''
+```
 analysis
 images
 input 
@@ -16,5 +16,5 @@ scripts
     `-- modules 
 `-- 2_Freight 
 `-- 3_Travel
-'''
+```
 
