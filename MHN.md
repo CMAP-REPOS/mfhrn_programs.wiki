@@ -33,6 +33,8 @@ Action code 2 is special, because two things are happening. In the diagram above
 
 In the project table, only regular links (ABB ending with 1) are allowed to have action codes 1 and 3 applied to them; conversely, action codes 1 and 3 are only allowed to be applied to regular links. Only skeleton links (ABB ending with 0) are allowed to have action codes 2 and 4 applied to them; conversely, action codes 2 and 4 are only allowed to be applied to skeleton links. 
 
+Because of that, since action code 2 does not allow attribute changes, if you're doing something like adding a new lane AND creating an intersection, then action code 1 would be applied to the regular link first to modify it before it's replaced. Also, since action code 1 cannot be applied to skeleton links, skeleton links are updated with action code 4. For example, if you are adding a new lane in year 2027, and then changing the mode in 2030, you'd have to code both of these actions as 4. However, once the new lane is added in 2027, it's no longer a skeleton link, which means that changing the mode in 2030 should be coded as 1 instead.
+
 Now that we understand the rules and restrictions, let's consider special situations. 
 
 <details> 
@@ -44,8 +46,6 @@ Now that we understand the rules and restrictions, let's consider special situat
 <li>If a skeleton link is replacing a regular link, then that regular link MUST be deleted along with it.</li>
 <li>If a skeleton link has action code 2 applied to it, then it MUST have a regular link that it gets its attributes from. That means the regular link it replaces cannot have been deleted (code 3) in a previous year. </li>
 <li>If a skeleton link has action code 2 applied to it, then it should not already exist. That means the skeleton link cannot have been added (code 4) in a previous year. </li>
-<li>Since action code 2 does not allow attribute changes, action code 1 would be applied to the regular link first, ex. if you're adding a new lane AND creating a new intersection. </li>
-<li>Since action code 1 cannot be applied to skeleton links, skeleton links are updated with action code 4. For example, if you are adding a new lane in year 2027, and then changing the mode in 2030, you'd have to code both of these actions as 4. However, once the new lane is added in 2027, it's no longer a skeleton link, which means that changing the mode in 2030 should be coded as 1 instead. </li>
 </ul>
 </details>
 
