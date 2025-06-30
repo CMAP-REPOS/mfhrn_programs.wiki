@@ -25,4 +25,10 @@ All highway links of the past, present, and future are saved in hwy_net. Each li
 - **Action Code 3: Delete** - a regular link becomes a skeleton link. 
 - **Action Code 4: Add** - a skeleton link becomes a regular link. 
 
-If you think about the action codes like this, being applied to a certain number of links, then the **total number of links will not change**. Each link is either in a state of 0 or 1, and only the state changes. 
+If you think about the action codes like this, being applied to a number of links, then the **total number of links does not change**. Each link is either in a state of 0 or 1, and only the state changes. 
+
+Action Code 2 is special, because two things are happening. In the diagram above, links B and C have Code 2 applied to them; this means that they go from skeleton to regular links, but they get their attributes from link A. However, link A goes from a regular link to a skeleton link, and this means that A has Code 3 applied to it. 
+
+In the project table, only regular links (ABB ending with 1) are allowed to have Codes 1 and 3 applied to them; conversely, Codes 1 and 3 are only allowed to be applied to regular links. Only skeleton links (ABB ending with 0) are allowed to have Codes 2 and 4 applied to them; conversely, Codes 2 and 4 are only allowed to be applied to skeleton links. 
+
+Now that we understand the rules and restrictions, let's consider special situations. 
