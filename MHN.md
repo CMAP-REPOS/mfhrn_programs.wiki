@@ -29,7 +29,7 @@ The projects consist of an action code being applied to a link and the project t
 
 If you think about the action codes like this, being applied to a number of links, then the **total number of links does not change**. Each link is either in a state of 0 or 1, and only the state changes. 
 
-Action code 2 is special, because two things are happening. In the diagram above, links B and C have action code 2 applied to them; this means that they go from skeleton to regular links, but they get their attributes from link A. However, link A goes from a regular link to a skeleton link, and this means that A has action code 3 applied to it. 
+Action code 2 is special, because two things are happening. In the diagram above, links B and C have action code 2 applied to them; this means that they go from skeleton to regular links, but they get their attributes from link A. However, link A has action code 3 applied to it, since it goes from a regular link to a skeleton link. 
 
 In the project table, only regular links (ABB ending with 1) are allowed to have action codes 1 and 3 applied to them; conversely, action codes 1 and 3 are only allowed to be applied to regular links. Only skeleton links (ABB ending with 0) are allowed to have action codes 2 and 4 applied to them; conversely, action codes 2 and 4 are only allowed to be applied to skeleton links. 
 
