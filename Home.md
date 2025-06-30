@@ -25,7 +25,7 @@ scripts
 
 - **analysis** - this folder contains Jupyter notebooks or R scripts for doing analysis on the datasets. It's not actively involved in running the program. 
 - **images** - this folder contains images which are shown in the README.md and the wiki.
-- **input** - this folder contains data which the programs use as input. You MUST put your clean, up-to-date copy of the MHN into the input folder, and you name it "MHN.gdb." 
+- **input** - this folder contains data which the programs use as input. You MUST put your clean, up-to-date copy of the MHN into the input folder, and name it "MHN.gdb." 
 - **scripts** - this folder contains scripts for running the programs. 
   - **1_MHN** - this contains scripts for processing the MHN. It's a fairly direct translation of Noel Peterson's GitHub repository [mhn_programs](https://github.com/CMAP-REPOS/mhn_programs), except generating transit files is not done here (as the MRN is not involved in this step of the process).
   - **2_MFN_Freight** - this contains scripts for processing the MFN and outputting files for the freight model. The scripts here will depend on output from running the scripts in 1_MHN. For more information, go the [[Freight]] page. 
