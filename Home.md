@@ -12,6 +12,7 @@ I personally use the environment arcgispro-py3 which comes installed with ArcGIS
 analysis
 images
 input 
+|-- MHN.gdb (not provided!) 
 scripts 
 `-- 1_MHN 
     `-- modules 
