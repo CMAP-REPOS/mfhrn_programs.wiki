@@ -39,3 +39,5 @@ Now that we understand the rules and restrictions, let's consider special situat
 - If a skeleton link has action code 2 applied to it, then it MUST have a regular link that it gets its attributes from. That means the regular link it replaces cannot have been deleted in a previous year. 
 - Since action code 2 does not allow attribute changes, action code 1 would be applied to the regular link first, ex. if you're adding an intersection AND a new lane. 
 - Since action code 1 cannot be applied to skeleton links, skeleton links are updated with action code 4. For example, if you are adding a new lane in year 2027, and then changing the mode in 2030, you'd have to code both of these actions as 4. However, once the new lane is added in 2027, it's no longer a skeleton link, which means that changing the mode in 2030 should be coded as 1 instead. 
+
+Changes which only apply to a certain time of day (TOD) will be considered later. 
