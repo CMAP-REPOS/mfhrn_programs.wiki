@@ -1,7 +1,7 @@
 ### [[Home]]
 
 ### Paths
-- [[Freight]]
-- [[Travel]]
+[[Freight]]
+[[Travel]]
 
 ### [[References]] 
