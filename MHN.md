@@ -8,7 +8,11 @@ The concept of the ArcGIS network is taken from graph theory. A graph consists o
 
 ![A directed graph and its undirected representation](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/graph_example.png)
 
-A directed graph is shown at the left of the figure. A_NODE represents 
+A directed graph is shown at the left of the figure. ANODE represents the source node, and BNODE represents the target node. The table below is the edge representation of this graph. You can see that both edges 1 -> 2 and 2 -> 1 are stored. 
+
+The undirected version of that graph is shown at the right of the figure. ANODE still represents the source node, and BNODE still represents the target node, but there is now a "DIRECTIONS" flag. The flag of 1 means it's one way from source -> target, and the flag of 2 means it's both ways. The MHN links (hwynet_arc) basically follow this scheme, but with an additional flag of 3 which means that it's both ways but that some attribute differs between the directions (ex. a road with 3 lanes one way and 2 lanes the other). 
+
+
 
 
 
