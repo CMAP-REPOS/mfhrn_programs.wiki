@@ -12,7 +12,7 @@ A directed graph is shown at the left of the figure. ANODE indicates the source 
 
 The undirected representation of that same graph is shown at the right of the figure. ANODE still indicates the source node, and BNODE still indicates the target node, but there is now a "DIRECTIONS" flag. The flag of 1 means it's one way from source to target, and the flag of 2 means it's both ways. The MHN links (hwynet_arc) basically follow this scheme, but with an additional flag of 3 which means that it's both ways but that some attribute differs between the directions (ex. a road with 3 lanes one way and 2 lanes the other). 
 
-**NOTE: The undirected version of the graph should NOT be a multigraph. That means we can't have an edge 1->2 with a directions flag of 1 and an edge 2->1 with a directions flag of 1; that would mess things up. That edge should instead be saved as edge 1->2 OR 2->1 with a directions flag of 2 or 3. A Jupyter notebook has been created to look for this situation in the highway network. If that situation exists, an override file will be necessary.** 
+**NOTE: The undirected version of the graph should NOT be a multigraph. That means we can't have an edge 1->2 with a directions flag of 1 and an edge 2->1 with a directions flag of 1; that would mess things up. That edge should instead be saved as edge 1->2 OR 2->1 with a directions flag of 2 or 3. A Jupyter notebook analysis.ipynb has been created in the analysis folder to look for this situation in the highway network. If that situation exists, an override file will be necessary.** 
 
 ### Action Codes
 
