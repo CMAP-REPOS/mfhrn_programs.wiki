@@ -8,6 +8,7 @@ The concept of the ArcGIS network is taken from graph theory. A graph consists o
 
 ![A directed graph and its undirected representation](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/graph_examples.png)
 
+A directed graph is shown at the left of the figure. A_NODE represents 
 
 
 
