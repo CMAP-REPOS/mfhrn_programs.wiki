@@ -25,3 +25,4 @@ All highway links of the past, present, and future are saved in hwy_net. Each li
 - **Action Code 3: Delete** - a regular link becomes a skeleton link. 
 - **Action Code 4: Add** - a skeleton link becomes a regular link. 
 
+If you think about the action codes like this, being applied to a certain number of links, then the **total number of links will not change**. Each link is either in a state of 0 or 1, and only the state changes. 
