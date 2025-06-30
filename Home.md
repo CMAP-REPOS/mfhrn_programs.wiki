@@ -28,4 +28,7 @@ scripts
   - **1_MHN** - this contains scripts for processing the MHN. It's a fairly direct translation of Noel Peterson's GitHub repository mhn_programs, except the parts which process rail are not done here (as the MRN is not involved in this step of the process). This contains a subdirectory MHN_modules which contains Python classes/functions for processing the MHN. 
   - **2_Freight** - this contains scripts for outputting files for the freight model. The scripts here will depend on output from running the scripts in 1_MHN. For more information, go the [[Freight]] page. 
   - **3_Travel** - this contains scripts for outputting files for the travel model. The scripts here will depend on output from running the scripts in 1_MHN. For more information, go to the [[Travel]] page. 
- 
+
+After running the scripts, a folder called "output" will be created automatically. This will contain the output for the scripts. 
+
+Depending on whether you choose the freight path or the travel path, more input will be needed. 
