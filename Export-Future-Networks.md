@@ -4,6 +4,6 @@ This utility is a combination of the [Export Future Network](https://github.com/
 
 The idea behind this utility is that you can generate as many future networks as you want. If you just want 2020, you can just put 2020 in the years csv. If you want 2020 and 2025, then you can put both in the years csv. And so on. 
 
-The way it generates a future network is to update the base year to another year. When that happens, both the highway links and the project table will be affected. Say you update to 2020's highway network. Then of course, if you apply another year of changes to it, then you will have 2021's highway network! The idea behind this is that every year's highway network builds off of the previous year's highway network.
+The way it generates a future network is to update the base year to another year. When that happens, both the highway links and the project table will be affected. Say you update to 2020's highway network. Then of course, if you apply another year of changes to it, then you will have 2021's highway network! The first idea behind this utility is that every year's highway network builds off of the previous year's highway network.
 
-The other idea is to think of project changes arithmetically. This idea is talked about more in [[go_forward_one_year(current_year)]]. If you really want to know how this works (like if you want to check the logic for QC), make sure you understand that method. 
+The second idea is to think of project changes arithmetically. This idea is talked about more in [[go_forward_one_year(current_year)]]. If you really want to know how this works (like if you want to check the logic for QC), make sure you understand that method. 
