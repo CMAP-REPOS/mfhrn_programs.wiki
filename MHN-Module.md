@@ -11,8 +11,9 @@ So like if you make an MasterHighwayNetwork object called MHN, `MHN.in_GDB` will
 
 ### Methods
 
-- [[generate_base_year]]
-- [[go_forward_one_year]]
+- generate_base_year(): makes a copy of the GDB in the output directory with the relationship classes removed. 
+- [[clean_base_project_table()]]
+- [[go_forward_one_year()]]
 
 (move this eventually) 
 
