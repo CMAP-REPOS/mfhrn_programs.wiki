@@ -1,4 +1,4 @@
-This file contains the MasterHighwayNetwork class, which describes the attributes and methods of the MasterHighwayNetwork object. 
+The MHN module refers to MHN.py. This file contains the MasterHighwayNetwork class, which describes the attributes and methods of the MasterHighwayNetwork object. 
 
 ### Attributes
 
@@ -11,7 +11,9 @@ So like if you make an MasterHighwayNetwork object called MHN, `MHN.in_GDB` will
 
 ### Methods
 
-- [[generate base year]]
+- [[generate_base_year]]
+- [[go_forward_one_year]]
+
 (move this eventually) 
 
 Now that we understand the rules and restrictions, let's consider special situations. 
