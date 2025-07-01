@@ -1,4 +1,4 @@
-This page describes u_export_future_networks.py, a utility to export future networks. To use this utility, run 
+This page describes u_export_future_networks.py, a utility to export future highway networks. To use this utility, run 
 
 `[path-to-utility] (version)` in the command line where version is specified as either "draft" or "final." If you specify draft, the output will contain some helper notes and descriptions describing what was modified, and skeleton links are left in. 
 
