@@ -7,7 +7,7 @@ Some of the attributes include the following:
 - **in_GDB**: a path to MHN.gdb 
 - **hwyproj_df**: a dataframe containing a table of the highway projects merged with their completion years. 
 
-So like if you make an MasterHighwayNetwork object called MHN, MHN.in_GDB will give you a path to the MHN gdb and MHN.hwyproj_df will give you the project dataframe. These attributes are really just for ease of access and I won't list all of them. 
+So like if you make an MasterHighwayNetwork object called MHN, `MHN.in_GDB` will give you a path to the MHN gdb and `MHN.hwyproj_df` will give you the project dataframe. These attributes are really just for ease of access and I won't list all of them. 
 
 ### Methods
 
