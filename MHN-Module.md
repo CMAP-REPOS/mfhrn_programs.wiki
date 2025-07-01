@@ -1,5 +1,11 @@
 This file contains the MHN class, which describes the attributes and methods of the MHN object. 
 
+### Attributes
+
+
+### Methods
+
+[[generate base year]]
 (move this eventually) 
 
 Now that we understand the rules and restrictions, let's consider special situations. 
