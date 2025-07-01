@@ -1,4 +1,4 @@
-This file contains the MHN class, which describes the attributes and methods of the MHN object. 
+This file contains the MasterHighwayNetwork class, which describes the attributes and methods of the MasterHighwayNetwork object. 
 
 ### Attributes
 
@@ -7,9 +7,11 @@ Some of the attributes include the following:
 - **in_GDB**: a path to MHN.gdb 
 - **hwyproj_df**: a dataframe containing a table of the highway projects merged with their completion years. 
 
+So like if you make an MasterHighwayNetwork object called MHN, MHN.in_GDB will give you a path to the MHN gdb and MHN.hwyproj_df will give you the project dataframe. These attributes are really just for ease of access and I won't list all of them. 
+
 ### Methods
 
-[[generate base year]]
+- [[generate base year]]
 (move this eventually) 
 
 Now that we understand the rules and restrictions, let's consider special situations. 
