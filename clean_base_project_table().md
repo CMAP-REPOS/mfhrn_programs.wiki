@@ -8,6 +8,17 @@ With this method, the integrity of the project table will be checked. There are 
 | 1-2 | 2           | 5     | 0-2     | 2020            |
 | 0-2 | 3           | 5     |         | 2020            |
 
+This is a simplified version of the project table (REP_ABB is shorthand REP_ANODE + REP_BNODE). You can see that since 0-2 is being replaced by 0-1 and 1-2 in TIPID 5 which is being completed in 2020, then 0-2 HAS to be deleted along with it. 
+
+When I did my initial analysis, 165/168 (98%) of the data were like this. However, the other 3 (2%) were like this:
+
+| ABB | ACTION_CODE | TIPID | REP_ABB | COMPLETION_YEAR |
+|-----|-------------|-------|---------|-----------------|
+| 0-1 | 2           | 5     | 0-2     | 2020            |
+| 1-2 | 2           | 5     | 0-2     | 2020            |
+
+There was no corresponding deletion. In this method I therefore add that deletion row if it isn't there, and note it in the output file base_project_table_notes.txt. This is really something that should be caught when highway projects are imported, because it is either a mistake or indicates that action code 4 would have been more appropriate. 
+
 2. If a skeleton link has action code 2 applied to it, then it should not already exist. That means the skeleton link cannot have been added (code 4) in a previous year.
 
-Changes which only apply to a certain time of day (TOD) will be considered separately. 
+3. Changes which only apply to a certain time of day (TOD) will be considered separately. 
