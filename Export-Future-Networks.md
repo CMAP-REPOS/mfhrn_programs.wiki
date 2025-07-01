@@ -24,6 +24,6 @@ $$base + action1 + action2 = base + 4 + 1$$
 
 In 2020's highway link coding, it's now $base + action1$. So in the project table, we can do 
 
-$base + action1 + action2 - (base + action1) = action2$
+$$base + action1 + action2 - (base + action1) = action2$$
 
 Thus, now action code 4 being applied to a skeleton link, becomes action code 1 being applied to a regular link. 
