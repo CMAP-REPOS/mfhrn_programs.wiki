@@ -1,5 +1,6 @@
 With this method, the integrity of the project table will be checked. There are 4 rules at this stage: 
 
+1. **If a skeleton link is replacing a regular link, that regular link must exist first.**
 2. **If a skeleton link is replacing a regular link, then that regular link MUST be deleted along with it.** 
 
 For example: 
