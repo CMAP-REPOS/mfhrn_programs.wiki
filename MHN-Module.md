@@ -2,6 +2,10 @@ This file contains the MHN class, which describes the attributes and methods of 
 
 ### Attributes
 
+Some of the attributes include the following:
+
+- **in_GDB**: a path to MHN.gdb 
+- **hwyproj_df**: a dataframe containing a table of the highway projects merged with their completion years. 
 
 ### Methods
 
