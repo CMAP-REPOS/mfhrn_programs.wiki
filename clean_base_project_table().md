@@ -10,7 +10,7 @@ With this method, the integrity of the project table will be checked. There are 
 
 This is a simplified version of the project table (REP_ABB is shorthand REP_ANODE + REP_BNODE). You can see that since 0-2 is being replaced by 0-1 and 1-2 in TIPID 5 which is being completed in 2020, then 0-2 HAS to be deleted along with it. 
 
-When I did my initial analysis, 165/168 (98%) of the data were like this. However, the other 3 (2%) were like this:
+When I did my initial analysis, 165/168 (98%) of the data were like that. However, the other 3 (2%) were like this:
 
 | ABB | ACTION_CODE | TIPID | REP_ABB | COMPLETION_YEAR |
 |-----|-------------|-------|---------|-----------------|
