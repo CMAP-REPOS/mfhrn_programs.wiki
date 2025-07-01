@@ -16,6 +16,7 @@ The concept of this repository is that it's an all-in-one place where you can do
 analysis
 images
 input 
+|-- years.csv
 |-- MHN.gdb (not provided!) 
 scripts 
 `-- 1_MHN 
