@@ -1,4 +1,4 @@
-The MHN module refers to MHN.py. This file contains the MasterHighwayNetwork class, which describes the attributes and methods of the MasterHighwayNetwork object. 
+The MHN module refers to MHN.py. This file contains the MasterHighwayNetwork class, which describes the attributes and methods for a MasterHighwayNetwork object. 
 
 ### Attributes
 
