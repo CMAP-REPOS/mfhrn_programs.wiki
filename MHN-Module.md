@@ -12,5 +12,5 @@ So like if you make an MasterHighwayNetwork object called MHN, `MHN.in_GDB` will
 ### Methods
 
 - generate_base_year(): makes a copy of the GDB in the output directory with the relationships removed. 
-- [[clean_base_project_table()]]: gets the base project table in a good shape. See the page for more information. 
-- [[go_forward_one_year()]]: moves the base year up one year. See the page for more information. 
+- [[clean_base_project_table()]]: gets the base project table in a good shape. See the method page for more information. 
+- [[go_forward_one_year()]]: moves the base year up one year. See the method page for more information. 
