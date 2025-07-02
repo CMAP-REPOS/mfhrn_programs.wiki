@@ -7,6 +7,6 @@
   - [[MHN]]
 - [[Scripts]]
   - [[1_MHN]]
-    - [[MHN Module]]
+    - [[HN Module]]
     - [[Export Future Networks]]
 - [[References]] 
