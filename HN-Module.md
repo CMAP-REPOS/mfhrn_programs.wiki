@@ -1,4 +1,4 @@
-The MHN module refers to a_MHN.py. This file contains the MasterHighwayNetwork class, which describes the attributes and methods for a MasterHighwayNetwork object. 
+The HN module refers to a1_HN.py. This file contains the HighwayNetwork class, which describes the attributes and methods for a HighwayNetwork object. 
 
 ### Attributes
 
@@ -7,7 +7,7 @@ Some of the attributes include the following:
 - **in_GDB**: a path to MHN.gdb 
 - **hwyproj_df**: a dataframe containing a table of the highway projects merged with their completion years. 
 
-So like if you make an MasterHighwayNetwork object called MHN, `MHN.in_GDB` will give you the path to the MHN gdb and `MHN.hwyproj_df` will give you the project dataframe. These attributes are really just for ease of access and I won't list all of them. 
+So like if you make an HighwayNetwork object called HN, `HN.in_GDB` will give you the path to the MHN gdb and `HN.hwyproj_df` will give you the project dataframe. 
 
 ### Methods
 
