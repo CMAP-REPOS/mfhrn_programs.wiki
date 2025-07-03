@@ -28,7 +28,7 @@ scripts
 `-- 3_MRN_Travel
 ```
 
-- **analysis** - this folder contains Jupyter notebooks or R scripts for doing analysis on the datasets. It's not actively involved in running the program, but if you want to do more interactive analysis this is helpful. 
+- **analysis** - this folder contains Jupyter notebooks or R scripts for doing analysis on the datasets. It's not actively involved in running the program, but if you want to make charts or graphs with the data this is helpful. 
 - **images** - this folder contains images which are shown in the README.md and the wiki.
 - **input** - this folder contains data which the programs use as input. You MUST add a clean, up-to-date copy of the MHN into the input folder, and name it "MHN.gdb." 
 - **scripts** - this folder contains scripts for running the programs. 
