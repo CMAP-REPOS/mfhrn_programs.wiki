@@ -31,6 +31,6 @@ There are multiple helper functions to do miscellaneous tasks.
 2. **del_bus()**: deletes the bus files specified by bus_files out of the current_gdb. 
 3. **get_hwy_dfs()**: reads hwylink_df, hwynode_df, hwyproj_df, and hwyproj_years_df from the data in current_gdb. 
 
-- generate_base_year(): makes a copy of the GDB in the output directory with the relationships removed. 
+- **[[generate_base_year]]**: makes a copy of the GDB in the output directory with the relationships removed. 
 - [[clean_base_project_table()]]: gets the base project table in a good shape. See the method page for more information. 
 - [[hwy_forward_one_year()]]: moves the highway base year up one year. See the method page for more information. 
