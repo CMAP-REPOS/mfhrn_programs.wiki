@@ -47,7 +47,7 @@ There was no corresponding deletion. In this method I therefore add that deletio
 
 That means the skeleton link cannot have been added (code 4) in a previous year.
 
-### If a regular link changes a skeleton link, then it cannot change back to a regular link. 
+### If a regular link changes to a skeleton link, then it cannot change back to a regular link. 
 
 ### check for "1" which is not actually modifying the data / doing incorrect things like create negative coding
 
