@@ -2,7 +2,9 @@ The HN module refers to a1_HN.py. This file contains the HighwayNetwork class, w
 
 ### Attributes
 
-Some of the attributes include the following:
+14 attributes are defined. There are 8 final attributes which do not change, and 6 which get updated by the methods. 
+
+#### Final 
 
 - **in_GDB**: a path to MHN.gdb 
 - **hwyproj_df**: a dataframe containing a table of the highway projects merged with their completion years. 
