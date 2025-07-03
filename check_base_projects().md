@@ -15,7 +15,7 @@ the weird situation where... 1 + 2 + 3
 
 tbh a primary key should just be set. 
 ### Duplicate ANODE-BNODE coding within a single year (allowed but must be checked ) 
-Esp 1 + 4 cannot conflict. 
+Esp 1+1 and 4+4 cannot conflict. 
 ### Missing required attributes on new links (ACTION = 4)
 
 ### If a skeleton link is replacing a regular link, that regular link must exist first.
