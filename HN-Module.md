@@ -1,6 +1,6 @@
 The HN module refers to a1_HN.py. This file contains the HighwayNetwork class, which describes the attributes and methods for a HighwayNetwork object. It is meant to work ONLY with highway data. It does not contain functionality for working with bus data. 
 
-### Attributes
+## Attributes
 
 13 attributes are defined. There are 7 final attributes which do not change, and 6 which get updated by the methods. 
 
