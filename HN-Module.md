@@ -6,6 +6,9 @@ The HN module refers to a1_HN.py. This file contains the HighwayNetwork class, w
 
 **Final Attributes** 
 
+1. in_folder: the absolute path to the mfhrn_programs/input folder. 
+2. in_gdb: the path to mfhrn_programs/input/MHN.gdb. 
+3. years_list: a list of the years specified in the years csv. 
 
 ### Methods
 
