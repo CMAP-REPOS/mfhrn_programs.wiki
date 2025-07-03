@@ -49,4 +49,6 @@ That means the skeleton link cannot have been added (code 4) in a previous year.
 
 ### If a regular link changes a skeleton link, then it cannot change back to a regular link. 
 
+### check for "1" which is not doing anything/ doing incorrect things
+
 ### Changes which only apply to a certain time of day (TOD) will be considered separately. 
