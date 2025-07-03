@@ -7,8 +7,12 @@ Welcome to the mfhrn_programs wiki!
 
 I personally use the environment arcgispro-py3 which comes installed with ArcGIS. 
 
-### Paths
-The concept of this repository is that it's an all-in-one place where you can do what you wish with the MHN, MRN, and MFN, but also easily process files for the freight or travel model. If you want to get files for the freight model, choose the [[Freight]] path. If you want to get files for the travel model, choose the [[Travel]] path.  
+### Usage
+The concept of this repository is that it's an all-in-one place where you can do what you wish with the MHN, MRN, and MFN, but also easily process files for the freight or travel model. 
+
+If you are here to generate files for modeling, read up on the [[Freight]] or [[Travel]] pages (depending on which model you want to get the files for). 
+
+If you are here to maintain the geodatabases by updating them with recent data, or for other miscellaneous tasks, then either check out [[1_MHN]] (if you want to work with the MHN), [[2_MFN_Freight]] (if you want to work with the MFN), or [[3_MRN_Travel]] (if you want to work with the MRN). 
 
 ### File Structure 
 
