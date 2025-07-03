@@ -2,6 +2,8 @@ The idea behind the scripts in this directory is that no matter what path you're
 
 ![Diagram of repository with highway highlighted.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/highway_process.png)
 
+You can also think of this directory as a fairly direct translation of Noel Peterson's GitHub repository [mhn_programs](https://github.com/CMAP-REPOS/mhn_programs), except generating transit files is not done here (as the MRN is not involved in this step of the process).
+
 This folder contains the following scripts:
 
 - a1_HN.py (the [[HN module]]) 
