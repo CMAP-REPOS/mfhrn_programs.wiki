@@ -22,6 +22,6 @@ When I did my initial analysis, 165/168 (98%) of the data were like that. Howeve
 
 There was no corresponding deletion. In this method I therefore add that deletion row if it wasn't already there, and note it in the output file base_project_table_notes.txt. This is really something that should be caught when highway projects are imported, because it is either a mistake or indicates that action code 4 would have been more appropriate. 
 
-3. If a skeleton link has action code 2 applied to it, then it should not already exist. That means the skeleton link cannot have been added (code 4) in a previous year.
+### If a skeleton link has action code 2 applied to it, then it should not already exist. That means the skeleton link cannot have been added (code 4) in a previous year.
 
-4. Changes which only apply to a certain time of day (TOD) will be considered separately. 
+### Changes which only apply to a certain time of day (TOD) will be considered separately. 
