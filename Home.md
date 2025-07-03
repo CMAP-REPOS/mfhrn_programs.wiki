@@ -2,7 +2,7 @@ Welcome to the mfhrn_programs wiki!
 
 ### Setup
 1. Ensure you have ArcGIS installed on your computer. 
-2. Clone this repository. 
+2. Clone this repository onto your computer, in your local disk. Do NOT clone it into a network drive as this will run very slowly!
 3. Ensure you have access to a clean, up-to-date copy of the MHN, and put it in the `input` folder of this repository.
 
 I personally use the environment arcgispro-py3 which comes installed with ArcGIS. 
