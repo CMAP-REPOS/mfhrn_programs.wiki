@@ -9,7 +9,7 @@ TIPID, ANODE, BNODE or ACTION
 ### Incorrect action code applied to skeleton links
 ### action 2 --> should really be action 4
 
-the weird situation where... 
+the weird situation where... 1 + 2 + 3
 
 ### Duplicate ANODE-BNODE coding within a single project ( not allowed) 
 
