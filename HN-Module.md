@@ -38,5 +38,6 @@ There are multiple helper functions to do miscellaneous tasks.
 These are the building blocks for the rest of the scripts. Each has its own page to further elaborate on its function. 
 
 1. **[[generate_base_year()]]**: makes a copy of the GDB in the output directory with the relationships removed. 
-2. **[[clean_base_project_table()]]**: gets the base project table in a good shape. 
-3. **[[hwy_forward_one_year()]]**: moves the highway base year up one year. 
+2. **[[check_base_links()]]**: checks the validity of the base highway links. 
+3. **[[check_base_projects()]]**: checks the validity of the base highway project coding.  
+4. **[[hwy_forward_one_year()]]**: moves the highway base year up one year. 
