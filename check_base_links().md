@@ -1,1 +1,1 @@
-- can't use the same anode/bnode 
+- two links can't share the same anode-bnode combo 
