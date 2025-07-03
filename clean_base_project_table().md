@@ -9,6 +9,7 @@ TIPID, ANODE, BNODE or ACTION
 ### Incorrect action code applied to skeleton links
 ### Duplicate ANODE-BNODE coding within a single project ( not allowed) 
 ### Duplicate ANODE-BNODE coding within a single year (allowed but must be checked ) 
+Esp 1 + 4 cannot conflict. 
 ### Missing required attributes on new links (ACTION = 4)
 
 ### If a skeleton link is replacing a regular link, that regular link must exist first.
