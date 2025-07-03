@@ -51,7 +51,7 @@ That means the skeleton link cannot have been added (code 4) in a previous year.
 
 ### check for "1" which is not doing anything/ doing incorrect things
 
-### Changes which only apply to a certain time of day (TOD) will be considered separately. 
-
 ### If DIRECTIONS == 1 or 2, all of the '2' columns (e.g., 'THRULANES2', 'FEET2') should be empty (if 4) 
 If DIRECTIONS == 3, all of the '1' and '2' columns should be filled (if 4) #thankstim
+
+### Changes which only apply to a certain time of day (TOD) will be considered separately. 
