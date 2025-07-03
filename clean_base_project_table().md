@@ -7,6 +7,10 @@ TIPID, ANODE, BNODE or ACTION
 ### Highway link coding using unavailable ANODE-BNODE combinations
 
 ### Incorrect action code applied to skeleton links
+### action 2 --> should really be action 4
+
+the weird situation where... 
+
 ### Duplicate ANODE-BNODE coding within a single project ( not allowed) 
 
 tbh a primary key should just be set. 
