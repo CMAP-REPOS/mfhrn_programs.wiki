@@ -10,10 +10,10 @@ TIPID, ANODE, BNODE or ACTION
 ### Duplicate ANODE-BNODE coding within a single project
 ### Missing required attributes on new links (ACTION = 4)
 
-### Missing or invalid replace node values, or unusable attribute values on replace links (ACTION = 2)
-
-
 ### If a skeleton link is replacing a regular link, that regular link must exist first.
+
+Missing or invalid replace node values, or unusable attribute values on replace links (ACTION = 2)
+
 ### If a skeleton link is replacing a regular link, then that regular link MUST be deleted along with it.
 
 For example: 
