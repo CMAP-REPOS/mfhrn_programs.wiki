@@ -23,7 +23,7 @@ The HN module refers to a1_HN.py. This file contains the HighwayNetwork class, w
 5. hwyproj_df: a pandas dataframe represention of the hwyproj_coding table in the current gdb. 
 6. hwyproj_years_df: a pandas dataframe representation of the hwynet/hwyproj feature class in the current gdb, with only the TIPID + COMPLETION_YEAR fields. 
 
-### Methods
+## Methods
 
 - generate_base_year(): makes a copy of the GDB in the output directory with the relationships removed. 
 - [[clean_base_project_table()]]: gets the base project table in a good shape. See the method page for more information. 
