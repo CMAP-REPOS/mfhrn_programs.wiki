@@ -14,6 +14,14 @@ The HN module refers to a1_HN.py. This file contains the HighwayNetwork class, w
 6. bus_files: a list of names of the files in the MHN gdb which have to do with the bus network. 
 7. rel_classes: a list of the names of the relationship classes in the MHN gdb. 
 
+**Non-Final Attributes** 
+
+1. current_gdb: this describes the absolute path to the gdb which is currently being worked with. 
+2. base_year: starts off as the actual base year of the MHN, and changes as updates are applied. (For example, it starts off at 2015, and after 3 years of changes have been applied, it changes to 2018). 
+3. hwylink_df: a pandas dataframe representation of the hwynet/hwynet_arc feature class in the current gdb, with geometry dropped. 
+4. hwynode_df: a pandas dataframe representation of the hwynet/hwynet_node feature class in the current gdb, with geometry dropped. 
+5. hwyproj_df: a pandas dataframe represention of the hwyproj_coding table in the current gdb. 
+6. hwyproj_years_df: a pandas dataframe representation of the hwynet/hwyproj feature class in the current gdb, with only the TIPID + COMPLETION_YEAR fields. 
 
 ### Methods
 
