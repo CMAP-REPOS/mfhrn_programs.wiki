@@ -35,6 +35,6 @@ There are multiple helper functions to do miscellaneous tasks.
 
 ### Main
 
-- **[[generate_base_year]]**: makes a copy of the GDB in the output directory with the relationships removed. 
-- [[clean_base_project_table()]]: gets the base project table in a good shape. See the method page for more information. 
-- [[hwy_forward_one_year()]]: moves the highway base year up one year. See the method page for more information. 
+1. **[[generate_base_year]]**: makes a copy of the GDB in the output directory with the relationships removed. 
+2. **[[clean_base_project_table()]]**: gets the base project table in a good shape. See the method page for more information. 
+3. **[[hwy_forward_one_year()]]**: moves the highway base year up one year. See the method page for more information. 
