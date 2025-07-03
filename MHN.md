@@ -35,6 +35,6 @@ Action code 2 is special, because it's really a combination of two actions. You 
 
 In the project table, only regular links (ABB ending with 1) are allowed to have action codes 1 and 3 applied to them; conversely, action codes 1 and 3 are only allowed to be applied to regular links. Only skeleton links (ABB ending with 0) are allowed to have action codes 2 and 4 applied to them; conversely, action codes 2 and 4 are only allowed to be applied to skeleton links. 
 
-Since action code 2 does not allow attribute changes, if you're doing something like adding a new lane AND creating an intersection, then use 4 instead of 2 (for the replacing links) and pair it with 3 (for the link which will be replaced). 
+Since action code 2 does not allow attribute changes, if you're doing something like adding a new lane AND creating an intersection, then use 4 instead of 2 (for the replacement link(s)) and pair it with 3 (for the link which will be replaced). 
 
 Since any project can become discontinued, **projects are independent from each other**. The action code is reflected on how it will change the base link, and no project builds on information from another project. 
