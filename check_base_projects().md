@@ -49,7 +49,7 @@ That means the skeleton link cannot have been added (code 4) in a previous year.
 
 ### If a regular link changes a skeleton link, then it cannot change back to a regular link. 
 
-### check for "1" which is not doing anything/ doing incorrect things
+### check for "1" which is not actually modifying the data / doing incorrect things like create negative coding
 
 ### If DIRECTIONS == 1 or 2, all of the '2' columns (e.g., 'THRULANES2', 'FEET2') should be empty (if 4) 
 If DIRECTIONS == 3, all of the '1' and '2' columns should be filled (if 4) #thankstim
