@@ -21,9 +21,15 @@ tbh a primary key should just be set.
 Esp 1+1 and 4+4 cannot conflict. 
 ### Missing required attributes on new links (ACTION = 4)
 
+### Links with 1 + 4 must have values within range... 
+
+### Links with 2 + 3 must have all 0s
+
+unusable attribute values on replace links (ACTION = 2)
+
 ### If a skeleton link is replacing a regular link, that regular link must exist first.
 
-Missing or invalid replace node values, or unusable attribute values on replace links (ACTION = 2)
+Missing or invalid replace node values. 
 
 ### If a skeleton link is replacing a regular link, then that regular link MUST be deleted along with it.
 
@@ -64,5 +70,3 @@ If DIRECTIONS == 3, all of the '1' and '2' columns should be filled (if 4) #than
 If the directions flag is changing to 3, then all of the '2' columns should be filled in. (okay but actually the directions = 3 thing is kind of dumb...)-- > when updating the years you need to consider what happens if the directions flag is changing. 
 
 ### Changes which only apply to a certain time of day (TOD) will be considered separately. 
-
-### Links with 1 + 4 must have values within range... 
