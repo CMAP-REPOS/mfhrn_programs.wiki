@@ -1,10 +1,8 @@
 With this method, the integrity of the project table will be checked. There are x rules at this stage: 
 
-### 1. Highway link coding must have all four required fields 
+### 1. Each row must have all four required fields (TIPID, ANODE, BNODE, and ACTION CODE) filled in. 
 
-Each row in the highway projects table must have TIPID, ANODE, BNODE, and ACTION CODE filled in. 
-
-### 2. (actually we should check that ANODE + BNODE = ABB as well). 
+### 2. The ABB value in a row must start with its ANODE value plus its BNODE value 
 
 ### 3. Highway link coding must use available links.
 
