@@ -1,6 +1,8 @@
 With this method, the integrity of the project table will be checked. There are x rules at this stage: 
 
-### 1. Each row must have all four required fields (TIPID, ANODE, BNODE, and ACTION CODE) filled in. 
+### 1. Each row must have all four required fields filled in. 
+
+TIPID, ANODE, BNODE, and ACTION CODE. 
 
 ### 2. The ABB value in a row must start with its ANODE value plus its BNODE value 
 
