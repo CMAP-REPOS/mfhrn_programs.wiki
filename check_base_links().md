@@ -1,1 +1,2 @@
 - two links can't share the same anode-bnode combo 
+- if directions = 1 - check for all 0s, if directions = 2 - check for all 0s (except PARKRES2), and if directions = 3 - check for no 0s. BUT ALSO... WHAT IS THE POINT OF DIRECTIONS = 3 IF DIRECTIONS = 2 CAN ALSO BE DIFFERENT !
