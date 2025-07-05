@@ -1,4 +1,6 @@
-With this method, the integrity of the project table will be checked. There are x rules at this stage: 
+With this method, the integrity of the project table will be checked.
+
+First, a for loop goes through and checks every row:
 
 ### 1. Each row must have all four required fields filled in. 
 
