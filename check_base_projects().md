@@ -2,11 +2,13 @@ With this method, the integrity of the project table will be checked. There are 
 
 ### 1. Highway link coding must have all four required fields 
 
-Each row in the highway projects table must have TIPID, ANODE, BNODE, and ACTION CODE filled in. ( actually we should check for ABB as well... ??) 
+Each row in the highway projects table must have TIPID, ANODE, BNODE, and ACTION CODE filled in. 
 
-### 2. Highway link coding must use available links.
+### 2. (actually we should check that ANODE + BNODE = ABB as well). 
 
-Each row in the highway projects table must have ABB values which are present in the original table. (actually we should check that ANODE + BNODE = ABB as well). 
+### 3. Highway link coding must use available links.
+
+Each row in the highway projects table must have ABB values which are present in the original table. 
 
 ### Incorrect action code applied to skeleton links
 ### action 2 --> should really be action 4
