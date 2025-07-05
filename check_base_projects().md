@@ -61,3 +61,5 @@ If DIRECTIONS == 3, all of the '1' and '2' columns should be filled (if 4) #than
 If the directions flag is changing to 3, then all of the '2' columns should be filled in. (okay but actually the directions = 3 thing is kind of dumb...)
 
 ### Changes which only apply to a certain time of day (TOD) will be considered separately. 
+
+### Links with 1 + 4 must have values within range... 
