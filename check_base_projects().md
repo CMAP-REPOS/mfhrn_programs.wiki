@@ -11,6 +11,9 @@ TIPID, ANODE, BNODE, and ACTION CODE.
 Each row in the highway projects table must have ABB values which are present in the original table. 
 
 ### Incorrect action code applied to skeleton links
+
+In the meantime, check that 1 + 3 are both applied to base link = 1 and 2 + 4 are both applied to base link = 0. 
+
 ### action 2 --> should really be action 4
 
 the weird situation where... 1 + 2 + 3
