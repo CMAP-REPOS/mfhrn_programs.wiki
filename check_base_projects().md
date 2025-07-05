@@ -58,7 +58,7 @@ That means the skeleton link cannot have been added (code 4) in a previous year.
 ### If DIRECTIONS == 1 or 2, all of the '2' columns (e.g., 'THRULANES2', 'FEET2') should be empty (if 1 or 4) 
 If DIRECTIONS == 3, all of the '1' and '2' columns should be filled (if 4) #thankstim
 
-If the directions flag is changing to 3, then all of the '2' columns should be filled in. (okay but actually the directions = 3 thing is kind of dumb...)
+If the directions flag is changing to 3, then all of the '2' columns should be filled in. (okay but actually the directions = 3 thing is kind of dumb...)-- > when updating the years you need to consider what happens if the directions flag is changing. 
 
 ### Changes which only apply to a certain time of day (TOD) will be considered separately. 
 
