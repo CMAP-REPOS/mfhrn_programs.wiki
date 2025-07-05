@@ -14,10 +14,6 @@ Each row in the highway projects table must have ABB values which are present in
 
 In the meantime, check that 1 + 3 are both applied to base link = 1 and 2 + 4 are both applied to base link = 0. 
 
-### action 2 --> should really be action 4
-
-the weird situation where... 1 + 2 + 3
-
 ### Duplicate ANODE-BNODE coding within a single project ( not allowed) 
 
 tbh a primary key should just be set. 
@@ -49,6 +45,10 @@ When I did my initial analysis, 165/168 (98%) of the data were like that. Howeve
 | 1-2 | 2           | 5     | 0-2     | 2020            |
 
 There was no corresponding deletion. In this method I therefore add that deletion row if it wasn't already there, and note it in the output file base_project_table_notes.txt. This is really something that should be caught when highway projects are imported, because it is either a mistake or indicates that action code 4 would have been more appropriate. 
+
+### action 2 --> should really be action 4
+
+the weird situation where... 1 + 2 + 3
 
 ### If a skeleton link has action code 2 applied to it, then it should not already exist. 
 
