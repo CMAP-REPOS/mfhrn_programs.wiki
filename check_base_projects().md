@@ -28,9 +28,6 @@ Each row in the highway projects table must have ABB values which are present in
 
 In the meantime, check that 1 + 3 are both applied to base link = 1 and 2 + 4 are both applied to base link = 0. 
 
-### Duplicate ANODE-BNODE coding within a single project ( not allowed) 
-
-tbh a primary key should just be set. 
 ### Duplicate ANODE-BNODE coding within a single year (allowed but must be checked ) 
 Esp 1+1 and 4+4 cannot conflict. 
 ### Missing required attributes on new links (ACTION = 4)
