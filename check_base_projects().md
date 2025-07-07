@@ -43,7 +43,7 @@ geq- greater than or equal to
 
 **5. Skeleton links must have either action 2 or 4 applied to them.**
 
-**6. Regular links must have either action 1 or 3 applied to them.**
+Conversely, regular links must have either action 1 or 3 applied to them.**
 
 **the REP_ABB field is only associated with 2**
 
