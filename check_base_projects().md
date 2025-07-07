@@ -30,26 +30,14 @@ Due to ACTION_CODE, NEW_DIRECTIONS, NEW_TYPE1&2, NEW_AMPM1&2, and MODES being st
 |NEW_DIRECTIONS | 0, 1, 2, 3|
 |NEW_TYPE1&2 | 0, 1, 2, 3, 4, 5, 6, 7, 8|
 |NEW_AMPM1&2 | 0, 1, 2, 3, 4|
-|NEW_POSTEDSPEED1&2 | greater than or equal to 0|
-|NEW_THRULANES1&2 | greater than or equal to 0 |
-|NEW_THRULANESWIDTH1&2 | greater than or equal to 0|
+|NEW_POSTEDSPEED1&2 | >= 0|
+|NEW_THRULANES1&2 | >= 0 |
+|NEW_THRULANESWIDTH1&2 | >= 0|
 |ADD_SIGIC| 0, 1|
 |ADD_CLTL| -1, 0, 1|
 |ADD_RRGRADECROSS| -1, 0, 1|
-|NEW_TOLLDOLLARS| greater than or equal to 0|
-
-- ACTION CODE: must be 1, 2, 3, or 4. 
-- NEW_DIRECTIONS: must be 0, 1, 2, or 3. 
-- NEW_TYPE1&2: must be 0, 1, 2, 3, 4, 5, 6, 7, or 8. 
-- NEW_AMPM1&2: must be 0, 1, 2, 3, or 4. 
-- NEW_POSTEDSPEED1&2: must be >=0 
-- NEW_THRULANES1&2: must be >=0 
-- NEW_THRULANEWIDTH1&2: must be >=0 
-- ADD_SIGIC: must be 0 or 1
-- ADD_CLTL: must be -1, 0, or 1.
-- ADD_RRGRADECROSS: must be -1, 0, or 1. 
-- NEW_TOLLDOLLARS: must be >= 0. 
-- NEW_MODES: must be 0, 1, 2, 3, 4, or 5. 
+|NEW_TOLLDOLLARS| >= 0|
+|NEW_MODES| 0, 1, 2, 3, 4, 5|
 
 ### Incorrect action code applied to skeleton links
 
