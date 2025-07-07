@@ -14,7 +14,7 @@ Each combination of TIPID + ABB must be unique, as a link is only allowed to be 
 
 ## Row Check
 
-**1. Certain fields should only have integer values." 
+**1. Certain fields should only have integer values.**
 
 Due to ACTION_CODE, NEW_DIRECTIONS, NEW_TYPE1&2, NEW_AMPM1&2, and MODES being stored as TEXT fields in the table, there aren't many restrictions on what can be written. However, they must be able to be converted to a integer. 
 
