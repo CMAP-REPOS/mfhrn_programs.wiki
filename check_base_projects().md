@@ -45,7 +45,7 @@ geq- greater than or equal to
 
 In the meantime, check that 1 + 3 are both applied to base link = 1 and 2 + 4 are both applied to base link = 0. 
 
-**6. the REP_ABB field is only associated with 2. **
+**6. the REP_ABB field is only associated with 2**
 
 **7. Links with 2 + 3 must have all 0s**
 
