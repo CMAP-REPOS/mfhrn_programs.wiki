@@ -41,7 +41,7 @@ geq- greater than or equal to
 |NEW_TOLLDOLLARS| geq 0|
 |NEW_MODES| 0, 1, 2, 3, 4, 5|
 
-### Incorrect action code applied to skeleton links
+**5. Incorrect action code applied to skeleton links**
 
 In the meantime, check that 1 + 3 are both applied to base link = 1 and 2 + 4 are both applied to base link = 0. 
 
@@ -94,5 +94,3 @@ That means the skeleton link cannot have been added (code 4) in a previous year.
 If DIRECTIONS == 3, all of the '1' and '2' columns should be filled (if 4) #thankstim
 
 If the directions flag is changing to 3, then all of the '2' columns should be filled in. (okay but actually the directions = 3 thing is kind of dumb...)-- > when updating the years you need to consider what happens if the directions flag is changing. 
-
-### Changes which only apply to a certain time of day (TOD) will be considered separately. 
