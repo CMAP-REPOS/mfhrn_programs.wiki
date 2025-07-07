@@ -45,7 +45,7 @@ geq- greater than or equal to
 
 Conversely, regular links must have either action 1 or 3 applied to them.
 
-**6. The REP_ANODE + REP_BNODE is only filled in for action code 2**
+**6. REP_ANODE + REP_BNODE is only filled in for action code 2**
 
 **Links with 2 + 3 must have all 0s**
 
