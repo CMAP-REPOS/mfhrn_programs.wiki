@@ -2,6 +2,8 @@ With this method, the integrity of the project table will be checked.
 
 If a row is determined to contain invalid, it's "USE" field will be set to 0 (the default is 1). The "NOTES" field will also be populated with a small description of what went wrong. 
 
+The method checks the table in 3 stages. The first is the Priority Key check, which determines that each row in the table can be uniquely identified by its TIPID-ABB combination. The second is the Row check, which determines that each row does not contain invalid values. The third is the Row Combination check, which checks that combinations of rows which are not allowed. 
+
 ## Priority Key Check
 
 ### 1. Duplicate TIPID + ABB combinations are not allowed. 
