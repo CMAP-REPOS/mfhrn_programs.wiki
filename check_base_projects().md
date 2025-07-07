@@ -24,6 +24,8 @@ Due to ACTION_CODE, NEW_DIRECTIONS, NEW_TYPE1&2, NEW_AMPM1&2, and MODES being st
 
 **4. Rows must have values within a certain range.**
 
+geq- greater than or equal to
+
 | Field | Range |
 |-------|---------------------------|
 |ACTION_CODE | 1, 2, 3, 4|
@@ -38,8 +40,6 @@ Due to ACTION_CODE, NEW_DIRECTIONS, NEW_TYPE1&2, NEW_AMPM1&2, and MODES being st
 |ADD_RRGRADECROSS| -1, 0, 1|
 |NEW_TOLLDOLLARS| geq 0|
 |NEW_MODES| 0, 1, 2, 3, 4, 5|
-
-*geq- greater than or equal to
 
 ### Incorrect action code applied to skeleton links
 
