@@ -16,7 +16,7 @@ Each combination of TIPID + ABB must be unique, as a link is only allowed to be 
 
 **1. Each TIPID must reference a project in the hwyproj table.**
 
-**2. Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class. 
+**2. Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class.**
 
 
 ### Incorrect action code applied to skeleton links
