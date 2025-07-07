@@ -31,6 +31,11 @@ Due to ACTION_CODE, NEW_DIRECTIONS, NEW_TYPE1&2, NEW_AMPM1&2, and MODES being st
 |NEW_TYPE1&2 | 0, 1, 2, 3, 4, 5, 6, 7, 8|
 |NEW_AMPM1&2 | 0, 1, 2, 3, 4|
 |NEW_POSTEDSPEED1&2 | greater than 0|
+|NEW_THRULANES1&2 | greater than 0|
+|NEW_THRULANESWIDTH1&2 | greater than 0|
+|ADD_SIGIC| 0, 1|
+|ADD_CLTL| -1, 0, 1|
+|ADD_RRGRADECROSS| -1, 0, 1|
 
 - ACTION CODE: must be 1, 2, 3, or 4. 
 - NEW_DIRECTIONS: must be 0, 1, 2, or 3. 
