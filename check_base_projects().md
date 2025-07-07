@@ -46,8 +46,6 @@ In the meantime, check that 1 + 3 are both applied to base link = 1 and 2 + 4 ar
 Esp 1+1 and 4+4 cannot conflict. 
 ### Missing required attributes on new links (ACTION = 4)
 
-### Links with 1 + 4 must have values within range... 
-
 ### Links with 2 + 3 must have all 0s
 
 unusable attribute values on replace links (ACTION = 2)
