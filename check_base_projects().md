@@ -1,5 +1,7 @@
 With this method, the integrity of the project table will be checked.
 
+## Priority Key Check
+
 ### 1. Duplicate TIPID + ABB combinations are not allowed. 
 
 First, a for loop goes through and checks every row:
