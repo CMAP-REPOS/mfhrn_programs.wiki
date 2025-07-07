@@ -14,14 +14,9 @@ Each combination of TIPID + ABB must be unique, as a link is only allowed to be 
 
 ## Row Check
 
-**1. Each TIPID must reference an actual project in the hwyproj table.**
+**1. Each TIPID must reference a project in the hwyproj table.**
 
-**2. The ABB value in a row must start with its ANODE value plus its BNODE value.**
-
-**3. Highway link coding must use available links.**
-
-Each row in the highway projects table must have ABB values which are present in the original table. 
-
+**2. Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class. 
 
 
 ### Incorrect action code applied to skeleton links
