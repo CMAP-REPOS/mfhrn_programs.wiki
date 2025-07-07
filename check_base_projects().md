@@ -1,6 +1,6 @@
 With this method, the integrity of the project table will be checked.
 
-### Duplicate TIPID + ABB combinations are not allowed. 
+### 1. Duplicate TIPID + ABB combinations are not allowed. 
 
 First, a for loop goes through and checks every row:
 
