@@ -43,9 +43,9 @@ geq- greater than or equal to
 
 **5. Skeleton links must have either action 2 or 4 applied to them.**
 
-Conversely, regular links must have either action 1 or 3 applied to them.**
+Conversely, regular links must have either action 1 or 3 applied to them.
 
-**the REP_ABB field is only associated with 2**
+**6. The REP_ANODE + REP_BNODE is only filled in for action code 2**
 
 **Links with 2 + 3 must have all 0s**
 
