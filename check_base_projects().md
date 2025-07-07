@@ -41,25 +41,27 @@ geq- greater than or equal to
 |NEW_TOLLDOLLARS| geq 0|
 |NEW_MODES| 0, 1, 2, 3, 4, 5|
 
-**5. Incorrect action code applied to skeleton links**
+**5. Skeleton links must have either action 2 or 4 applied to them.**
 
-In the meantime, check that 1 + 3 are both applied to base link = 1 and 2 + 4 are both applied to base link = 0. 
+And vice versa- action 2 and 4 must only be applied to skeleton links. 
 
-**6. the REP_ABB field is only associated with 2**
+**6. 
 
-**7. Links with 2 + 3 must have all 0s**
+**the REP_ABB field is only associated with 2**
+
+**Links with 2 + 3 must have all 0s**
 
 unusable attribute values on replace links (ACTION = 2)
 
-**8. If a skeleton link is replacing a regular link, that regular link must exist first.**
+**If a skeleton link is replacing a regular link, that regular link must exist first.**
 
 Missing or invalid replace node values. 
 
-**9. check for "1" which is not actually modifying the data / doing incorrect things like create negative coding**
+**check for "1" which is not actually modifying the data / doing incorrect things like create negative coding**
 
-**10. Missing required attributes on new links (ACTION = 4)** 
+**Missing required attributes on new links (ACTION = 4)** 
 
-**11. If DIRECTIONS == 1 or 2, all of the '2' columns (e.g., 'THRULANES2', 'FEET2') should be empty (if 1 or 4)** 
+**If DIRECTIONS == 1 or 2, all of the '2' columns (e.g., 'THRULANES2', 'FEET2') should be empty (if 1 or 4)** 
 
 If DIRECTIONS == 3, all of the '1' and '2' columns should be filled (if 4) #thankstim
 
