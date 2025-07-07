@@ -14,11 +14,28 @@ Each combination of TIPID + ABB must be unique, as a link is only allowed to be 
 
 ## Row Check
 
-**1. Each TIPID must reference a project in the hwyproj table.**
+**1. Certain fields should only have integer values." 
 
-**2. Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class.**
+Due to ACTION_CODE, NEW_DIRECTIONS, NEW_TYPE1&2, NEW_AMPM1&2, and MODES being stored as TEXT fields in the table, there aren't many restrictions on what can be written. However, they must be able to be converted to a integer. 
 
-**3. Rows must have values within a certain range.**
+**2. Each TIPID must reference a project in the hwyproj table.**
+
+**3. Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class.**
+
+**4. Rows must have values within a certain range.**
+
+- ACTION CODE: must be >= 1 and <= 4
+- NEW_DIRECTIONS: must be >=0 and <= 3
+- NEW_TYPE1&2: must be >=0 and <= 8
+- NEW_AMPM1: must be >=0 and <= 4
+- NEW_POSTEDSPEED1&2: must be >=0 
+- NEW_THRULANES1&2: must be >=0 
+- NEW_THRULANEWIDTH1&2: must be >=0 
+- ADD_SIGIC: must be == 0 or == 1. 
+- ADD_CLTL: must be >= -1 or <= 1. 
+- ADD_RRGRADECROSS: must be >= -1 or <=1. 
+- NEW_TOLLDOLLARS: must be >= 0. 
+- NEW_MODES: must be >=0 and <= 5.  
 
 
 ### Incorrect action code applied to skeleton links
