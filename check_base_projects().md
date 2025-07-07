@@ -4,6 +4,8 @@ With this method, the integrity of the project table will be checked.
 
 ### 1. Duplicate TIPID + ABB combinations are not allowed. 
 
+Each combination of TIPID + ABB must be unique, as a link is only allowed to be in single state after a project is applied. If there are duplicates, the USE field is set to 0 until the table is changed for it to be unique. 
+
 First, a for loop goes through and checks every row:
 
 ### 1. Each row must have all four required fields filled in. 
