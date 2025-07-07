@@ -24,6 +24,9 @@ Due to ACTION_CODE, NEW_DIRECTIONS, NEW_TYPE1&2, NEW_AMPM1&2, and MODES being st
 
 **4. Rows must have values within a certain range.**
 
+| Field | Range |
+|-------|-------|
+
 - ACTION CODE: must be 1, 2, 3, or 4. 
 - NEW_DIRECTIONS: must be 0, 1, 2, or 3. 
 - NEW_TYPE1&2: must be 0, 1, 2, 3, 4, 5, 6, 7, or 8. 
