@@ -18,6 +18,8 @@ Each combination of TIPID + ABB must be unique, as a link is only allowed to be 
 
 **2. Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class.**
 
+**3. Rows must have values within a certain range.**
+
 
 ### Incorrect action code applied to skeleton links
 
