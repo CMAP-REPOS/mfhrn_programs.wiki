@@ -51,14 +51,17 @@ In the meantime, check that 1 + 3 are both applied to base link = 1 and 2 + 4 ar
 
 unusable attribute values on replace links (ACTION = 2)
 
+**8. If a skeleton link is replacing a regular link, that regular link must exist first.**
+
+Missing or invalid replace node values. 
+
+**9. check for "1" which is not actually modifying the data / doing incorrect things like create negative coding**
+
+
 ### Duplicate ANODE-BNODE coding within a single year (allowed but must be checked ) 
 Esp 1+1 and 4+4 cannot conflict. 
 
 ### Missing required attributes on new links (ACTION = 4)
-
-### If a skeleton link is replacing a regular link, that regular link must exist first.
-
-Missing or invalid replace node values. 
 
 ### If a skeleton link is replacing a regular link, then that regular link MUST be deleted along with it.
 
@@ -90,8 +93,6 @@ the weird situation where... 1 + 2 + 3
 That means the skeleton link cannot have been added (code 4) in a previous year.
 
 ### If a regular link changes to a skeleton link, then it cannot change back to a regular link. 
-
-### check for "1" which is not actually modifying the data / doing incorrect things like create negative coding
 
 ### If DIRECTIONS == 1 or 2, all of the '2' columns (e.g., 'THRULANES2', 'FEET2') should be empty (if 1 or 4) 
 If DIRECTIONS == 3, all of the '1' and '2' columns should be filled (if 4) #thankstim
