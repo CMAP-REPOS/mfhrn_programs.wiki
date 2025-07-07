@@ -1,5 +1,7 @@
 With this method, the integrity of the project table will be checked.
 
+Most important is that duplicate TIPID + project ID combinations are not allowed... 
+
 First, a for loop goes through and checks every row:
 
 ### 1. Each row must have all four required fields filled in. 
