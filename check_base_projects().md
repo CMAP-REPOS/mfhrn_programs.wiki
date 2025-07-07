@@ -60,6 +60,7 @@ Missing or invalid replace node values.
 **10. Missing required attributes on new links (ACTION = 4)** 
 
 **11. If DIRECTIONS == 1 or 2, all of the '2' columns (e.g., 'THRULANES2', 'FEET2') should be empty (if 1 or 4)** 
+
 If DIRECTIONS == 3, all of the '1' and '2' columns should be filled (if 4) #thankstim
 
 If the directions flag is changing to 3, then all of the '2' columns should be filled in. (okay but actually the directions = 3 thing is kind of dumb...)-- > when updating the years you need to consider what happens if the directions flag is changing. 
