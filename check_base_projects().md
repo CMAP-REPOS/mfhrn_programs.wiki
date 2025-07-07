@@ -24,19 +24,18 @@ Due to ACTION_CODE, NEW_DIRECTIONS, NEW_TYPE1&2, NEW_AMPM1&2, and MODES being st
 
 **4. Rows must have values within a certain range.**
 
-- ACTION CODE: must be >= 1 and <= 4
-- NEW_DIRECTIONS: must be >=0 and <= 3
-- NEW_TYPE1&2: must be >=0 and <= 8
-- NEW_AMPM1: must be >=0 and <= 4
+- ACTION CODE: must be 1, 2, 3, or 4. 
+- NEW_DIRECTIONS: must be 0, 1, 2, or 3. 
+- NEW_TYPE1&2: must be 0, 1, 2, 3, 4, 5, 6, 7, or 8. 
+- NEW_AMPM1&2: must be 0, 1, 2, 3, or 4. 
 - NEW_POSTEDSPEED1&2: must be >=0 
 - NEW_THRULANES1&2: must be >=0 
 - NEW_THRULANEWIDTH1&2: must be >=0 
-- ADD_SIGIC: must be == 0 or == 1. 
-- ADD_CLTL: must be >= -1 or <= 1. 
-- ADD_RRGRADECROSS: must be >= -1 or <=1. 
+- ADD_SIGIC: must be 0 or 1
+- ADD_CLTL: must be -1, 0, or 1.
+- ADD_RRGRADECROSS: must be -1, 0, or 1. 
 - NEW_TOLLDOLLARS: must be >= 0. 
-- NEW_MODES: must be >=0 and <= 5.  
-
+- NEW_MODES: must be 0, 1, 2, 3, 4, or 5. 
 
 ### Incorrect action code applied to skeleton links
 
