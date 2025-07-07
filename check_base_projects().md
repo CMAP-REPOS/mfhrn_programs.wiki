@@ -8,21 +8,21 @@ Note: the TOD field is so chaotic that I don't even know how to check it.
 
 ## Priority Key Check
 
-### 1. Duplicate TIPID + ABB combinations are not allowed. 
+**1. Duplicate TIPID + ABB combinations are not allowed.**
 
 Each combination of TIPID + ABB must be unique, as a link is only allowed to be in single state after a project is applied. If there are duplicates, the USE field is set to 0 until the table is changed for it to be unique. 
 
 ## Row Check
 
-### 1. Each row must have all four required fields filled in. 
+**1. Each TIPID must reference an actual project in the hwyproj table.**
 
-TIPID, ANODE, BNODE, and ACTION CODE. 
+**2. The ABB value in a row must start with its ANODE value plus its BNODE value.**
 
-### 2. The ABB value in a row must start with its ANODE value plus its BNODE value 
-
-### 3. Highway link coding must use available links.
+**3. Highway link coding must use available links.**
 
 Each row in the highway projects table must have ABB values which are present in the original table. 
+
+
 
 ### Incorrect action code applied to skeleton links
 
