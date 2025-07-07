@@ -4,7 +4,7 @@ If a row is determined to be completely invalid, its "USE" field will be set to 
 
 The method checks the table in 3 stages. The first is the Priority Key check, which determines that each row in the table can be uniquely identified by its TIPID-ABB combination. The second is the Row check, which determines that each row does not contain invalid values. The third is the Row Combination check, which checks that combinations of rows which are not allowed. 
 
-Note: the TOD field is so chaotic that I don't even know how to check it. 
+Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 
 ## Priority Key Check
 
