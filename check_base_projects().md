@@ -45,13 +45,14 @@ geq- greater than or equal to
 
 In the meantime, check that 1 + 3 are both applied to base link = 1 and 2 + 4 are both applied to base link = 0. 
 
-### Duplicate ANODE-BNODE coding within a single year (allowed but must be checked ) 
-Esp 1+1 and 4+4 cannot conflict. 
-### Missing required attributes on new links (ACTION = 4)
-
-### Links with 2 + 3 must have all 0s
+**6. Links with 2 + 3 must have all 0s**
 
 unusable attribute values on replace links (ACTION = 2)
+
+### Duplicate ANODE-BNODE coding within a single year (allowed but must be checked ) 
+Esp 1+1 and 4+4 cannot conflict. 
+
+### Missing required attributes on new links (ACTION = 4)
 
 ### If a skeleton link is replacing a regular link, that regular link must exist first.
 
