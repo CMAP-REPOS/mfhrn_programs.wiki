@@ -1,5 +1,7 @@
 With this method, the integrity of the project table will be checked.
 
+If a row is determined to contain invalid, it's "USE" field will be set to 0 (the default is 1). The "NOTES" field will also be populated with a small description of what went wrong. 
+
 ## Priority Key Check
 
 ### 1. Duplicate TIPID + ABB combinations are not allowed. 
