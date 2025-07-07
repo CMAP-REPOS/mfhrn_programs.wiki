@@ -2,7 +2,7 @@ With this method, the integrity of the project table will be checked.
 
 If a row is determined to be completely invalid, its "USE" field will be set to 0 (the default is 1). The "NOTES" field will also be populated with a small description of what went wrong. Otherwise, a fix will be suggested and the "NOTES" field will be populated with a small description of the fix. In the output folder, a text file called "base_project_table_warnings.txt" will be created that summarizes everything that went wrong. 
 
-The method checks the table in 3 stages. The first is the Priority Key check, which determines that each row in the table can be uniquely identified by its TIPID-ABB combination. The second is the Row check, which determines that each row does not contain invalid values. The third is the Row Combination check, which checks that combinations of rows which are not allowed. 
+The method checks the table in 3 stages. The first is the Priority Key check, which determines that each row in the table can be uniquely identified by its TIPID-ABB combination. The second is the Individual Row check, which determines that each row does not contain invalid values. The third is the Row Combination check, which checks that combinations of rows which are not allowed. 
 
 Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 
@@ -12,7 +12,7 @@ Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 
 Each combination of TIPID + ABB must be unique, as a link is only allowed to be in single state after a project is applied. If there are duplicates, the USE field is set to 0 until the table is changed for it to be unique. 
 
-## Row Check
+## Individual Row Check
 
 **1. Certain fields should only have integer values.**
 
@@ -65,11 +65,12 @@ If DIRECTIONS == 3, all of the '1' and '2' columns should be filled (if 4) #than
 
 If the directions flag is changing to 3, then all of the '2' columns should be filled in. (okay but actually the directions = 3 thing is kind of dumb...)-- > when updating the years you need to consider what happens if the directions flag is changing. 
 
+## Row Combination Check 
 
-### Duplicate ANODE-BNODE coding within a single year (allowed but must be checked ) 
+**1. Duplicate ANODE-BNODE coding within a single year (allowed but must be checked )**  
 Esp 1+1 and 4+4 cannot conflict. 
 
-### If a skeleton link is replacing a regular link, then that regular link MUST be deleted along with it.
+**2. If a skeleton link is replacing a regular link, then that regular link MUST be deleted along with it.** 
 
 For example: 
 
@@ -90,12 +91,12 @@ When I did my initial analysis, 165/168 (98%) of the data were like that. Howeve
 
 There was no corresponding deletion. In this method I therefore add that deletion row if it wasn't already there, and note it in the output file base_project_table_notes.txt. This is really something that should be caught when highway projects are imported, because it is either a mistake or indicates that action code 4 would have been more appropriate. 
 
-### action 2 --> should really be action 4
+**3. action 2 --> should really be action 4**
 
 the weird situation where... 1 + 2 + 3
 
-### If a skeleton link has action code 2 applied to it, then it should not already exist. 
+**4. If a skeleton link has action code 2 applied to it, then it should not already exist.**  
 
 That means the skeleton link cannot have been added (code 4) in a previous year.
 
-### If a regular link changes to a skeleton link, then it cannot change back to a regular link. 
+**5. If a regular link changes to a skeleton link, then it cannot change back to a regular link.** 
