@@ -57,6 +57,8 @@ Missing or invalid replace node values.
 
 **9. Check for required attributes on modifying links (ACTION = 1).**
 
+If directions is equal to 1 or 2, then all "2" fields should be empty. If directions is equal to 3, then all "2" fields should be filled. 
+
 **10. Check for required attributes on new links (ACTION = 4).**
 
 **check for "1" which is not actually modifying the data / doing incorrect things like create negative coding**
@@ -67,7 +69,7 @@ Missing or invalid replace node values.
 
 If DIRECTIONS == 3, all of the '1' and '2' columns should be filled (if 4) #thankstim
 
-If the directions flag is changing to 3, then all of the '2' columns should be filled in. (okay but actually the directions = 3 thing is kind of dumb...)-- > when updating the years you need to consider what happens if the directions flag is changing. 
+If the directions flag is changing to 3, then all of the '2' columns should be filled in. -- > when updating the years you need to consider what happens if the directions flag is changing. 
 
 ## Row Combination Check 
 
