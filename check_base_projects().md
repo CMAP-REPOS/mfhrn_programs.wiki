@@ -51,7 +51,7 @@ Conversely, regular links must have either action 1 or 3 applied to them.
 
 unusable attribute values on replace links (ACTION = 2)
 
-**If a skeleton link is replacing a regular link, that regular link must exist first.**
+**8. If a skeleton link is replacing a regular link, that regular link must exist first.**
 
 Missing or invalid replace node values. 
 
