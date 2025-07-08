@@ -51,11 +51,15 @@ Conversely, regular links must have either action 1 or 3 applied to them.
 
 There cannot be unusable attribute values on replace links (ACTION = 2) or delete links (ACTION = 3). 
 
-**8. If a skeleton link is replacing a regular link, that regular link must exist first.**
+**8. Links with action code 1 cannot have all 0s." 
+
+If all the attributes are 0, then it isn't doing anything. 
+
+**9. If a skeleton link is replacing a regular link, that regular link must exist first.**
 
 Missing or invalid replace node values. 
 
-**9. Check for required attributes on modifying links (ACTION = 1).**
+**10. Check for required attributes on modifying links (ACTION = 1).**
 
 If directions is equal to 1 or 2, then all "2" fields should be empty. If directions is equal to 3, then all "2" fields should be filled. 
 
