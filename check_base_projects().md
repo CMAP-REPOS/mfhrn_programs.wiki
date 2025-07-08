@@ -8,21 +8,21 @@ Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 
 ## Duplicate Check
 
-### Duplicate TIPID + ABB combinations are not allowed.**
+### Duplicate TIPID + ABB combinations are not allowed.
 
 Each combination of TIPID + ABB must be unique, as a link is only allowed to be in single state after a project is applied. If there are duplicates, the USE field is set to 0 until the table is changed for it to be unique. 
 
 ## Individual Row Check
 
-- **Certain fields should only have integer values.**
+### Certain fields should only have integer values.
 
 Due to ACTION_CODE, NEW_DIRECTIONS, NEW_TYPE1&2, NEW_AMPM1&2, and MODES being stored as TEXT fields in the table, there aren't technical restrictions on what can be written. However, logically, they must be able to be converted to a integer. 
 
-- **Each TIPID must reference a project in the hwyproj table.**
+### Each TIPID must reference a project in the hwyproj table.
 
-- **Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class.**
+### Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class.
 
-- **Rows must have values within a certain range.**
+### Rows must have values within a certain range.
 
 geq- greater than or equal to
 
@@ -41,33 +41,33 @@ geq- greater than or equal to
 |NEW_TOLLDOLLARS| geq 0|
 |NEW_MODES| 0, 1, 2, 3, 4, 5|
 
-- **Skeleton links must have either action 2 or 4 applied to them.**
+### Skeleton links must have either action 2 or 4 applied to them.
 
 Conversely, regular links must have either action 1 or 3 applied to them.
 
-- **REP_ANODE + REP_BNODE should only be filled in for action code 2**
+### REP_ANODE + REP_BNODE should only be filled in for action code 2. 
 
-- **Links with action code 2 and 3 must have all 0s.**
+### Links with action code 2 and 3 must have all 0s.
 
 There cannot be unusable attribute values on replace links (ACTION = 2) or delete links (ACTION = 3). 
 
-- **Links with action code 1 cannot have all 0s.**
+### Links with action code 1 cannot have all 0s.
 
 If all the attributes are 0, then it isn't doing anything. 
 
-- **If a skeleton link is replacing a regular link, that regular link must exist first.**
+### If a skeleton link is replacing a regular link, that regular link must exist first.
 
 Missing or invalid replace node values. 
 
-- **If (ACTION = 4), then there are certain required attributes.**
+### If (ACTION = 4), then there are certain required attributes.
 
 NEW_DIRECTIONS, NEW_TYPE1, NEW_AMPM1, NEW_THRULANES1, NEW_THRULANEWIDTH1, and NEW_MODES should always be filled in. NEW_TYPE1 will determine if NEW_POSTEDSPEED1 is needed. 
 
-- **If NEW_DIRECTIONS = 1 or 2, then there should not be unusable attributes.**
+### If NEW_DIRECTIONS = 1 or 2, then there should not be unusable attributes.
 
 If NEW_DIRECTIONS is equal to 1 or 2, then all "2" fields should be empty. This is true no matter if the action is 1 or 4. 
 
-- **If NEW_DIRECTIONS = 3, then there are required attributes.**
+### If NEW_DIRECTIONS = 3, then there are required attributes.**
 
 If NEW_DIRECTIONS is equal to 3, then all "2" fields should be filled (with NEW_TYPE2 determining if NEW_POSTEDSPEED2 is needed). This true no matter if the action is 1 or 4. 
 
