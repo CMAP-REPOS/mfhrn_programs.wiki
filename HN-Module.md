@@ -27,7 +27,7 @@ The HN module refers to a1_HN.py. This file contains the HighwayNetwork class, w
 
 ### Helper
 
-There are multiple helper functions to do miscellaneous tasks. 
+There are multiple helper methods which help the main methods. 
 
 1. **del_rcs()**: deletes the relationship classes specified by rel_classes out of current_gdb. 
 2. **del_bus()**: deletes the bus files specified by bus_files out of the current_gdb. 
@@ -36,7 +36,7 @@ There are multiple helper functions to do miscellaneous tasks.
 
 ### Main
 
-These are the building blocks for the rest of the scripts. Each has its own page to further elaborate on its function. 
+These are the building blocks for the rest of the scripts.
 
 1. **[[generate_base_year()]]**: makes a copy of the GDB in the output directory with the relationships removed. 
 2. **[[check_base_links()]]**: checks the validity of the base highway links. 
