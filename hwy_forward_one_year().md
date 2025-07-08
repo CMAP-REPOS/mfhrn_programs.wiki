@@ -27,3 +27,10 @@ In 2020's highway link coding, it's now $base + action1$. So in the project tabl
 $$base + action1 + action2 - (base + action1) = action2 = 1$$
 
 Thus, now action code 4 being applied to a skeleton link, becomes action code 1 being applied to a regular link. 
+
+
+**4. If a skeleton link has action code 2 applied to it, then it should not already exist.**  
+
+That means the skeleton link cannot have been added (code 4) in a previous year.
+
+**5. If a regular link changes to a skeleton link, then it cannot change back to a regular link.** 
