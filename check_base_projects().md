@@ -8,7 +8,7 @@ Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 
 ## Duplicate Check
 
-**- Duplicate TIPID + ABB combinations are not allowed.**
+- **Duplicate TIPID + ABB combinations are not allowed.**
 
 Each combination of TIPID + ABB must be unique, as a link is only allowed to be in single state after a project is applied. If there are duplicates, the USE field is set to 0 until the table is changed for it to be unique. 
 
