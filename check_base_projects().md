@@ -67,7 +67,7 @@ If directions is equal to 1 or 2, then all "2" fields should be empty.
 
 If directions is equal to 3, then all "2" fields should be filled (with new_type2 determining if new_postedspeed2 is needed). 
 
-**12. Check for valid attributes on new links (ACTION = 4) where directions = 1 or 2.**
+**12. Check for directions flag on new links (ACTION = 4).**
 
 **check for "1" which is not actually modifying the data / doing incorrect things like create negative coding**
 
