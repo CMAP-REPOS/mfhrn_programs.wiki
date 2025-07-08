@@ -22,8 +22,10 @@ Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 - **Links with ACTION_CODE = 1 cannot have all 0s:** If all the attributes are 0, then it isn't doing anything. 
 - **Links with ACTION_CODE = 2 must have valid replace node values:** otherwise there is nothing to replace! 
 - **Links with ACTION_CODE = 4 must have required attributes filled in:** NEW_DIRECTIONS, NEW_TYPE1, NEW_AMPM1, NEW_THRULANES1, NEW_THRULANEWIDTH1, and NEW_MODES should always be filled in. NEW_TYPE1 will determine if NEW_POSTEDSPEED1 is needed. 
+- **Links with NEW_DIRECTIONS = 1 or 2 should not have unusable '2' attributes:** This is true no matter if the action is 1 or 4. 
+- **Links with NEW_DIRECTIONS = 3 should have all required '2' attributes filled in:** This is true no matter if the action is 1 or 4. NEW_TYPE2 will determine if NEW_POSTEDSPEED2 is needed. 
 
-**Valid Attributes** 
+### Valid Attribute Table  
 
 | Field | Range |
 |-------|---------------------------|
@@ -40,15 +42,7 @@ Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 |NEW_TOLLDOLLARS| geq 0|
 |NEW_MODES| 0, 1, 2, 3, 4, 5|
 
-
-
-### If NEW_DIRECTIONS = 1 or 2, then there should not be unusable attributes.
-
-If NEW_DIRECTIONS is equal to 1 or 2, then all "2" fields should be empty. This is true no matter if the action is 1 or 4. 
-
-### If NEW_DIRECTIONS = 3, then there are required attributes.**
-
-If NEW_DIRECTIONS is equal to 3, then all "2" fields should be filled (with NEW_TYPE2 determining if NEW_POSTEDSPEED2 is needed). This true no matter if the action is 1 or 4. 
+*geq- greater than or equal to 
 
 
 
