@@ -26,6 +26,7 @@ Any violation of these will result in the USE field being set to 0.
 - **Links with ACTION_CODE = 4 must have required attributes filled in:** NEW_DIRECTIONS, NEW_TYPE1, NEW_AMPM1, NEW_THRULANES1, NEW_THRULANEWIDTH1, and NEW_MODES should always be filled in. NEW_TYPE1 will determine if NEW_POSTEDSPEED1 is needed. 
 - **Links with NEW_DIRECTIONS = 1 or 2 should not have unusable '2' attributes:** This is true no matter if the action is 1 or 4. 
 - **Links with NEW_DIRECTIONS = 3 should have all required '2' attributes filled in:** This is true no matter if the action is 1 or 4. NEW_TYPE2 will determine if NEW_POSTEDSPEED2 is needed. 
+- **Links with ACTION_CODE = 1 must deal with this very specific situation:** if TYPE1 USED to be 7 and didn't have a POSTEDSPEED1, and there is a NEW_TYPE1, then there MUST be a NEW_POSTEDSPEED1. (this is also true of the '2' version). 
 
 ### Valid Attribute Table  
 
@@ -43,12 +44,6 @@ Any violation of these will result in the USE field being set to 0.
 |ADD_RRGRADECROSS| -1, 0, 1|
 |NEW_TOLLDOLLARS| geq 0|
 |NEW_MODES| 0, 1, 2, 3, 4, 5|
-
-*geq- greater than or equal to 
-
-
-
-**check for "1" which is not actually modifying the data / doing incorrect things like create negative coding**
 
 ## Row Combination Check 
 
