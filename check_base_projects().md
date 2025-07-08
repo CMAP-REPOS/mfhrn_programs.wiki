@@ -59,9 +59,9 @@ If all the attributes are 0, then it isn't doing anything.
 
 Missing or invalid replace node values. 
 
-**10. Check for valid attributes on modifying links (ACTION = 1) where directions = 1 or 2.**
+**10. Check for valid attributes on links where directions = 1 or 2.**
 
-If directions is equal to 1 or 2, then all "2" fields should be empty. 
+If directions is equal to 1 or 2, then all "2" fields should be empty (this is true no matter if action code is equal to 1 or 4). 
 
 **11. Check for valid attributes on modifying links (ACTION = 1) where directions = 3.**
 
