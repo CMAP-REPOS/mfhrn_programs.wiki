@@ -51,7 +51,7 @@ Conversely, regular links must have either action 1 or 3 applied to them.
 
 There cannot be unusable attribute values on replace links (ACTION = 2) or delete links (ACTION = 3). 
 
-**8. Links with action code 1 cannot have all 0s." 
+**8. Links with action code 1 cannot have all 0s.**
 
 If all the attributes are 0, then it isn't doing anything. 
 
