@@ -18,7 +18,7 @@ Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 - **Rows must have values within a certain range:** see table at the end of the section. 
 - **Skeleton links must have either action 2 or 4 applied to them:** conversely, regular links must have either action 1 or 3 applied to them.
 - **REP_ANODE + REP_BNODE should only be filled in for ACTION_CODE =  2.**
-- **Links with ACTION_CODE = 2 and 3 must have all 0s:** there cannot be unusable attribute values on replace links (ACTION = 2) or delete links (ACTION = 3). 
+- **Links with ACTION_CODE = 2 and 3 must have all 0s:** there cannot be unusable attribute values on replace links (ACTION_CODE = 2) or delete links (ACTION_CODE = 3). 
 
 
 | Field | Range |
