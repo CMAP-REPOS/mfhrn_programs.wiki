@@ -12,6 +12,8 @@ Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 
 ## Individual Row Check
 
+Any violation of these will result in the USE field being set to 0. 
+
 - **Certain fields should only have integer values:** due to ACTION_CODE, NEW_DIRECTIONS, NEW_TYPE1&2, NEW_AMPM1&2, and MODES being stored as TEXT fields in the table, there aren't technical restrictions on what can be written. However, logically, they must be able to be converted to a integer. 
 - **Each TIPID must reference a project in the hwyproj table.**
 - **Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class.**
@@ -20,7 +22,7 @@ Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 - **REP_ANODE + REP_BNODE should only be filled in for ACTION_CODE =  2.**
 - **Links with ACTION_CODE = 2 and 3 must have all 0s:** there cannot be unusable attribute values on replace links (ACTION_CODE = 2) or delete links (ACTION_CODE = 3). 
 - **Links with ACTION_CODE = 1 cannot have all 0s:** If all the attributes are 0, then it isn't doing anything. 
-- **Links with ACTION_CODE = 2 must have valid replace node values:** otherwise there is nothing to replace! 
+- **Links with ACTION_CODE = 2 must have valid replace node values:** otherwise there is nothing to replace. 
 - **Links with ACTION_CODE = 4 must have required attributes filled in:** NEW_DIRECTIONS, NEW_TYPE1, NEW_AMPM1, NEW_THRULANES1, NEW_THRULANEWIDTH1, and NEW_MODES should always be filled in. NEW_TYPE1 will determine if NEW_POSTEDSPEED1 is needed. 
 - **Links with NEW_DIRECTIONS = 1 or 2 should not have unusable '2' attributes:** This is true no matter if the action is 1 or 4. 
 - **Links with NEW_DIRECTIONS = 3 should have all required '2' attributes filled in:** This is true no matter if the action is 1 or 4. NEW_TYPE2 will determine if NEW_POSTEDSPEED2 is needed. 
@@ -47,14 +49,6 @@ Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 
 
 **check for "1" which is not actually modifying the data / doing incorrect things like create negative coding**
-
-**Missing required attributes on new links (ACTION = 4)** 
-
-**If DIRECTIONS == 1 or 2, all of the '2' columns (e.g., 'THRULANES2', 'FEET2') should be empty (if 1 or 4)** 
-
-If DIRECTIONS == 3, all of the '1' and '2' columns should be filled (if 4) #thankstim
-
-If the directions flag is changing to 3, then all of the '2' columns should be filled in. -- > when updating the years you need to consider what happens if the directions flag is changing. 
 
 ## Row Combination Check 
 
