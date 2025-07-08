@@ -6,7 +6,7 @@ The method checks the table in 3 stages. The first is the Priority Key check, wh
 
 Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 
-## Priority Key Check
+## Duplicate Check
 
 **1. Duplicate TIPID + ABB combinations are not allowed.**
 
