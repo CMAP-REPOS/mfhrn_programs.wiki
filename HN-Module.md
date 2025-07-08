@@ -41,5 +41,5 @@ These are the building blocks for the rest of the scripts.
 1. **[[generate_base_year()]]**: makes a copy of the GDB in the output directory with the relationships removed. 
 2. **[[check_base_links()]]**: checks the validity of the base highway links. 
 3. **[[check_base_projects()]]**: checks the validity of the base highway project coding.  
-4. **[[build_future_hwys]]**: builds the network for the years specified in the years csv. 
-5. **[[generate_hwy_files]]**: generates the highway files for the EMME model. 
+4. **[[build_future_hwys()]]**: builds the network for the years specified in the years csv. 
+5. **[[generate_hwy_files()]]**: generates the highway files for the EMME model. 
