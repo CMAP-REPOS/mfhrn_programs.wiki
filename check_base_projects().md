@@ -49,7 +49,7 @@ Conversely, regular links must have either action 1 or 3 applied to them.
 
 **7. Links with action code 2 and 3 must have all 0s.**
 
-unusable attribute values on replace links (ACTION = 2)
+There cannot be unusable attribute values on replace links (ACTION = 2) or delete links (ACTION = 3). 
 
 **8. If a skeleton link is replacing a regular link, that regular link must exist first.**
 
