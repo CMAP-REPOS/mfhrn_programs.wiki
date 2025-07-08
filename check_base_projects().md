@@ -69,6 +69,8 @@ If the directions flag is changing to 3, then all of the '2' columns should be f
 
 CANNOT CAUSE DUPLICATES!!
 
+is 2 really replacing the nodes? 
+
 **1. Duplicate ANODE-BNODE coding within a single year (allowed but must be checked )**  
 Esp 1+1 and 4+4 cannot conflict. 
 
@@ -96,9 +98,3 @@ There was no corresponding deletion. In this method I therefore add that deletio
 **3. action 2 --> should really be action 4**
 
 the weird situation where... 1 + 2 + 3
-
-**4. If a skeleton link has action code 2 applied to it, then it should not already exist.**  
-
-That means the skeleton link cannot have been added (code 4) in a previous year.
-
-**5. If a regular link changes to a skeleton link, then it cannot change back to a regular link.** 
