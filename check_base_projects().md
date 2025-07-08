@@ -13,14 +13,9 @@ Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 ## Individual Row Check
 
 - **Certain fields should only have integer values:** Due to ACTION_CODE, NEW_DIRECTIONS, NEW_TYPE1&2, NEW_AMPM1&2, and MODES being stored as TEXT fields in the table, there aren't technical restrictions on what can be written. However, logically, they must be able to be converted to a integer. 
-
-### Each TIPID must reference a project in the hwyproj table.
-
-### Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class.
-
-### Rows must have values within a certain range.
-
-geq- greater than or equal to
+- **Each TIPID must reference a project in the hwyproj table.**
+- **Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class.**
+- **Rows must have values within a certain range:** see table at the end of the section (where geq = greater than equal to). 
 
 | Field | Range |
 |-------|---------------------------|
