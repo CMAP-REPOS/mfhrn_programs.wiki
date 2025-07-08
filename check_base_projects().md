@@ -59,9 +59,13 @@ If all the attributes are 0, then it isn't doing anything.
 
 Missing or invalid replace node values. 
 
-**10. Check for required attributes on modifying links (ACTION = 1).**
+**10. Check for required attributes on modifying links (ACTION = 1) where directions = 1 or 2.**
 
-If directions is equal to 1 or 2, then all "2" fields should be empty. If directions is equal to 3, then all "2" fields should be filled. 
+If directions is equal to 1 or 2, then all "2" fields should be empty. 
+
+**11. Check for required attributes on modifying links (ACTION = 1) where directions = 3.**
+
+If directions is equal to 3, then all "2" fields should be filled (with new_type2 determining if new_postedspeed2 is needed). 
 
 **10. Check for required attributes on new links (ACTION = 4).**
 
