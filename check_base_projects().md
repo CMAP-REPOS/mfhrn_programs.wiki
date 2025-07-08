@@ -63,7 +63,7 @@ Missing or invalid replace node values.
 
 If directions is equal to 1 or 2, then all "2" fields should be empty. This is true no matter if the action is 1 or 4. 
 
-**11. Check for required attributes on modifying links (ACTION = 1) where directions = 3.**
+**11. Check for required attributes on links where directions = 3.**
 
 If directions is equal to 3, then all "2" fields should be filled (with new_type2 determining if new_postedspeed2 is needed). This true no matter if the action is 1 or 4. 
 
