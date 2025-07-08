@@ -55,6 +55,10 @@ There cannot be unusable attribute values on replace links (ACTION = 2) or delet
 
 Missing or invalid replace node values. 
 
+**9. Check for required attributes on modifying links (ACTION = 1). 
+
+**10. Check for required attributes on new links (ACTION = 4). 
+
 **check for "1" which is not actually modifying the data / doing incorrect things like create negative coding**
 
 **Missing required attributes on new links (ACTION = 4)** 
