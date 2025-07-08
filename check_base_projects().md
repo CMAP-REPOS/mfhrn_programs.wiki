@@ -8,14 +8,15 @@ Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 
 ## Duplicate Check
 
-- **Duplicate TIPID + ABB combinations are not allowed**: Each combination of TIPID + ABB must be unique, as a link is only allowed to be in single state after a project is applied. If there are duplicates, the USE field is set to 0 until the table is changed for it to be unique. 
+- **Duplicate TIPID + ABB combinations are not allowed:** Each combination of TIPID + ABB must be unique, as a link is only allowed to be in single state after a project is applied. If there are duplicates, the USE field is set to 0 until the table is changed for it to be unique. 
 
 ## Individual Row Check
 
-- **Certain fields should only have integer values:** Due to ACTION_CODE, NEW_DIRECTIONS, NEW_TYPE1&2, NEW_AMPM1&2, and MODES being stored as TEXT fields in the table, there aren't technical restrictions on what can be written. However, logically, they must be able to be converted to a integer. 
+- **Certain fields should only have integer values:** due to ACTION_CODE, NEW_DIRECTIONS, NEW_TYPE1&2, NEW_AMPM1&2, and MODES being stored as TEXT fields in the table, there aren't technical restrictions on what can be written. However, logically, they must be able to be converted to a integer. 
 - **Each TIPID must reference a project in the hwyproj table.**
 - **Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class.**
-- **Rows must have values within a certain range:** see table at the end of the section (where geq = greater than equal to). 
+- **Rows must have values within a certain range:** see table at the end of the section. 
+- **Skeleton links must have either action 2 or 4 applied to them:** conversely, regular links must have either action 1 or 3 applied to them.
 
 | Field | Range |
 |-------|---------------------------|
@@ -32,9 +33,7 @@ Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 |NEW_TOLLDOLLARS| geq 0|
 |NEW_MODES| 0, 1, 2, 3, 4, 5|
 
-### Skeleton links must have either action 2 or 4 applied to them.
 
-Conversely, regular links must have either action 1 or 3 applied to them.
 
 ### REP_ANODE + REP_BNODE should only be filled in for action code 2. 
 
