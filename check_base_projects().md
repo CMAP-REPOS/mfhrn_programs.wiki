@@ -67,6 +67,8 @@ If the directions flag is changing to 3, then all of the '2' columns should be f
 
 ## Row Combination Check 
 
+CANNOT CAUSE DUPLICATES!!
+
 **1. Duplicate ANODE-BNODE coding within a single year (allowed but must be checked )**  
 Esp 1+1 and 4+4 cannot conflict. 
 
