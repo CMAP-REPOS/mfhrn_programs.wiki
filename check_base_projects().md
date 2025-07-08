@@ -20,7 +20,9 @@ Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 - **REP_ANODE + REP_BNODE should only be filled in for ACTION_CODE =  2.**
 - **Links with ACTION_CODE = 2 and 3 must have all 0s:** there cannot be unusable attribute values on replace links (ACTION_CODE = 2) or delete links (ACTION_CODE = 3). 
 - **Links with ACTION_CODE = 1 cannot have all 0s:** If all the attributes are 0, then it isn't doing anything. 
+- **If a skeleton link is replacing a regular link, that regular link must exist first:** ACTION_CODE 2 cannot be associated with missing or invalid replace node values. 
 
+**Valid Attributes** 
 
 | Field | Range |
 |-------|---------------------------|
@@ -39,10 +41,6 @@ Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 
 
 
-
-### If a skeleton link is replacing a regular link, that regular link must exist first.
-
-Missing or invalid replace node values. 
 
 ### If (ACTION = 4), then there are certain required attributes.
 
