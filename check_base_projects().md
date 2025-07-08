@@ -14,15 +14,15 @@ Each combination of TIPID + ABB must be unique, as a link is only allowed to be 
 
 ## Individual Row Check
 
-**- Certain fields should only have integer values.**
+- **Certain fields should only have integer values.**
 
 Due to ACTION_CODE, NEW_DIRECTIONS, NEW_TYPE1&2, NEW_AMPM1&2, and MODES being stored as TEXT fields in the table, there aren't technical restrictions on what can be written. However, logically, they must be able to be converted to a integer. 
 
-**- Each TIPID must reference a project in the hwyproj table.**
+- **Each TIPID must reference a project in the hwyproj table.**
 
-**- Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class.**
+- **Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class.**
 
-**- Rows must have values within a certain range.**
+- **Rows must have values within a certain range.**
 
 geq- greater than or equal to
 
