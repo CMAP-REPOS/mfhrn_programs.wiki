@@ -34,3 +34,8 @@ Thus, now action code 4 being applied to a skeleton link, becomes action code 1 
 That means the skeleton link cannot have been added (code 4) in a previous year.
 
 **5. If a regular link changes to a skeleton link, then it cannot change back to a regular link.** 
+
+
+**3. action 2 --> should really be action 4**
+
+the weird situation where... 1 + 2 + 3
