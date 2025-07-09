@@ -46,7 +46,7 @@ However, in the MHN wiki, 2 is defined as "replace" while 4 is defined as "add."
 > Action code 4 is applied to new links (skeleton links), which have no attributes except miles and directions.
 
 
-Action code 2 is special, because it's really two actions which are coupled together. You can think of action code 2 as a special version of 4, that is always associated with a 3. In the diagram above, links B and C have action code 2 applied to them; this means that they go from skeleton to regular links, but they get their attributes from link A. However, link A has action code 3 applied to it, since it goes from a regular link to a skeleton link. 
+Action code 2 is special, because while action codes 1, 3, and 4 only depend on 1 link, action code 2 involves 2. Action code takes the attributes of 1 link and applies them to another link, so there are a few situations to consider. For example, if action code 2 is being applied to link A, taking the attributes from link B: 
 
-Since action code 2 does not allow attribute changes, if you're doing something like adding a new lane AND creating an intersection, then use 4 instead of 2 (for the replacement link(s)) and pair it with 3 (for the link which will be replaced). 
-
+- Very often, link B would be deleted (action code 3), in the spirit of replacement. However, there are a few cases where B is not also deleted. 
+- Link A has no way of knowing what happened to link B before. For example, if somebody intended to replace link B in its 2015 state, but a change was made to link B in 2017 and the replacement was applied in 2018, then link A would use these new attributes instead.  
