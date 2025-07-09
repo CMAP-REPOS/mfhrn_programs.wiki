@@ -49,6 +49,10 @@ Any violation of these will result in the USE field being set to 0.
 
 CANNOT CAUSE DUPLICATES!!
 
+For any 1 skeleton link, it should be decided whether 2 or 4 is being applied to it. 
+
+## Warnings
+
 is 2 really replacing the nodes? 
 
 **1. Duplicate ANODE-BNODE coding within a single year (allowed but must be checked )**  
@@ -80,4 +84,3 @@ There was no corresponding deletion. In this method I therefore add that deletio
 the weird situation where... 1 + 2 + 3
 
 
-For any 1 skeleton link, it should be decided whether it should be 2 or 4 being applied to it. 
