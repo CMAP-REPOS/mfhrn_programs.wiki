@@ -25,7 +25,7 @@ The projects consist of an action code being applied to a base link. The project
 ![A graphic describing the project action codes](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/action_codes.jpg)
 
 - **Action Code 1: Modify** - a regular link becomes a regular link with different attributes. 
-- **Action Code 2: Replace** - will be explained more in depth below. 
+- **Action Code 2: Replace** - a skeleton link becomes a regular link.  
 - **Action Code 3: Delete** - a regular link becomes a skeleton link. 
 - **Action Code 4: Add** - a skeleton link becomes a regular link. 
 
@@ -36,6 +36,13 @@ In the project table, only regular links (ABB ending with 1) are allowed to have
 Since any project can become discontinued, **projects are independent from each other**. The action code is reflected on how it will change the base link, and no project builds on information from another project. 
 
 ## 2 vs. 4
+
+In the diagram, 2 and 4 both do the same thing, changing a skeleton link to a regular link. 
+
+However, in the MHN wiki, 2 is defined as "replace" while 4 is defined as "add." 
+
+> Action code 2 is used when new links replace an old link without any change in its attributes (such as when a new intersection is introduced into the network). This action code requires that replace_anode and replace_bnode are filled in; these represent the nodes of the link where the attributes will be drawn from.
+
 
 Action code 2 is special, because it's really two actions which are coupled together. You can think of action code 2 as a special version of 4, that is always associated with a 3. In the diagram above, links B and C have action code 2 applied to them; this means that they go from skeleton to regular links, but they get their attributes from link A. However, link A has action code 3 applied to it, since it goes from a regular link to a skeleton link. 
 
