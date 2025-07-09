@@ -78,3 +78,6 @@ There was no corresponding deletion. In this method I therefore add that deletio
 **3. action 2 --> should really be action 4**
 
 the weird situation where... 1 + 2 + 3
+
+
+For any 1 skeleton link, it should be decided whether it should be 2 or 4 being applied to it. 
