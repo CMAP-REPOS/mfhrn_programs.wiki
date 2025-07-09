@@ -33,7 +33,7 @@ Any violation of these will result in the USE field being set to 0.
 - **Links with potential to become duplicates cannot have NEW_DIRECTIONS > 1**: if both ANODE-BNODE and BNODE-ANODE exist in the base links, then they are not allowed to become bidirectional. 
 - **Links with ACTION_CODE = 1 must deal with this very specific situation:** if TYPE1 USED to be 7 and didn't have a POSTEDSPEED1, and there is a NEW_TYPE1, then there MUST be a NEW_POSTEDSPEED1. (this is also true of the '2' version). 
 
-Finally, a violation of this will result in a warning: 
+Finally, a violation of these will result in a warning: 
 
 - **Links with ACTION_CODE = 1 should not have all 0s:** If all the attributes are 0, then it isn't doing anything. This is let off with a warning because it's harmless, but it should be reviewed. 
 - **Links with potential duplication issues should be reviewed by hand:** While I have error checking in place, it might be best to review this by hand too. 
@@ -57,9 +57,10 @@ Finally, a violation of this will result in a warning:
 
 ## Row Combination Check 
 
-For any 1 skeleton link, it should be decided whether 2 or 4 is being applied to it. 
+A violation of this will result in an error: 
 
-## Warnings
+- **For any 1 skeleton link, it should be decided whether 2 or 4 is being applied to it:** While projects are independent, it's best the set of links which have action code 2 applied to them and the set of links which have action code 4 applied to them are mutually exclusive. It should be decided whether this link will inherit the attributes of another link, or if it is completely new. 
+
 
 is 2 really replacing the nodes? 
 
