@@ -59,31 +59,8 @@ Finally, a violation of these will result in a warning:
 
 A violation of this will result in an error: 
 
-- **For any 1 skeleton link, it should be decided whether 2 or 4 is being applied to it:** While projects are independent, it's best the set of links which have action code 2 applied to them and the set of links which have action code 4 applied to them are mutually exclusive. It should be decided whether this link will inherit the attributes of another link, or if it is completely new. 
+- **For any 1 skeleton link, it should be decided whether 2 or 4 is being applied to it:** While projects are independent, it's best that a skeleton link doesn't have both 2 or 4 applied to it. It should be decided whether this link will inherit the attributes of another link, or if it is completely new. 
 
+A violation of this will result in a warning:
 
-is 2 really replacing the nodes? 
-
-**1. Duplicate ANODE-BNODE coding within a single year (allowed but must be checked )**  
-Esp 1+1 and 4+4 cannot conflict. 
-
-**2. If a skeleton link is replacing a regular link, then that regular link MUST be deleted along with it.** 
-
-For example: 
-
-| ABB | ACTION_CODE | TIPID | REP_ABB | COMPLETION_YEAR |
-|-----|-------------|-------|---------|-----------------|
-| 0-1 | 2           | 5     | 0-2     | 2020            |
-| 1-2 | 2           | 5     | 0-2     | 2020            |
-| 0-2 | 3           | 5     |         | 2020            |
-
-This is a simplified version of the project table (REP_ABB is shorthand REP_ANODE + REP_BNODE). You can see that since 0-2 is being replaced by 0-1 and 1-2 in TIPID 5 which is being completed in 2020, then 0-2 HAS to be deleted along with it. 
-
-When I did my initial analysis, 165/168 (98%) of the data were like that. However, the other 3 (2%) were like this:
-
-| ABB | ACTION_CODE | TIPID | REP_ABB | COMPLETION_YEAR |
-|-----|-------------|-------|---------|-----------------|
-| 0-1 | 2           | 5     | 0-2     | 2020            |
-| 1-2 | 2           | 5     | 0-2     | 2020            |
-
-There was no corresponding deletion. In this method I therefore add that deletion row if it wasn't already there, and note it in the output file base_project_table_notes.txt. This is really something that should be caught when highway projects are imported, because it is either a mistake or indicates that action code 4 would have been more appropriate. 
+- **If a skeleton link is replacing a regular link, usually the regular link is deleted with it**: In the vast majority of cases, if link A is replacing link B, then link A has 2 applied to it and link B has 3 applied to it. However, in some cases, link B does not have 3 applied to it. These cases are flagged in case you did, in fact, want to delete B. 
