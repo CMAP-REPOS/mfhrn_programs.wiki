@@ -34,7 +34,6 @@ Any violation of these will result in the USE field being set to 0.
 Finally, a violation of this will result in a warning: 
 
 - **Links with ACTION_CODE = 1 should not have all 0s:** If all the attributes are 0, then it isn't doing anything. This is let off with a warning because it's harmless, but it should be reviewed. 
-- **Links with potential to become duplicates should be reviewed:** While there is error checking in place, also check by hand to be safe. 
 
 ### Valid Attribute Table  
 
