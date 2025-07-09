@@ -25,21 +25,14 @@ The HN module refers to a1_HN.py. This file contains the HighwayNetwork class, w
 
 ## Methods
 
-### Helper
-
-There are multiple helper methods which help the main methods. 
+These are the building blocks for the rest of the scripts.
 
 1. **del_rcs()**: deletes the relationship classes specified by rel_classes out of current_gdb. 
 2. **del_bus()**: deletes the bus files specified by bus_files out of the current_gdb. 
 3. **get_hwy_dfs()**: reads hwylink_df, hwynode_df, hwyproj_df, and hwyproj_years_df from the data in current_gdb. 
 4. **[[hwy_forward_one_year()]]**: moves the highway base year up one year. 
-
-### Main
-
-These are the building blocks for the rest of the scripts.
-
-1. **[[generate_base_year()]]**: makes a copy of the GDB in the output directory with the relationships removed. 
-2. **[[check_base_links()]]**: checks the validity of the base highway links. 
-3. **[[check_base_projects()]]**: checks the validity of the base highway project coding.  
-4. **[[build_future_hwys()]]**: builds the network for the years specified in the years csv. 
-5. **[[generate_hwy_files()]]**: generates the highway files for the EMME model. 
+5. **[[generate_base_year()]]**: makes a copy of the GDB in the output directory with the relationships removed. 
+6. **[[check_base_links()]]**: checks the validity of the base highway links. 
+7. **[[check_base_projects()]]**: checks the validity of the base highway project coding.  
+8. **[[build_future_hwys()]]**: builds the network for the years specified in the years csv. 
+9. **[[generate_hwy_files()]]**: generates the highway files for the EMME model. 
