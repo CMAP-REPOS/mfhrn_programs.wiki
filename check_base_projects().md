@@ -6,6 +6,8 @@ If a row is determined to be invalid, it will be considered an error and its "US
 
 The method checks the table in 3 stages. The first is the Priority Key check, which determines that each row in the table can be uniquely identified by its TIPID-ABB combination. The second is the Individual Row check, which determines that each row does not contain invalid values. The third is the Row Combination check, which checks for combinations of rows which are not allowed. 
 
+Special care is given to links with potential for duplication. Ex. both 18524-18543-0 and 18543-18524-0 are present in the base links. It must be checked that neither of their directions flags are set to 2. 
+
 Note: the TOD field is so chaotic that I don't even know how to check it. :sob:
 
 ## Priority Key Check
