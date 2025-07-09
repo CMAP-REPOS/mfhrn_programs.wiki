@@ -1,6 +1,6 @@
 With this method, the integrity of the project table will be checked.
 
-If a row is determined to be completely invalid, its "USE" field will be set to 0 (the default is 1). The "NOTES" field will also be populated with a small description of what went wrong. Otherwise, a fix will be suggested and the "NOTES" field will be populated with a small description of the fix. In the output folder, a text file called "base_project_table_warnings.txt" will be created that summarizes everything that went wrong. 
+If a row is determined to be completely invalid, it will be considered an error and its "USE" field will be set to 0 (the default is 1). The "NOTES" field will also be populated with a small description of the error. Otherwise, if a row is determined to be valid but strange, it will be considered a warning. Its "USE" field will stay as 1, but the "NOTES" field will be populated with a small description of the warning. In the output folder, a text file called "base_project_table_errors.txt" will be created that summarizes all the errors and warnings.  
 
 The method checks the table in 3 stages. The first is the Duplicate check, which determines that each row in the table can be uniquely identified by its TIPID-ABB combination. The second is the Individual Row check, which determines that each row does not contain invalid values. The third is the Row Combination check, which checks for combinations of rows which are not allowed. 
 
