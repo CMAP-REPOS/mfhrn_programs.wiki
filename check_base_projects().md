@@ -59,5 +59,5 @@ Finally, a violation of these will result in a warning:
 
 A violation of these will result in warnings:
 
-- **For any 1 skeleton link, if it's being both added and replaced it should be done carefully:** If, say, a link has both ACTION_CODE = 2 and ACTION_CODE = 4 please make sure you're comfortable with the interpretation of this behavior described in [[hwy_forward_one_year()]].
+- **For any 1 skeleton link, if it's being both added and replaced it should be done carefully:** If, say, a link has both ACTION_CODE = 2 and ACTION_CODE = 4 being applied to it please make sure you're comfortable with the interpretation of this behavior described in [[hwy_forward_one_year()]].
 - **If a skeleton link is replacing a regular link, usually the regular link is deleted with it**: In the vast majority of cases, if link A is replacing link B, then link A has 2 applied to it and link B has 3 applied to it. However, in some cases, link B does not have 3 applied to it. These cases are flagged in case you did, in fact, want to delete B. 
