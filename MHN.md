@@ -43,6 +43,8 @@ However, in the MHN wiki, 2 is defined as "replace" while 4 is defined as "add."
 
 > Action code 2 is used when new links replace an old link without any change in its attributes (such as when a new intersection is introduced into the network). This action code requires that replace_anode and replace_bnode are filled in; these represent the nodes of the link where the attributes will be drawn from.
 
+> Action code 4 is applied to new links (skeleton links), which have no attributes except miles and directions.
+
 
 Action code 2 is special, because it's really two actions which are coupled together. You can think of action code 2 as a special version of 4, that is always associated with a 3. In the diagram above, links B and C have action code 2 applied to them; this means that they go from skeleton to regular links, but they get their attributes from link A. However, link A has action code 3 applied to it, since it goes from a regular link to a skeleton link. 
 
