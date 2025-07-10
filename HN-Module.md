@@ -32,7 +32,7 @@ These are the building blocks for the rest of the scripts.
 3. **get_hwy_dfs()**: reads hwylink_df, hwynode_df, hwyproj_df, and hwyproj_years_df from the data in current_gdb. 
 4. **[[generate_base_year()]]**: makes a copy of the GDB in the output directory with the relationships removed. 
 5. **[[check_base_links()]]**: checks the validity of the base highway links. 
-6. **[[check_base_projects()]]**: checks the validity of the base highway project coding.  
-7. **[[hwy_forward_one_year()]]**: moves the highway base year up one year. 
-8. **[[build_future_hwys()]]**: builds the network for the years specified in the years csv. 
-9. **[[generate_hwy_files()]]**: generates the highway files for the EMME model. 
+6. **[[check_base_projects()]]**: checks the validity of the base highway project coding. (translates coding_overlap.sas and import_highway_projects_2.sas) 
+7. **[[hwy_forward_one_year()]]**: moves the highway base year up one year.
+8. **[[build_future_hwys()]]**: builds the network for the years specified in the years csv. (translates process_highway_coding.sas and the first half of generate_highway_files_2.sas) 
+9. **[[generate_hwy_files()]]**: generates the highway files for the EMME model. (translates the second half of generate_highway_files_2.sas) 
