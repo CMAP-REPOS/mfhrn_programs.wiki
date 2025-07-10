@@ -2,17 +2,11 @@ Here, the base links and nodes will be checked. If any errors are found, they wi
 
 ## Nodes
 
-A violation of these rules will result in errors:
 
 - **Each NODE ID must be unique**- nodes cannot share IDs. 
-
-A violation of this rule will result in a warning: 
-
--**Nodes should not be disconnected** - if a node does not appear as the ANODE or BNODE of any link, then it is extraneous. 
+- **Nodes must not be disconnected** - if a node does not appear as the ANODE or BNODE of any link, then it is extraneous. 
 
 ## Links
-
-A violation of these rules will result in errors:
 
 - **ANODE and BNODE must be present in the node feature class** - A link must have valid end nodes. 
 - **ANODE-BNODE combos must be unique**- one link cannot have ABB ANODE-BNODE-0 and another link ABB ANODE-BNODE-1. A link must have a unique ANODE-BNODE combo, and it must be in only 1 state (regular or existing). 
