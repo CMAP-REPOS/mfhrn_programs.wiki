@@ -63,3 +63,5 @@ A violation of these will result in warnings:
 - **If a skeleton link is replacing a regular link, usually the regular link is deleted with it**: In the vast majority of cases, if link A is replacing link B, then link A has 2 applied to it and link B has 3 applied to it. However, in some cases, link B does not have 3 applied to it. These cases are flagged in case you did, in fact, want to delete B. 
 
 Note: it is possible for a row to have both of these warnings. Unfortunately, there is only room for 1 warning in the "NOTES" field.
+
+TODO: possibly add a warning if there are multiple 1's in a year, or multiple 4's in a year. 
