@@ -2,6 +2,7 @@ Here, the base links and nodes will be checked. If any errors are found, they wi
 
 ## Nodes
 
+- **Each NODE ID must be unique**- nodes cannot share IDs. 
 
 ## Links
 
