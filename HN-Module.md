@@ -35,5 +35,5 @@ These are the building blocks for the rest of the scripts.
 6. **[[check_hwy_project_table()]]**: checks the validity of the base highway project coding. (_translates coding_overlap.sas and import_highway_projects_2.sas_) 
 7. **[[hwy_forward_one_year()]]**: moves the highway base year up one year.
 8. **[[build_future_hwys()]]**: builds the network for the years specified in the years csv. (_translates process_highway_coding.sas and the first half of generate_highway_files_2.sas_) 
-9. **[[finalize_data()]]**: removes added fields and comments, drops rows marked for deletion, and ensures that all of the hwy_files agree with each other. 
+9. **[[finalize_hwy_data()]]**: removes added fields and comments, drops rows marked for deletion, and ensures that all of the hwy_files agree with each other. 
 10. **[[generate_hwy_files()]]**: generates the highway files for the EMME model. (_translates the second half of generate_highway_files_2.sas_) 
