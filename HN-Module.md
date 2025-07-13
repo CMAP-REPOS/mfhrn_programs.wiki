@@ -36,4 +36,5 @@ These are the building blocks for the rest of the scripts.
 7. **[[hwy_forward_one_year()]]**: moves the highway base year up one year.
 8. **[[build_future_hwys()]]**: builds the network for the years specified in the years csv. (_translates process_highway_coding.sas and the first half of generate_highway_files_2.sas_) 
 9. **[[finalize_hwy_data()]]**: removes added fields and comments, drops rows marked for deletion, and ensures that all of the hwy_files agree with each other. 
-10. **[[generate_hwy_files()]]**: generates the highway files for the EMME model. (_translates the second half of generate_highway_files_2.sas_) 
+10. **[[combine_links_and_nodes()]]**: copies the built links and nodes for each scenario into one gdb. 
+11. **[[generate_hwy_files()]]**: generates the highway files for the EMME model. (_translates the second half of generate_highway_files_2.sas_) 
