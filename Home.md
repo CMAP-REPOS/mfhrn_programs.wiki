@@ -27,11 +27,11 @@ scripts
 - **[[input]]** - this folder contains data which the programs use as input. You MUST add a clean, up-to-date copy of the MHN into the input folder, and name it "MHN.gdb." 
 - **[[scripts]]** - this folder contains scripts for running the programs. 
   - **[[1_MHN]]** - this contains scripts for processing the MHN. 
-  - **[[2_MFN_Freight]]** - this contains scripts for processing the MFN and outputting files for the freight model. The scripts here will depend on output from running the scripts in 1_MHN. For more information, go the [[Freight]] page. 
-  - **[[3_MRN_Travel]]** - this contains scripts for processing the MRN and outputting files for the travel model. The scripts here will depend on output from running the scripts in 1_MHN. For more information, go to the [[Travel]] page. 
+  - **[[2_MFN_Freight]]** - this contains scripts which also involves information from the MFN.
+  - **[[3_MRN_Travel]]** - this contains scripts which also involves information from the MRN. 
 
 After running the scripts, a folder called "output" will be created automatically. This will contain the output for the scripts. 
 
-No matter what you're doing, the MHN will be needed, and it's enough to run all the scripts in 1_MHN, but depending on whether you choose the freight path or the travel path, more input will be needed. 
+No matter what you're doing, the MHN will be needed, and it's enough to run all the scripts in 1_MHN. 
 
 **My goal is to make things so simple that unless you're planning on modifying my scripts, you don't need to know anything at all about them to use them.**
