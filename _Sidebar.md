@@ -1,7 +1,5 @@
 - [[Home]]
 - [[Paths]]
-  - [[Freight]]
-  - [[Travel]]
 - [[Input]]
   - [[Years]]
   - [[MHN]]
