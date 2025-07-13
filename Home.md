@@ -8,7 +8,7 @@ Welcome to the mfhrn_programs wiki!
 I personally use the environment arcgispro-py3 which comes installed with ArcGIS. 
 
 ### Usage
-The concept of this repository is that it reimagines mhn_programs (the original repository for processing the MHN) in a modern way which also acknowledges its role in freight and travel modeling. Essentially, this repository is designed to be the first step in a process which could later involve the MFN and MRN in later steps. 
+The concept of this repository is that it reimagines mhn_programs (the original repository for processing the MHN) in a modern way which also acknowledges its role in freight and travel modeling. Essentially, this repository is designed to be the first step in a process which could later involve the MFN and MRN in later steps. See [[Paths]] for a visual of this logic. 
 
 ### File Structure 
 
