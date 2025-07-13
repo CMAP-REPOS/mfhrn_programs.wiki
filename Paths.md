@@ -8,4 +8,6 @@ The theory of this repository is that the MHN is involved in two paths, a freigh
 
 As you can see, processing the MHN is central to the success of both of these paths. The two intermediary outputs, Highway and Bus, which are only dependent on the MHN, are crucial to the final output. This is highlighted below: 
 
+### Highway Process
+
 ![Diagram of process with highway sub-process highlighted.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/highway_process.png)
