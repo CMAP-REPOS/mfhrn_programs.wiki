@@ -2,7 +2,7 @@ With this method, the integrity of the project table will be checked.
 
 In the base project table, a field called "USE" was created by [[generate_base_year()]]. A "USE" value of 1 is the default and means that the row is valid. A "USE" value of 0 means that the row is invalid and the project row will not be applied. 
 
-If a row is determined to be invalid, it will be considered an error and its "USE" field will be set to 0. The "NOTES" field will also be populated with a small description of the error. Otherwise, if a row is determined to be valid but strange, it will be considered a warning. Its "USE" field will stay as 1, but the "NOTES" field will be populated with a small description of the warning. In the output folder, a text file called "base_project_table_errors.txt" will be created that summarizes all the errors and warnings.  
+If a row is determined to be invalid, it will be considered an error and its "USE" field will be set to 0. The "PROCESS_NOTES" field will also be populated with a small description of the error. Otherwise, if a row is determined to be valid but strange, it will be considered a warning. Its "USE" field will stay as 1, but the "PROCESS_NOTES" field will be populated with a small description of the warning. In the output folder, a text file called "base_project_table_errors.txt" will be created that summarizes all the errors and warnings.  
 
 The method checks the table in 3 stages. The first is the Primary Key check, which determines that each row in the table can be uniquely identified by its TIPID-ABB combination. The second is the Individual Row check, which determines that each row does not contain invalid values. The third is the Row Combination check, which checks for combinations of rows which are not allowed. 
 
@@ -62,6 +62,6 @@ A violation of these will result in warnings:
 - **For any 1 skeleton link, if it's being both added and replaced it should be done carefully:** If, say, a link has both ACTION_CODE = 2 and ACTION_CODE = 4 being applied to it please make sure you're comfortable with the interpretation of this behavior described in [[hwy_forward_one_year()]].
 - **If a skeleton link is replacing a regular link, usually the regular link is deleted with it**: In the vast majority of cases, if link A is replacing link B, then link A has 2 applied to it and link B has 3 applied to it. However, in some cases, link B does not have 3 applied to it. These cases are flagged in case you did, in fact, want to delete B. 
 
-Note: it is possible for a row to have both of these warnings. Unfortunately, there is only room for 1 warning in the "NOTES" field.
+Note: it is possible for a row to have both of these warnings. Unfortunately, there is only room for 1 warning in the "PROCESS_NOTES" field.
 
 TODO: possibly add a warning if there are multiple 1's in a year, or multiple 4's in a year. 
