@@ -14,9 +14,9 @@ The concept of this repository is that it reimagines mhn_programs (the original 
 
 ```
 images
-input 
+input (not provided!) 
 |-- years.csv
-|-- MHN.gdb (not provided!) 
+|-- MHN.gdb
 scripts 
 `-- 1_MHN 
 `-- 2_MFN_Freight 
