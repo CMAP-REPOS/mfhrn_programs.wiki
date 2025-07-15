@@ -21,6 +21,7 @@ scripts
 `-- 1_MHN 
 `-- 2_MFN_Freight 
 `-- 3_MRN_Travel
+templates
 ```
 
 - **images** - this folder contains images which are shown in the README.md and the wiki.
