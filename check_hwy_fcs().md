@@ -2,7 +2,6 @@ Here, the base links and nodes will be checked, along with the project feature c
 
 ## Nodes
 
-
 - **Each NODE ID must be unique**- nodes cannot share IDs. 
 - **Nodes must not be disconnected** - if a node does not appear as the ANODE or BNODE of any link, then it is disconnected. 
 
