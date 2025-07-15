@@ -32,7 +32,7 @@ These are the building blocks for the rest of the scripts.
 3. **get_hwy_dfs()**: reads hwylink_df, hwynode_df, hwyproj_df, and hwyproj_years_df from the data in current_gdb. 
 4. **[[import_hwy_projects()]]**: imports new highway projects from a spreadsheet. 
 5. **[[generate_base_year()]]**: makes a copy of the GDB in the output directory with the relationships removed. 
-6. **[[check_hwy_fcs()]]**: checks the validity of the base highway links and nodes. 
+6. **[[check_hwy_fcs()]]**: checks the validity of the base feature classes.
 7. **[[check_hwy_project_table()]]**: checks the validity of the base highway project coding. (_translates coding_overlap.sas and import_highway_projects_2.sas_) 
 8. **[[hwy_forward_one_year()]]**: moves the highway base year up one year.
 9. **[[build_future_hwys()]]**: builds the network for the years specified in the years csv. (_translates process_highway_coding.sas and the first half of generate_highway_files_2.sas_) 
