@@ -30,6 +30,7 @@ templates
   - **[[1_MHN]]** - this contains scripts for processing the MHN. 
   - **[[2_MFN_Freight]]** - this contains scripts which is specific to freight modeling and involves information from the MFN.
   - **[[3_MRN_Travel]]** - this contains scripts which is specific to travel modeling and involves information from the MRN. 
+- **templates** - contains template input files. 
 
 After running the scripts, a folder called "output" will be created automatically. This will contain the output for the scripts. 
 
