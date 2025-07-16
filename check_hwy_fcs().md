@@ -14,3 +14,5 @@ Here, the base links and nodes will be checked, along with the project feature c
 ## Projects
 
 - **Each TIPID must be unique** - a TIPID must uniquely define a project.
+
+TODO: check for valid values for each row. 
