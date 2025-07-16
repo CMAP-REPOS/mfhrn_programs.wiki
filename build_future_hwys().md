@@ -2,4 +2,4 @@ The way it generates a future network is to update the base year to another year
 
 The second idea is to think of project changes arithmetically.
 
-lalala
+TODO: doesn't do node (arterial, ramp, ghost) checks. 
