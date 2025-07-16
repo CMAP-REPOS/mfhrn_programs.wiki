@@ -16,7 +16,6 @@ The concept of this repository is that it reimagines mhn_programs (the original 
 ```
 images
 input (not provided!) 
-|-- MHN.gdb
 scripts 
 `-- 1_MHN 
 `-- 2_MFN_Freight 
