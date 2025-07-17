@@ -30,9 +30,9 @@ templates
 
 - **images** - this folder contains images which are shown in the README.md and the wiki.
 - **[[input]]** - this folder contains data which the programs use as input. 
-  - **[[1_MHN (input)]]** - this contains input data for processing the MHN. 
-  - **[[2_MFN_Freight (input)]]** - this contains input data which is specific to freight modeling and involves the MFN.
-  - **[[3_MRN_Travel (input)]]** - this contains input data which is specific to travel modeling and involves the MRN.
+  - **[[1_MHN (input)]]** - this contains input for processing the MHN. 
+  - **[[2_MFN_Freight (input)]]** - this contains input which is specific to freight modeling and involves the MFN.
+  - **[[3_MRN_Travel (input)]]** - this contains input which is specific to travel modeling and involves the MRN.
 - **[[scripts]]** - this folder contains scripts for running the programs. 
   - **[[1_MHN (scripts)]]** - this contains scripts for processing the MHN. 
   - **[[2_MFN_Freight (scripts)]]** - this contains scripts which is specific to freight modeling and involves information from the MFN.
