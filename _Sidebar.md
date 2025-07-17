@@ -4,7 +4,7 @@
   - [[Years]]
   - [[MHN]]
 - [[Scripts]]
-  - [[1_MHN]]
+  - [[1_MHN (scripts)]]
     - [[HN Module]]
     - [[BHN Module]]
 - [[References]] 
