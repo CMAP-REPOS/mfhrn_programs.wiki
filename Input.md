@@ -5,8 +5,10 @@ Once you've created an input folder:
 
 ### File Structure
 
+```
 input (not provided!) 
 |-- input_years.csv
 `-- 1_MHN
 `-- 2_MFN_Freight
 `-- 3_MRN_Travel
+```
