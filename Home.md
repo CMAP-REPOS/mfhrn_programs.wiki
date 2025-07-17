@@ -28,7 +28,7 @@ templates
 
 - **images** - this folder contains images which are shown in the README.md and the wiki.
 - **[[input]]** - this folder contains data which the programs use as input. 
-  - **[[1_MHN (input)]]** - You MUST add a clean, up-to-date copy of the MHN into the input folder, and name it "MHN.gdb." 
+  - **[[1_MHN (input)]]** - this contains input data which only has to do with the highway and bus networks. You MUST add a clean, up-to-date copy of the MHN into this folder, and name it "MHN.gdb." 
   - **[[2_MFN_Freight (input)]]** -
   - **[[3_MRN_Travel (input)]]** -
 - **[[scripts]]** - this folder contains scripts for running the programs. 
