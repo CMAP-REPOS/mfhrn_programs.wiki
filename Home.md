@@ -13,6 +13,8 @@ The concept of this repository is that it reimagines mhn_programs (the original 
 
 ### Directory Structure 
 
+The input and script folder structures mirror each other. Ex. the input in `input/1_MHN` will be processed by the scripts in `scripts/1_MHN`.
+
 ```
 images
 input (not provided!) 
