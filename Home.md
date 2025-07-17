@@ -28,7 +28,7 @@ templates
 
 - **images** - this folder contains images which are shown in the README.md and the wiki.
 - **[[input]]** - this folder contains data which the programs use as input. 
-  - **[1_MHN (input)]]** - You MUST add a clean, up-to-date copy of the MHN into the input folder, and name it "MHN.gdb." 
+  - **[[1_MHN (input)]]** - You MUST add a clean, up-to-date copy of the MHN into the input folder, and name it "MHN.gdb." 
 - **[[scripts]]** - this folder contains scripts for running the programs. 
   - **[[1_MHN (scripts)]]** - this contains scripts for processing the MHN. 
   - **[[2_MFN_Freight (scripts)]]** - this contains scripts which is specific to freight modeling and involves information from the MFN.
