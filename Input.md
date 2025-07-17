@@ -4,3 +4,9 @@ Once you've created an input folder:
 2. Create 3 subfolders: 1_MHN, 2_MFN_Freight, and 3_MRN_Travel (mirroring the structure of the scripts folder). 
 
 ### File Structure
+
+input (not provided!) 
+|-- input_years.csv
+`-- 1_MHN
+`-- 2_MFN_Freight
+`-- 3_MRN_Travel
