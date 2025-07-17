@@ -2,7 +2,7 @@
 - [[Paths]]
 - [[Input]]
   - [[Years]]
-  - [[1_MHN (input))]
+  - [[1_MHN (input)]]
     - [[MHN]]
 - [[Scripts]]
   - [[1_MHN (scripts)]]
