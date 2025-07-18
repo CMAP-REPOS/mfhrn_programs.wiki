@@ -2,7 +2,7 @@ The HN module refers to a_HN.py. This file contains the HighwayNetwork class, wh
 
 ## Attributes
 
-14 attributes are defined. There are 8 final attributes which do not change, and 6 which get updated by the methods. 
+15 attributes are defined. There are 8 final attributes which do not change, and 7 which get updated by the methods. 
 
 ### Final Attributes
 
@@ -23,6 +23,7 @@ The HN module refers to a_HN.py. This file contains the HighwayNetwork class, wh
 4. **hwynode_df**: a pandas dataframe representation of the hwynet/hwynet_node feature class in the current gdb, with geometry dropped. 
 5. **hwyproj_df**: a pandas dataframe represention of the hwyproj_coding table in the current gdb. 
 6. **hwyproj_years_df**: a pandas dataframe representation of the hwynet/hwyproj feature class in the current gdb, with only the TIPID + COMPLETION_YEAR fields. 
+7. **built_gdbs**: a list of the built gdbs in the output folder. 
 
 ## Methods
 
@@ -31,7 +32,7 @@ These are the building blocks for the rest of the scripts.
 1. **get_hwy_dfs()**: reads hwylink_df, hwynode_df, hwyproj_df, and hwyproj_years_df from the data in current_gdb. 
 2. **del_rcs()**: deletes the relationship classes specified by rel_classes out of current_gdb. 
 3. **del_bus()**: deletes the bus files specified by bus_files out of the current_gdb. 
-4. **copy_gdb_safe()**: copies a gdb in a safe way (because arcpy frequently crashes on me). 
+4. **copy_gdb_safe()**: copies a gdb in a safe way (because arcpy's Copy frequently crashes on me). 
 5. **[[import_hwy_projects()]]**: imports new highway projects from a spreadsheet. 
 6. **[[generate_base_year()]]**: makes a copy of the GDB in the output directory with the relationships removed. 
 7. **[[check_hwy_fcs()]]**: checks the validity of the base feature classes.
