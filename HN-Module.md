@@ -32,7 +32,7 @@ These are the building blocks for the rest of the scripts.
 1. **get_hwy_dfs()**: reads hwylink_df, hwynode_df, hwyproj_df, and hwyproj_years_df from the data in current_gdb. 
 2. **del_rcs()**: deletes the relationship classes specified by rel_classes out of current_gdb. 
 3. **del_bus()**: deletes the bus files specified by bus_files out of the current_gdb. 
-4. **copy_gdb_safe()**: copies a gdb in a safe way (because arcpy's Copy frequently crashes on me, ¬_¬). 
+4. **copy_gdb_safe()**: copies a gdb in a safe way (because arcpy's Copy frequently crashes on me, T_T). 
 5. **[[import_hwy_projects()]]**: imports new highway projects from a spreadsheet. 
 6. **[[generate_base_year()]]**: makes a copy of the GDB in the output directory with the relationships removed. 
 7. **[[check_hwy_fcs()]]**: checks the validity of the base feature classes.
