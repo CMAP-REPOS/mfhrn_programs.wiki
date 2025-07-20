@@ -32,7 +32,7 @@ These are the building blocks for the rest of the scripts.
 1. **get_hwy_dfs()**: reads hwylink_df, hwynode_df, hwyproj_df, and hwyproj_years_df from the data in current_gdb. 
 2. **del_rcs()**: deletes the relationship classes specified by rel_classes out of current_gdb. 
 3. **del_bus()**: deletes the bus files specified by bus_files out of the current_gdb. 
-4. **copy_gdb_safe()**: copies a gdb in a safe way (because arcpy's Copy frequently crashes on me). 
+4. **copy_gdb_safe()**: copies a gdb in a safe way (because arcpy's Copy frequently crashes on me, live laugh love). 
 5. **[[import_hwy_projects()]]**: imports new highway projects from a spreadsheet. 
 6. **[[generate_base_year()]]**: makes a copy of the GDB in the output directory with the relationships removed. 
 7. **[[check_hwy_fcs()]]**: checks the validity of the base feature classes.
@@ -42,5 +42,4 @@ These are the building blocks for the rest of the scripts.
 11. **[[hwy_forward_one_year()]]**: moves the highway base year up one year.
 12. **[[build_future_hwys()]]**: builds the network for the years specified in the years csv. (_translates process_highway_coding.sas and the first half of generate_highway_files_2.sas_) 
 13. **[[finalize_hwy_data()]]**: drops rows marked for deletion, removes added fields and comments, and ensures that all of the hwy_files agree with each other. 
-14. **combine_links_and_nodes()**: copies the built links and nodes for each scenario into the combined gdb that was created by create_combined_gdb(). 
-15. **[[generate_hwy_files()]]**: generates the highway files for the EMME model. (_translates the second half of generate_highway_files_2.sas_) 
+14. **[[generate_hwy_files()]]**: generates the highway files for the EMME model. (_translates the second half of generate_highway_files_2.sas_) 
