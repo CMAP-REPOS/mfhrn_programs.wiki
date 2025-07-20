@@ -32,12 +32,12 @@ These are the building blocks for the rest of the scripts.
 1. **get_hwy_dfs()**: reads hwylink_df, hwynode_df, hwyproj_df, and hwyproj_years_df from the data in current_gdb. 
 2. **del_rcs()**: deletes the relationship classes specified by rel_classes out of current_gdb. 
 3. **del_bus()**: deletes the bus files specified by bus_files out of the current_gdb. 
-4. **copy_gdb_safe()**: copies a gdb in a safe way (because arcpy's Copy frequently crashes on me, live laugh love). 
+4. **copy_gdb_safe()**: copies a gdb in a safe way (because arcpy's Copy frequently crashes on me, ¬_¬). 
 5. **[[import_hwy_projects()]]**: imports new highway projects from a spreadsheet. 
 6. **[[generate_base_year()]]**: makes a copy of the GDB in the output directory with the relationships removed. 
 7. **[[check_hwy_fcs()]]**: checks the validity of the base feature classes.
 8. **[[check_hwy_project_table()]]**: checks the validity of the base highway project coding. (_translates coding_overlap.sas and import_highway_projects_2.sas_) 
-9. **subset_to_projects()**: sets the "USE" field of projects outside the chosen subset (RCP or RSP or uh... IDK) to 0, so that they won't be applied. 
+9. **subset_to_projects()**: sets the "USE" field of projects outside the chosen subset (like RSP) to 0, so that they won't be applied. 
 10. **create_combined_gdb()**: creates a gdb to store all the built highway networks, as well as project feature classes to easily verify how projects were applied. 
 11. **[[hwy_forward_one_year()]]**: moves the highway base year up one year.
 12. **[[build_future_hwys()]]**: builds the network for the years specified in the years csv. (_translates process_highway_coding.sas and the first half of generate_highway_files_2.sas_) 
