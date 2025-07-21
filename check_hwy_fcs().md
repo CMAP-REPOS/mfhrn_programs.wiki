@@ -16,3 +16,4 @@ Here, the base links and nodes will be checked, along with the project feature c
 - **Each TIPID must be unique** - a TIPID must uniquely define a project.
 
 TODO: check for valid values for each row. 
+TODO: print errors to a text file, and crash at the end of the method. 
