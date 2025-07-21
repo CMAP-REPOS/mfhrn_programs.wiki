@@ -1,4 +1,4 @@
-Here, the base links and nodes will be checked, along with the project feature class. If any errors are found, they will crash the program, so you HAVE to fix them. Warnings (where something is strange but not invalid) will be printed to the command line. 
+Here, the base links and nodes will be checked, along with the project feature class. Errors will be written to a text file in the output folder called "base_feature_class_errors." If there are any errors at all, they will crash the program, so you HAVE to fix them. 
 
 ## Nodes
 
