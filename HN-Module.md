@@ -27,7 +27,11 @@ The HN module refers to a_HN.py. This file contains the HighwayNetwork class, wh
 
 ## Methods
 
-These are the building blocks for the rest of the scripts.
+These are the building blocks for the rest of the scripts. There are main methods (which are used in other scripts) and helper methods (which are called by the main methods). 
+
+### Main Methods
+
+### Helper Methods
 
 1. **get_hwy_dfs()**: reads hwylink_df, hwynode_df, hwyproj_df, and hwyproj_years_df from the data in current_gdb. 
 2. **del_rcs()**: deletes the relationship classes specified by rel_classes out of current_gdb. 
