@@ -12,4 +12,4 @@ The scripts in this repository depend on many built-in Python packages.
 
 ## Object-Oriented Principles
 
-The modules in this repository are classes, which is a way to group together related variables (attributes) and functions (methods). The reason they are classes rather than functions is because the objects which are created will change from their initial state. 
+The modules in this repository are classes, which is a way to group together related variables (attributes) and functions (methods). The reason they are classes rather than functions is because the objects which are created will change state. 
