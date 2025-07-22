@@ -12,6 +12,6 @@ The scripts in this repository depend on many built-in Python packages.
 
 ## Object-Oriented Principles
 
-The modules in this repository are classes, which is a way to group together related variables (attributes) and functions (methods). The reason they are classes rather than functions (like you need to initialize a HighwayNetwork object HN, and THEN call HN.generate_base_year(), rather than just call a function generate_base_year()) is because the objects which are created will change from their initial state. 
+The modules in this repository are classes, which is a way to group together related variables (attributes) and functions (methods). The reason they are classes rather than functions (like you need to initialize a HighwayNetwork object HN, and THEN call its method to generate the base year, rather than just call an independent function to generate the base year) is because the objects which are created will change from their initial state. 
 
 For example, an attribute which records the current geodatabase will change, as you create new geodatabases for the different years you want to build the highway network for. 
