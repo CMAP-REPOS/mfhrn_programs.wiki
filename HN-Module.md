@@ -27,7 +27,7 @@ The HN module refers to a_HN.py. This file contains the HighwayNetwork class, wh
 
 ## Methods
 
-These are the building blocks for the rest of the scripts. There are 7 main methods (which are used in other scripts) and 8 helper methods (which are called by the main methods). 
+These are the building blocks for the rest of the scripts. There are 7 main methods (which are used in other scripts) and 7 helper methods (which are called by the main methods). 
 
 ### Main Methods
 
@@ -43,9 +43,8 @@ These are the building blocks for the rest of the scripts. There are 7 main meth
 
 1. **get_hwy_dfs()**: reads hwylink_df, hwynode_df, hwyproj_df, and hwyproj_years_df from the data in current_gdb. 
 2. **del_rcs()**: deletes the relationship classes specified by rel_classes out of current_gdb. 
-3. **del_bus()**: deletes the bus files specified by bus_files out of the current_gdb. 
-4. **copy_gdb_safe()**: copies a gdb in a safe way (because arcpy's Copy frequently crashes on me, T_T). 
-5. **subset_to_projects()**: sets the "USE" field of projects outside the chosen subset (like RSP) to 0, so that they won't be applied. 
-6. **create_combined_gdb()**: creates a gdb to store all the built highway networks, as well as project feature classes to easily verify how projects were applied.
-7. **copy_hwy_links()**: copies the current highway links into the combined gdb. 
-8. **[[hwy_forward_one_year()]]**: moves the highway base year up one year.
+3. **copy_gdb_safe()**: copies a gdb in a safe way (because arcpy's Copy frequently crashes on me, T_T). 
+4. **subset_to_projects()**: sets the "USE" field of projects outside the chosen subset (like RSP) to 0, so that they won't be applied. 
+5. **create_combined_gdb()**: creates a gdb to store all the built highway networks, as well as project feature classes to easily verify how projects were applied.
+6. **copy_hwy_links()**: copies the current highway links into the combined gdb. 
+7. **[[hwy_forward_one_year()]]**: moves the highway base year up one year.
