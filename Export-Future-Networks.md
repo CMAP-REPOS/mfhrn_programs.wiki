@@ -1,6 +1,6 @@
 This page describes u_export_future_networks.py, a utility to export future highway networks. To use this utility, run 
 
-`[path-to-utility] (version)` in the command line where version is specified as either "draft" or "final." If you specify draft, the output will contain some helper notes and descriptions describing what was modified, and skeleton links are left in. 
+`[path-to-utility]` with an optional -s (subset) flag if you only want certain projects to be built. 
 
 This utility is a translation of the [Export Future Network](https://github.com/CMAP-REPOS/mhn_programs/wiki/Export-Future-Network-%28Utilities%29-Tool) utility in the [mhn_programs](https://github.com/CMAP-REPOS/mhn_programs) repository. It does NOT work with bus data. 
 
