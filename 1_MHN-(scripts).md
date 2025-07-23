@@ -7,6 +7,6 @@ You can also think of this directory as a fairly direct translation of Noel Pete
 This folder contains the following scripts:
 
 - a_HN.py (the [[HN module]]) 
-- g_highway_files.py (([[Generate Highway Files]])
+- g_highway_files.py ([[Generate Highway Files]])
 - m_highway_projects.py ([[Maintain Highway Projects]])
 - u_export_future_networks.py (Utilities: [[Export Future Networks]]) 
