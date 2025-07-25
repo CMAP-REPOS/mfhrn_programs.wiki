@@ -19,12 +19,12 @@ The input and script folder structures mirror each other. Ex. the input in `inpu
 images
 input (not provided!) 
 `-- 1_MHN
-`-- 2_MFN_Freight
-`-- 3_MRN_Travel
+`-- 2_MRN_Travel
+`-- 3_MFN_Freight
 scripts 
 `-- 1_MHN 
-`-- 2_MFN_Freight 
-`-- 3_MRN_Travel
+`-- 2_MRN_Travel
+`-- 3_MFN_Freight 
 templates
 ```
 
