@@ -1,4 +1,4 @@
-The scripts are separated into 3 folders: 1_MHN, 2_MFN_Freight, and 3_MRN_Travel. 
+The scripts are separated into 3 folders: 1_MHN, 2_MRN_Travel, and 3_MFN_Freight. 
 
 Scripts starting with **a** represent **a** module which defines classes/functions to be used by the rest of the scripts. 
 
