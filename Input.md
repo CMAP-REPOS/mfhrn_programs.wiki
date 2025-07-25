@@ -9,6 +9,6 @@ Once you've created an input folder:
 input
 |-- input_years.csv
 `-- 1_MHN
-`-- 2_MFN_Freight
-`-- 3_MRN_Travel
+`-- 2_MRN_Travel
+`-- 3_MFN_Freight
 ```
