@@ -10,6 +10,10 @@ This method is actually quite simple. There are two parts:
 
 ### Part 1: Create combined gdb
 
+create_combined_gdb() is called to store the built highway networks, as well project feature classes to easily verify that projects were applied correctly. At this point, the base links and nodes are copied over, and the feature class of all applied project coding is created, along with a feature class of project coding rows where links have multiple actions applied to them, as those are particularly complicated. 
+
+In the output folder, a gdb called `mhn_all.gdb` is created. 
+
 
 ### Part 2: Build future highway networks
 
