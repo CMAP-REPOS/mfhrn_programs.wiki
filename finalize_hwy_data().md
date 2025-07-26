@@ -7,4 +7,4 @@ finalize_hwy_data() ensures that all the highway files (link fc, node fc, projec
 
 As long as the data we started with is good, and conformed to what was described in [[Highway Data]], the algorithms I applied should not result in any errors or deviations from the schema. So, for example, if you updated the base year to 2020 and hit finalize, MHN_2020.gdb should pass both [[check_hwy_fcs()]] and [[check_hwy_project_table()]]. 
 
-TODO: make a csv of dropped nodes? 
+TODO: make a csv of dropped nodes.
