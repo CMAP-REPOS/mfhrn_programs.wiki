@@ -14,7 +14,4 @@ The second idea is to think of project changes arithmetically.
     -> 2021 -> 2022 -> 2023 -> 2024 -> 2025
 ```
 
-
-```
-
 TODO: add the node (arterial, ramp, ghost) checks. 
