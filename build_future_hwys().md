@@ -20,7 +20,7 @@ What this actually looks like is that in the output folder, a gdb called `mhn_al
 
 ### Part 2: Build future highway networks
 
-This works as a nested for loop. For example, let's say that the build years specified were 2020 and 2025. Then:
+This works as a for loop inside of a for loop. For example, let's say that the build years specified were 2020 and 2025. Then this can be visualized as:
 
 ```
 --- 2015
@@ -32,5 +32,8 @@ This works as a nested for loop. For example, let's say that the build years spe
 --> 2025 
     -> 2021 -> 2022 -> 2023 -> 2024 -> 2025
 ```
+
+The outer for loop indicates what gdb is being worked on. MHN_2015.gdb gets copied to MHN_2020.gdb, and then the MHN_2020.gdb gets copied to the MHN_2025.gdb. The inner for loop pushes up the base year. Once MHN_2015.gdb gets copied to MHN_2020.gdb, the base year is still 2015, so the base year then gets pushed up to 2016, then 2017, up to 2020. This is done by the method [[hwy_forward_one_year()]].  
+
 
 TODO: add the node (arterial, ramp, ghost) checks. 
