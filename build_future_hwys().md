@@ -37,6 +37,6 @@ The outer for loop indicates what gdb is being worked on. `MHN_2015.gdb` gets co
 
 The inner for loop pushes up the base year. Once `MHN_2015.gdb` gets copied to `MHN_2020.gdb`, the base year is still 2015, so the base year then gets pushed up to 2016, then 2017, up to 2020. The base year is pushed up by the method [[hwy_forward_one_year()]]. If you want to modify my code, it is EXTREMELY important to understand that method. 
 
-After the inner for loop completes, we are back in the outer for loop. The links of `MHN_2020.gdb` are now in their 2020 state, so we call `copy_hwy_links()` to copy the links over to `MHN_all.gdb`, and we add the path to `MHN_2020.gdb` to the list of built gdbs. This also happens for 2025. 
+After the inner for loop completes, we are back in the outer for loop. The links of `MHN_2020.gdb` are now in their 2020 state, so we call `copy_hwy_links()` to copy the links over to `MHN_all.gdb`, and we add the path to `MHN_2020.gdb` to the list of built geodatabases. This also happens for 2025. 
 
 TODO: add the node (arterial, ramp, ghost) checks. 
