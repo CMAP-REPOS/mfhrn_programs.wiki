@@ -2,8 +2,8 @@ If you don't know anything about the MHN, check out the [MHN Wiki Page](http://w
 
 We can think of the MHN in two layers. Layer 1 is the highway layer, and Layer 2 is the bus layer which is built on top of the highway layer. Logically, a road is a road no matter what, but a bus route is determined by the roads the bus can drive on. We want the schema to reflect this. 
 
-- [[Highway Layer]] - only involves `hwynet/hwynet_arc`, `hwynet/hwynet_node`, `hwynet/hwyproj`, and `hwyproj_coding`. 
-- [[Bus Layer]] 
+- [[Highway Data]] - only involves `hwynet/hwynet_arc`, `hwynet/hwynet_node`, `hwynet/hwyproj`, and `hwyproj_coding`. 
+- [[Bus Data]] 
 
 Now, if you do know about the MHN, I will be elaborating a little bit about the highway network (hwynet) and the projects (hwyproj_coding). 
 
