@@ -1,1 +1,3 @@
 finalize_hwy_data() ensures that all the highway files (link fc, node fc, project fc, project table) conform to the schema described in [[Highway Data]]. 
+
+1. `hwynet/hwynet_arc` drops links where BASELINK = 1 and NEW_BASELINK = 0, as this indicates that links have been deleted. BASELINK is then set to NEW_BASELINK and the ABB is recalculated. **This will only have an effect when the base year has been updated.** Then, my added columns NEW_BASELINK, PROJECT, and DESCRIPTION are dropped. 
