@@ -1,1 +1,1 @@
-finalize_hwy_data() ensures that all the highway files (link fc, node fc, project fc, project table) conform to the schema.
+finalize_hwy_data() ensures that all the highway files (link fc, node fc, project fc, project table) conform to the schema described in [[Highway Data]]. 
