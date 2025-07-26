@@ -20,6 +20,8 @@ What this actually looks like is that in the output folder, a gdb called `mhn_al
 
 ### Part 2: Build future highway networks
 
+This works as a nested for loop. For example, let's say that the build years specified were 2020 and 2025. Then:
+
 ```
 --- 2015
 |
