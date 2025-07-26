@@ -14,8 +14,8 @@ create_combined_gdb() is called to store the built highway networks, as well pro
 
 What this actually looks like is that in the output folder, a gdb called `mhn_all.gdb` is created. 
 
-1. Inside, there is a feature dataset called `hwylinks_all` which will store all the built links. In that feature dataset there is a feature class of the base links. 
-2. Outside of that feature dataset, there is a feature class `hwynode_all` which contains the base nodes, a feature class `hwyproj_applied` with all the applied project coding, and a feature class `hwyproj_multiple` for the project coding rows where multiple actions were applied to the same lin,. 
+- Inside, there is a feature dataset called `hwylinks_all` which will store all the built links. In that feature dataset there is a feature class of the base links. 
+- Outside of that feature dataset, there is a feature class `hwynode_all` which contains the base nodes, a feature class `hwyproj_applied` with all the applied project coding, and a feature class `hwyproj_multiple` for the project coding rows where multiple actions were applied to the same lin,. 
 
 
 ### Part 2: Build future highway networks
