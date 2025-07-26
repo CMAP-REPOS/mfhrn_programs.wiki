@@ -6,7 +6,7 @@ The way it generates a future network is to update the base year to another year
 
 The second idea is to think of project changes arithmetically.
 
-### Project Arithmetic** 
+### Project Arithmetic
 
 
 Say you have a skeleton link in the base year of 2015 which is built by a project in 2020 and then modified by another project in 2021. So right now, in the project table, the change for 2020 is stored as 
