@@ -33,7 +33,7 @@ This works as a for loop inside of a for loop. For example, let's say that the b
     -> 2021 -> 2022 -> 2023 -> 2024 -> 2025
 ```
 
-The outer for loop indicates what gdb is being worked on. MHN_2015.gdb gets copied to MHN_2020.gdb, and then the MHN_2020.gdb gets copied to the MHN_2025.gdb. 
+The outer for loop indicates what gdb is being worked on. MHN_2015.gdb gets copied to MHN_2020.gdb, and then the MHN_2020.gdb gets copied to the MHN_2025.gdb. Once the new gdb is copied, the current_gdb gets set to that gdb. 
 
 The inner for loop pushes up the base year. Once MHN_2015.gdb gets copied to MHN_2020.gdb, the base year is still 2015, so the base year then gets pushed up to 2016, then 2017, up to 2020. The base year is pushed up by the method [[hwy_forward_one_year()]]. If you want to modify my code, it is EXTREMELY important to understand that method. 
 
