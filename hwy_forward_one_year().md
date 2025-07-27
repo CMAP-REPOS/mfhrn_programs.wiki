@@ -41,13 +41,8 @@ Thus, now action code 4 being applied to a skeleton link, becomes action code 1 
 
 Now that the theory of the method has been finalized, all we need to do is execute it. 
 
-**4. If a skeleton link has action code 2 applied to it, then it should not already exist.**  
+First, get_hwy_dfs() is called. We subset the project dataframe to the projects which are being applied to the current year (so for example, if we are pushing the base year up to 2016, we only want 2016's projects) and to the projects with USE = 1. 
 
-That means the skeleton link cannot have been added (code 4) in a previous year.
+Next, we divide the projects by action code. All action 1 rows are applied first, then action 2, then action 3, then action 4. This is to acommodates the instance where Link A is modified (1), then Link B replaces Link A (2), then Link A is deleted (3). This way makes sure that 1->2->3 happens sequentially. 
 
-**5. If a regular link changes to a skeleton link, then it cannot change back to a regular link.** 
-
-
-**3. action 2 --> should really be action 4**
-
-the weird situation where... 1 + 2 + 3
+However, if there are 2 projects which both apply the same action to the same link in the same year, order is NOT guaranteed. 
