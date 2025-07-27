@@ -47,9 +47,14 @@ Next, we divide the projects by action code. All action 1 rows are applied first
 
 However, if there are 2 projects which both apply the same action to the same link in the same year, order is NOT guaranteed. 
 
-When we apply the changes, no geometric changes are being made to the highway network. Only the attributes of the links change. The most important attribute of the link is whether it's a skeleton or regular link, and the change to that is applied to the column NEW_BASELINK. 
+When we apply the changes, no geometric changes are being made to the highway network. Only the attributes of the links change. The most important attribute of the link is whether it's a skeleton or regular link, and the change to that is applied to the column NEW_BASELINK. I will refer again to this graphic from the information section on the [[MHN]].
 
 ![A graphic describing the project action codes](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/action_codes.jpg)
+
+- **Action 1** - BASELINK = 1 -> NEW_BASELINK = 1
+- **Action 2** - BASELINK = 0 -> NEW_BASELINK = 1
+- **Action 3** - BASELINK = 1 -> NEW_BASELINK = 0
+- **Action 4** - BASELINK = 0 -> NEW_BASELINK = 1
 
 ### Action 1
 
