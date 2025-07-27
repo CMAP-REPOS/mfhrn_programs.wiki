@@ -31,8 +31,8 @@ These are the building blocks for the rest of the scripts. There are 7 main meth
 
 ### Main Methods
 
-1. **[[import_hwy_projects()]]**: imports new highway projects from a spreadsheet. 
-2. **[[generate_base_year()]]**: makes a copy of the GDB in the output directory with the relationships removed. 
+1. **[[generate_base_year()]]**: makes a copy of the GDB in the output directory with the relationships removed. 
+2. **[[import_hwy_projects()]]**: imports new highway projects from a spreadsheet. 
 3. **[[check_hwy_fcs()]]**: checks the validity of the base feature classes.
 4. **[[check_hwy_project_table()]]**: checks the validity of the base highway project coding. (_translates coding_overlap.sas and import_highway_projects_2.sas_) 
 5. **[[build_future_hwys()]]**: builds the network for the years specified in the years csv. (_translates process_highway_coding.sas and the first half of generate_highway_files_2.sas_) 
