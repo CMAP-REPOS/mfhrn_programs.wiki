@@ -1,6 +1,6 @@
 This method pushes the highway base year up one year, and it isn't an exaggeration to say that the entire HN module hinges on the execution of this method. 
 
-### Basic Concept
+## Basic Concept
 
 There are two ideas that make this method work:
 
@@ -9,7 +9,7 @@ There are two ideas that make this method work:
 
 The second idea is discussed more in the following section. 
 
-### Project Arithmetic
+## Project Arithmetic
 
 Say you have a skeleton link in the base year of 2015 which is built by a project in 2020 and then modified by another project in 2021. So right now, in the project table, the change for 2020 is stored as 
 
@@ -37,12 +37,14 @@ $$=base + 1$$
 
 Thus, now action code 4 being applied to a skeleton link, becomes action code 1 being applied to a regular link. 
 
-### Method Execution 
+## Method Execution 
 
 Now that the theory of the method has been finalized, all we need to do is execute it. 
 
 First, get_hwy_dfs() is called. We subset the project dataframe to the projects which are being applied to the current year (so for example, if we are pushing the base year up to 2016, we only want 2016's projects) and to the projects with USE = 1. 
 
-Next, we divide the projects by action code. All action 1 rows are applied first, then action 2, then action 3, then action 4. This is to acommodate the instance where Link A is modified (1), then Link B replaces Link A (2), then Link A is deleted (3). This way makes sure that 1->2->3 happens sequentially. 
+Next, we divide the projects by action code. All action 1 rows are applied first, then action 2, then action 3, then action 4. This is to accommodate the instance where Link A is modified (1), then Link B replaces Link A (2), then Link A is deleted (3). This way makes sure that 1->2->3 happens sequentially. 
 
 However, if there are 2 projects which both apply the same action to the same link in the same year, order is NOT guaranteed. 
+
+### Action 1
