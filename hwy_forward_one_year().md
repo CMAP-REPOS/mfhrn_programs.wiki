@@ -29,7 +29,7 @@ and 2021's change as
 
 $$base + action1 + action2 = base + 4 + 1$$ 
 
-In 2020's highway link coding, it's now $base + action1$. So in the project table, we can do 
+In 2020's highway link coding, the link is now $base + action1$. So in the project table, we can do 
 
 $$base + action1 + action2 - (base + action1)$$
 $$=base + action2$$
