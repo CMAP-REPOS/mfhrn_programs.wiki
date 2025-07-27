@@ -49,6 +49,8 @@ However, if there are 2 projects which both apply the same action to the same li
 
 When we apply the changes, no geometric changes are being made to the highway network. Only the attributes of the links change. The most important attribute of the link is whether it's a skeleton or regular link, and the change to that is applied to the column NEW_BASELINK. 
 
+![A graphic describing the project action codes](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/action_codes.jpg)
+
 ### Action 1
 
 Action 1 modifies the links. This is pretty straightforward. 
