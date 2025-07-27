@@ -4,7 +4,7 @@ This method pushes the highway base year up one year, and it isn't an exaggerati
 
 There are two ideas that make this method work:
 
-1. Next year's highway network builds off this year's highway network. 
+1. This year's highway network builds off the previous year's highway network. 
 2. While projects are stored independently of each other in the base year, they affect each other when the base year moves forward. 
 
 The second idea is discussed more in the following section. 
