@@ -47,4 +47,17 @@ Next, we divide the projects by action code. All action 1 rows are applied first
 
 However, if there are 2 projects which both apply the same action to the same link in the same year, order is NOT guaranteed. 
 
+When we apply the changes, no geometric changes are being made to the highway network. Only the attributes of the links change. The most important attribute of the link is whether it's a skeleton or regular link, and the change to that is applied to the column NEW_BASELINK. 
+
 ### Action 1
+
+Action 1 modifies the links. This is pretty straightforward. 
+
+In the project table, if there is an action 1 being applied to a link in 2016, and then an action 1 being applied to the same link in 2017, then when we push the base year up to 2016, the 2017 row will have a note saying that the link has been modified already. Also, for example, if action 1 changes the number of lanes to 3 in 2016, and it also changes the number of lanes to 3 in 2017, then 2017's lane change becomes 0 (as there are now already 3 lanes). 
+
+### Action 2 
+
+Action 2 populates the attributes with the replaced link attributes, and switches NEW_BASELINK from 0 to 1. 
+
+In the project table, if there is an action 2 being applied to a link in 2016, and then an action 2 being applied to the same link in 2017, then when we push the base year up to 2016, the latter row will have USE set to 0 (as when a link is replaced, it cannot be replaced again). If there is an action 2 being applied to a link in 2016, and then an action 4 being applied to the same link as 2017, then when we push the base year up to 2016, the latter row will change from a 4 -> 1. If we replaced a link, we can't add it again; we can only modify it. 
+
