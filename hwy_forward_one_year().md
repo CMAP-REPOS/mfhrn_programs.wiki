@@ -35,6 +35,9 @@ $$base + action1 + action2 - (base + action1) = action2 = 1$$
 
 Thus, now action code 4 being applied to a skeleton link, becomes action code 1 being applied to a regular link. 
 
+### Method Execution 
+
+Now that the theory of the method has been finalized, all we need to do is execute it. 
 
 **4. If a skeleton link has action code 2 applied to it, then it should not already exist.**  
 
