@@ -51,10 +51,10 @@ When we apply the changes, no geometric changes are being made to the highway ne
 
 ![A graphic describing the project action codes](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/action_codes.jpg)
 
-- **Action 1** - 1 -> 1
-- **Action 2** - 0 -> 1
-- **Action 3** - 1 -> 0
-- **Action 4** - 0 -> 1
+- **Action 1**: 1 -> 1
+- **Action 2**: 0 -> 1
+- **Action 3**: 1 -> 0
+- **Action 4**: 0 -> 1
 
 ### Action 1
 
