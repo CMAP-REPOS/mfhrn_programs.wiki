@@ -6,5 +6,7 @@ This method checks for three things:
 2. ANODE-BNODE must correspond to a valid link in the highway network (so that ABB can be calculated). 
 3. Each row must be uniquely identifiable by its TIPID-ABB combination. 
 
+Any other problems will get caught by check_hwy_project_table() afterwards.
+
 
 
