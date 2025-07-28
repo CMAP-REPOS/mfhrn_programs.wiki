@@ -2,7 +2,7 @@ build_future_hwys(subset = False, build_years = None) takes two arguments.
 
 `subset = False` indicates that every project in the project table will be built, while `build_years = None` indicates that the years from `input_years.csv` will be built. 
 
-If `subset = True`, then subset_to_projects() will be called, and only the projects in the hwy_project_subset.csv will be built. 
+If `subset = True`, then subset_to_projects() will be called, and only the projects in the subset_hwy_projects.csv will be built. 
 
 If `build_years = [list-of-years]` is passed in, then the years in the list will be built, overriding the years from `input_years.csv`.   
 
