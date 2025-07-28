@@ -6,7 +6,11 @@ This method checks for three things:
 2. ANODE-BNODE must correspond to a valid link in the highway network (so that ABB can be calculated). 
 3. Each row must be uniquely identifiable by its TIPID-ABB combination. 
 
-If any of the rows fail, the program will be crashed. Offending rows will be written to `import_project_coding_errors.csv`. Any other problems will get caught by check_hwy_project_table() afterwards.
+If any of the rows fail, the program crashes. Offending rows will be written to `import_project_coding_errors.csv`.
 
+The imported rows are then divided into 2 groups. 
 
+1. Group 1 - rows to update, where the TIPID-ABB combination already exists in the project table. Those rows are updated (overwritten) by the imported rows. 
+2. Group 2 - rows to insert, where the TIPID-ABB combination does not already exist in the project table. The imported rows are inserted into the project table. 
 
+Now that all imported rows are in the project table, they can be checked for integrity by check_hwy_project_table() just like the original rows. 
