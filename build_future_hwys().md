@@ -1,4 +1,4 @@
-build_future_hwys(subset, build_years = None) takes two arguments, both of which are by default None. 
+build_future_hwys(subset = False, build_years = None) takes two arguments.
 
 `subset = False` indicates that every project in the project table will be built, while `build_years = None` indicates that the years from `input_years.csv` will be built. 
 
