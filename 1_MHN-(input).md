@@ -6,7 +6,7 @@ This folder contains input data related to the highway and bus network.
 ```
 1_MHN
 |-- MHN.gdb
-`-- import_hwy_projects.csv 
+`-- import_hwy_projects.xlsx
 `-- subset_hwy_projects.csv
 ```
 
