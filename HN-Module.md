@@ -29,6 +29,8 @@ The HN module refers to a_HN.py. This file contains the HighwayNetwork class, wh
 
 These are the building blocks for the rest of the scripts. There are 7 main methods (which are used in other scripts) and 7 helper methods (which are called by the main methods). 
 
+![A diagram of the methods of the HN module.  ](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/hn_module.jpg)
+
 ### Main Methods
 
 1. **[[generate_base_year()]]**: makes a copy of the GDB in the output directory with the relationships removed. 
