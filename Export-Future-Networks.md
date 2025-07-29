@@ -30,8 +30,9 @@ output
     `-- MHN_{base}.gdb
     `-- MHN_{year1}.gdb
     `-- MHN_{year2}.gdb
-    `-- MHN_{year3}.gdb
-    `-- (and so on) 
+    *
+    *
+    *
     `-- MHN_all.gdb
     |-- base_project_table_errors.txt
     |-- base_project_table_errors.xlsx
