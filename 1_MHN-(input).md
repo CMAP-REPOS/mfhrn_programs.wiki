@@ -5,9 +5,9 @@ This folder contains input data related to the highway and bus network.
 ### File Structure
 ```
 1_MHN
-|-- MHN.gdb
-`-- import_hwy_project_coding.xlsx
-`-- subset_hwy_projects.csv
+`-- MHN.gdb
+|-- import_hwy_project_coding.xlsx
+|-- subset_hwy_projects.csv
 ```
 
 You MUST have MHN.gdb to run the scripts no matter what. 
