@@ -31,3 +31,5 @@ Output
     |-- base_project_table_errors.csv
     |-- import_project_coding_errors.csv
 ```
+
+1. The script outputs a new geodatabase called MHN_{base}.gdb. For example, if the base year is 2015, then it will be called MHN_2015.gdb. It will either be in a draft or final state depending on if -f was used. 
