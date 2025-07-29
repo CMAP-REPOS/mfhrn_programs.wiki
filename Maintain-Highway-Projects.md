@@ -19,7 +19,7 @@ In templates, there is a template file called import_hwy_project_coding_template
 
 ### Function
 
-The script imports the new highway project coding into the output MHN gdb and then checks for the integrity. If the final flag -f is called, the output gdb will be cleaned up and finalized so that you have a brand new updated MHN. 
+The script imports the new highway project coding into the output MHN gdb and then checks for the integrity. If the final flag -f is called, the output gdb will be cleaned up and finalized so that you have a brand new updated MHN. Rows with errors (USE = 0) will be dropped. 
 
 ### Output 
 
@@ -35,3 +35,8 @@ Output
 1. The script outputs a new geodatabase called MHN_{base}.gdb. For example, if the base year is 2015, then it will be called MHN_2015.gdb. It will either be in a draft or final state depending on if -f was used. 
 2. The script outputs the files base_project_table_errors.txt and base_project_table_errors.xlsx if the projects were successfully imported- the text file will contain a summary of errors and warnings, and the excel file will have the rows with errors where USE has been set to 0. 
 3. The script outputs the file import_project_coding_errors.csv if the projects were not successfully imported. The csv file will contain the unusable rows. 
+
+### Notes
+
+1. This file maintains the highway project coding, but it can't add any TIPIDs which don't already exist in hwynet/hwyproj. If there's a new highway project TIPID, it has to be added to hwynet/hwyproj beforehand. 
+2. The output file base_project_table_errors.xlsx has the 25 required columns, so you can directly edit it to fix the errors, change the name to import_hwy_project_coding.xlsx, and then stick it in the input folder to be re-imported. 
