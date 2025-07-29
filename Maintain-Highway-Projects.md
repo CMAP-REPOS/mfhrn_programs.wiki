@@ -2,3 +2,15 @@ This page describes m_highway_projects.py, a script which modifies and maintains
 
 `[path-to-script]` with an optional -f flag if you want it to be the final version. 
 
+### Input
+
+```
+1_MHN
+|-- MHN.gdb
+`-- import_hwy_project_coding.xlsx
+
+To run this script, you must have a copy of the MHN.gdb and an excel file called import_hwy_project_coding.xlsx. The excel file will contain the project coding which will be imported. 
+
+The excel file must have 25 columns: tipid, anode, bnode, action, directions, type1, type2, ampm1, ampm2, speed1, speed2, lanes1, lanes2, feet1, feet2, parklanes1, parklanes2, sigic, cltl, rr_grade_sep, tolldollars, modes, tod, rep_anode, rep_bnode. It's alright if it has extra columns on top of that, but those 25 must be included. 
+
+In templates, there is a template file called import_hwy_project_coding_template.xlsx which you can just fill in. 
