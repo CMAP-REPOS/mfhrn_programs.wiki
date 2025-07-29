@@ -1,5 +1,7 @@
 Here, the base links and nodes will be checked, along with the project feature class. Errors will be written to a text file in the output folder called "base_feature_class_errors." If there are any errors at all, they will crash the program, so you HAVE to fix them. 
 
+It is important to check for uniqueness and good relationships in relational data. See [[Highway Data]]. 
+
 ## Nodes
 
 - **Each NODE ID must be unique**- nodes cannot share IDs. 
