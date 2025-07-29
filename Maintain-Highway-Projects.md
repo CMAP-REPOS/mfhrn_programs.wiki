@@ -15,3 +15,9 @@ To run this script, you must have a copy of the MHN.gdb and an excel file called
 The excel file must have 25 columns: tipid, anode, bnode, action, directions, type1, type2, ampm1, ampm2, speed1, speed2, lanes1, lanes2, feet1, feet2, parklanes1, parklanes2, sigic, cltl, rr_grade_sep, tolldollars, modes, tod, rep_anode, rep_bnode. It's alright if it has extra columns on top of that, but those 25 must be included. 
 
 In templates, there is a template file called import_hwy_project_coding_template.xlsx which you can just fill in. 
+
+### Function
+
+The script imports the new highway project coding into the output MHN gdb and then checks for the integrity. If the final flag -f is called, the output gdb will be cleaned up and finalized so that you have a brand new updated MHN. 
+
+### Output 
