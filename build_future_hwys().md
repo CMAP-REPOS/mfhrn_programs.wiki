@@ -6,7 +6,7 @@ If `subset = True`, then subset_to_projects() will be called, and only the proje
 
 If `build_years = [list-of-years]` is passed in, then the years in the list will be built, overriding the years from `input_years.csv`.   
 
-This method is actually quite simple. There are two parts:
+There are two parts to this method. 
 
 ### Part 1: Create combined gdb
 
