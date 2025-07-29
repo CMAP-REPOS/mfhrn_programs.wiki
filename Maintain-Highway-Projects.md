@@ -5,9 +5,10 @@ This page describes m_highway_projects.py, a script which modifies and maintains
 ### Input
 
 ```
-1_MHN
-|-- MHN.gdb
-`-- import_hwy_project_coding.xlsx
+Input
+`-- 1_MHN
+    `-- MHN.gdb
+    |-- import_hwy_project_coding.xlsx
 ```
 
 To run this script, you must have a copy of the MHN.gdb and an excel file called import_hwy_project_coding.xlsx. The excel file will contain the project coding which will be imported. 
@@ -21,3 +22,12 @@ In templates, there is a template file called import_hwy_project_coding_template
 The script imports the new highway project coding into the output MHN gdb and then checks for the integrity. If the final flag -f is called, the output gdb will be cleaned up and finalized so that you have a brand new updated MHN. 
 
 ### Output 
+
+```
+Output
+`-- 1_MHN
+    `-- MHN_{base}.gdb
+    |-- import_project_coding_errors.csv
+    |-- base_project_table_errors.txt
+    |-- base_project_table_errors.csv
+```
