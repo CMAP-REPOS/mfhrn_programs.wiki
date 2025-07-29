@@ -2,7 +2,7 @@ Here, the base links and nodes will be checked, along with the project feature c
 
 ![A diagram showing what check_hwy_fcs() checks.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/check_hwy1.png)
 
-The diagram shows the data which is being checked for integrity here. 
+In orange is the data which is being checked for integrity by this method. 
 
 ## Nodes
 
