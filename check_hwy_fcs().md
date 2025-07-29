@@ -1,5 +1,9 @@
 Here, the base links and nodes will be checked, along with the project feature class. Errors will be written to a text file in the output folder called "base_feature_class_errors." If there are any errors at all, they will crash the program, so you HAVE to fix them. 
 
+![A diagram showing what check_hwy_fcs() checks.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/check_hwy1.png)
+
+The diagram shows the data which is being checked for integrity here. 
+
 ## Nodes
 
 - **Each NODE ID must be unique**- nodes cannot share IDs. 
