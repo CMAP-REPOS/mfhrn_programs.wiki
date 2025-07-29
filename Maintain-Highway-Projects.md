@@ -5,7 +5,7 @@ This page describes m_highway_projects.py, a script which modifies and maintains
 ### Input
 
 ```
-Input
+input
 `-- 1_MHN
     `-- MHN.gdb
     |-- import_hwy_project_coding.xlsx
@@ -24,7 +24,7 @@ The script imports the new highway project coding into the output MHN gdb and th
 ### Output 
 
 ```
-Output
+output
 `-- 1_MHN
     `-- MHN_{base}.gdb
     |-- base_project_table_errors.txt
