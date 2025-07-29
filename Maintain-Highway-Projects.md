@@ -2,6 +2,8 @@ This page describes m_highway_projects.py, a script which modifies and maintains
 
 `[path-to-script]` with an optional -f flag if you want it to be the final version. 
 
+This script is a translation of the [Import Highway Projects](https://github.com/CMAP-REPOS/mhn_programs/wiki/Import-Highway-Projects-Tool) tool in the [mhn_programs](https://github.com/CMAP-REPOS/mhn_programs) repository. 
+
 ### Input
 
 ```
