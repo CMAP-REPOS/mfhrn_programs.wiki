@@ -21,3 +21,20 @@ In templates, there is a template file called subset_hwy_projects_template.csv w
 ### Function
 
 The idea behind this utility is that you can generate as many future networks as you want. If you just want 2020, you can just put 2020 in the years csv. If you want 2020 and 2025, then you can put both in the years csv. And so on.  
+
+### Output
+
+```
+output
+`-- 1_MHN
+    `-- MHN_{base}.gdb
+    `-- MHN_{year1}.gdb
+    `-- MHN_{year2}.gdb
+    .
+    .
+    .
+    `-- MHN_all.gdb
+    |-- base_project_table_errors.txt
+    |-- base_project_table_errors.xlsx
+```
+
