@@ -19,7 +19,7 @@ You need a csv file called input_years.csv and a copy of the MHN as MHN.gdb. If 
 For the sake of the rest of the page, pretend that input_years.csv looks like this: 
 
 |years|
-------
+|-----|
 |2019|
 |2025|
 
