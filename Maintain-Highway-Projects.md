@@ -27,7 +27,7 @@ The script imports the new highway project coding into the output MHN gdb and th
 Output
 `-- 1_MHN
     `-- MHN_{base}.gdb
-    |-- import_project_coding_errors.csv
     |-- base_project_table_errors.txt
     |-- base_project_table_errors.csv
+    |-- import_project_coding_errors.csv
 ```
