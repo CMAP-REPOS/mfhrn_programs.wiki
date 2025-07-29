@@ -16,12 +16,7 @@ input
 
 You need a csv file called input_years.csv and a copy of the MHN as MHN.gdb. If you only want certain projects to be built, you need a csv file called subset_hwy_projects.csv. 
 
-For the sake of the rest of the page, pretend that input_years.csv looks like this: 
-
-|years|
-|-----|
-|2019|
-|2025|
+In templates, there is a template file called subset_hwy_projects_template.csv which you can just fill in. Put the TIPID-ABB combinations where you want it to be built. You can put "all" in the ABB column as a shortcut to say "build everything in this project." 
 
 ### Function
 
