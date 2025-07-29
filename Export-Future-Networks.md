@@ -14,6 +14,15 @@ input
     |-- subset_hwy_projects.csv
 ```
 
+You need a csv file called input_years.csv and a copy of the MHN as MHN.gdb. If you only want certain projects to be built, you need a csv file called subset_hwy_projects.csv. 
+
+For the sake of the rest of the page, pretend that input_years.csv looks like this: 
+
+|years|
+------
+|2019|
+|2025|
+
 ### Function
 
 The idea behind this utility is that you can generate as many future networks as you want. If you just want 2020, you can just put 2020 in the years csv. If you want 2020 and 2025, then you can put both in the years csv. And so on.  
