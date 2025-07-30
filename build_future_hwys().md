@@ -39,4 +39,4 @@ The inner for loop pushes up the base year. Once `MHN_2015.gdb` gets copied to `
 
 After the inner for loop completes, we are back in the outer for loop. The links of `MHN_2020.gdb` are now in their 2020 state, so we call `copy_hwy_links()` to copy the links over to `MHN_all.gdb`, and we add the path to `MHN_2020.gdb` to the list of built geodatabases. This also happens for 2025. 
 
-TODO: add the node (arterial, ramp, ghost) checks. 
+TODO: add the node (arterial, ramp, ghost) checks (in a new helper method).
