@@ -47,8 +47,8 @@ For example, to get to 4 (checking the highway project table), you can either do
 
 ### Helper Methods
 
-1. **get_hwy_dfs()**: reads hwylink_df, hwynode_df, hwyproj_df, and hwyproj_years_df from the data in current_gdb. 
-2. **get_hwy_fields**: returns (1) a list of the link fields, (2) a dictionary of the link fields, (3) a list of the project coding fields, and (4) a dictionary of the project coding fields.  
+1. **get_hwy_fields**: returns (1) a list of the link fields, (2) a dictionary of the link fields, (3) a list of the project coding fields, and (4) a dictionary of the project coding fields.  
+2. **get_hwy_dfs()**: reads hwylink_df, hwynode_df, hwyproj_df, and hwyproj_years_df from the data in current_gdb. 
 3. **del_rcs()**: deletes the relationship classes specified by rel_classes out of current_gdb. 
 4. **copy_gdb_safe()**: copies a gdb in a safe way (because arcpy's Copy frequently crashes on me, T_T). 
 5. **subset_to_projects()**: sets the "USE" field of projects outside the chosen subset (like RSP) to 0, so that they won't be applied. 
