@@ -52,6 +52,6 @@ For example, to get to 4 (checking the highway project table), you can either do
 3. **del_rcs()**: deletes the relationship classes specified by rel_classes out of current_gdb. 
 4. **copy_gdb_safe()**: copies a gdb in a safe way (because arcpy's Copy frequently crashes on me, T_T). 
 5. **subset_to_projects()**: sets the "USE" field of projects outside the chosen subset (like RSP) to 0, so that they won't be applied. 
-6. **create_combined_gdb()**: creates a gdb to store all the built highway networks, as well as project feature classes to easily verify how projects were applied.
-7. **copy_hwy_links()**: copies the current highway links into the combined gdb. 
+6. **copy_hwy_links()**: copies the current highway links into the combined gdb. 
+7. **create_combined_gdb()**: creates a gdb to store all the built highway networks, as well as project feature classes to easily verify how projects were applied.
 8. **[[hwy_forward_one_year()]]**: moves the highway base year up one year.
