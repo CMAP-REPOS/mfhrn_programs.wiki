@@ -23,6 +23,8 @@ In templates, there is a template file called import_hwy_project_coding_template
 
 The script imports the new highway project coding into the output MHN gdb and then checks for the integrity. If the final flag -f is called, the output gdb will be cleaned up and finalized so that you have a brand new updated MHN. Rows with errors (USE = 0) will be dropped. 
 
+![The path this script takes through the HN module. ](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/hn_path1.png)
+
 ### Output 
 
 ```
