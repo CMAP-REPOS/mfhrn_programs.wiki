@@ -22,6 +22,8 @@ In templates, there is a template file called subset_hwy_projects_template.csv w
 
 The idea behind this utility is that you can generate as many future networks as you want. If you just want 2020, you can just put 2020 in the years csv. If you want 2020 and 2025, then you can put both in the years csv. And so on.  
 
+This script imports the HN module. The way it uses the methods is shown below: 
+
 ![The path this script takes through the HN module. ](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/hn_path2.png)
 
 ### Output
