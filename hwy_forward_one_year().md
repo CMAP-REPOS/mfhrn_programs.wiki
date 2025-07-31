@@ -37,6 +37,8 @@ $$=base + 1$$
 
 Thus, now action code 4 being applied to a skeleton link, becomes action code 1 being applied to a regular link. 
 
+NOTE: A link can only change state once. For example, a regular link cannot become a skeleton link, and then go back to being a regular link. 
+
 ## Method Execution 
 
 Now that the theory of the method has been finalized, all we need to do is execute it. 
