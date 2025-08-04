@@ -4,6 +4,8 @@
   - [[Years]]
   - [[1_MHN (input)]]
     - [[MHN]]
+  - [[3_MFN_Freight (scripts)]]
+    - [[MFN]]
 - [[Scripts]]
   - [[1_MHN (scripts)]]
     - [[HN Module]]
