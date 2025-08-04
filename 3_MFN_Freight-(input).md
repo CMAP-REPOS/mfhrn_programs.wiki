@@ -16,3 +16,5 @@ This folder contains input data related to the freight network
     |-- override_meso.shp.xml
     |-- override_meso.shx
 ```
+
+`override_meso` - a shapefile which is created by [[Make Meso Override]] 
