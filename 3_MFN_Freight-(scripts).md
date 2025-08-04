@@ -4,4 +4,4 @@ This scripts in this folder do processing specific to the freight path as shown 
 
 **Note: the scripts in this folder assume that you have already run the utility [[Export Future Networks]] in [[1_MHN (scripts)]].**
 
-This fo
+This directory does the processing which was originally part of Karly Cazzato's [MFN_Programs-and-skims](https://github.com/CMAP-REPOS/MFN_Programs-and-skims). 
