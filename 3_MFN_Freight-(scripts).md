@@ -2,7 +2,7 @@ This scripts in this folder do processing specific to the freight path as shown 
 
 ![Diagram of process with freight path highlighted.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/freight_concept.png)
 
-**Note: the scripts in this folder assume that you have already run the utility [[Export Future Networks]] in [[1_MHN (scripts)]] and that you are happy with output.**
+**Note: the scripts in this folder assume that you have already run the utility [[Export Future Networks]] in [[1_MHN (scripts)]] and that you are happy with the output.**
 
 This directory does the processing which was originally part of Karly Cazzato's [MFN_Programs-and-skims](https://github.com/CMAP-REPOS/MFN_Programs-and-skims), so that now this directory does the processing and her repository does the modeling. 
 
