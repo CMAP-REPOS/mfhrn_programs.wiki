@@ -6,4 +6,4 @@ Scripts starting with **g** represent files which **generate** files which are o
  
 Scripts starting with **m** represent files which **maintain** the input GDB. For example, in 1_MHN, m_future_bus_routes.py maintains the bus_future class in the MHN by adding new data. As with anything in this repository, files in the input folder will not be modified directly. Instead, a copy of the GDB will be created in the output folder and updated there. Once you're happy with the changes, you can then make that new GDB the master GDB. 
 
-Scripts starting with **u** represent files which are **utilities**. These are scripts which aren't involved in the generation path, and also aren't for maintaining the databases, but perform some other useful miscellaneous function. 
+Scripts starting with **u** represent files which are **utilities**. These are scripts which aren't directly involved in the generation path, and also aren't for maintaining the databases, but perform some other useful miscellaneous function. 
