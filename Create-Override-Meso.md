@@ -19,7 +19,7 @@ To run this script, you must have already run u_export_future_networks.py from t
 output
 `-- 3_MFN_Freight
     `-- MFHN_all.gdb 
-    `-- override_meso
+    `-- override_meso (shapefile)
     |-- override_file_creation_errors.txt
 ```
 
