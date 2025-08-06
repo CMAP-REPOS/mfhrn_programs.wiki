@@ -23,8 +23,10 @@ To run this script, you must have already run u_export_future_networks.py from t
 output
 `-- 3_MFN_Freight
     `-- MFHN_all.gdb
+    |-- base_feature_class_errors.txt
     |-- meso_join_errors.txt
 ```
 
 1. The script copies 1_MHN/MHN_all.gdb into 3_MFN_Freight/MFHN_all.gdb, and creates the final link and node layers within that gdb. 
-2. The script creates an error file, meso_join_errors.txt, for highway nodes which do not have a corresponding mesozone, or have multiple corresponding mesozones.  
+2. The script outputs the file base_feature_class_errors.txt if there were issues with the base feature classes.
+3. The script outputs the error file, meso_join_errors.txt, for highway nodes which do not have a corresponding mesozone, or have multiple corresponding mesozones.  
