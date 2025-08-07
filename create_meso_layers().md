@@ -20,3 +20,6 @@ With networkx's function to determine connected components, this method finds ha
 1. For each of the meso networks, the method creates feature classes for the disconnected nodes in a feature dataset called hanging_nodes.
 2. For each of the meso networks, disconnected links are then marked with HANGING = "Y." 
 
+**connect_special_nodes()**
+
+The special nodes in the special_nodes feature class are connected to the ANODE of the nearest non-hanging link. 
