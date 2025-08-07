@@ -2,4 +2,9 @@ This method creates the link and node layers for the meso-scale freight highway 
 
 **copy_meso_info()**
 
-This copies the required feature classes from the MFN into a feature dataset called `meso_info` within MFHN.gdb. 
+This copies the required feature classes from the MFN into a feature dataset called meso_info within the MFHN.gdb. 
+
+**create_freight_node_fcs()**
+
+First, this merges the centroid nodes and logistic nodes into a feature class called special_nodes. Second, it spatially joins the highway nodes (hwynode_all) to their corresponding mesozones (Meso_External_CMAP_merge) which creates a new feature class (hwynode_zone). If anything goes wrong in the latter part, it's written to `meso_join_errors.txt`. 
+
