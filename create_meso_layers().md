@@ -25,3 +25,6 @@ With networkx's function to determine connected components, this method finds ha
 The special nodes in the special_nodes feature class are connected to the ANODE of the nearest non-hanging link in a feature dataset called conn_links. 
 
 **create_final_networks()**
+
+1. A feature dataset called final_links is created. For each of the build years, non-hanging highway links are written into a feature class, as well as connector links. 
+2. A feature dataset called final_nodes is created. For each of the build years, relevant nodes are written into a feature class. 
