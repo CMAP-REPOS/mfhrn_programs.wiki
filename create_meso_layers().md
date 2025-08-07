@@ -6,5 +6,6 @@ This copies the required feature classes from the MFN into a feature dataset cal
 
 **create_freight_node_fcs()**
 
-First, this merges the centroid nodes and logistic nodes into a feature class called special_nodes. Second, it spatially joins the highway nodes (hwynode_all) to their corresponding mesozones (Meso_External_CMAP_merge) which creates a new feature class (hwynode_zone). If anything goes wrong in the latter part, it's written to `meso_join_errors.txt`. 
+1. This method merges the centroid nodes and logistic nodes into a feature class called special_nodes.
+2. Then it spatially joins the highway nodes (hwynode_all) to their corresponding mesozones (Meso_External_CMAP_merge) which creates a new feature class (hwynode_zone). If anything goes wrong in this part, it's written to `meso_join_errors.txt`. 
 
