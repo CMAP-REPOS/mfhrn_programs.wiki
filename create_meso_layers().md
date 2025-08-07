@@ -14,3 +14,9 @@ This copies the required feature classes from the MFN into a feature dataset cal
 For the years specified in `input_years.csv`, this method copies the highway links into a feature dataset called hwylinks_meso and subsets to the links which (1) exist in that year and (2) intersect with the override shapefile where USE = 1. 
 
 **find_hanging_nodes()**
+
+With networkx's function to determine connected components, this method finds hanging nodes and links, or nodes and links which are not connected to the rest of the meso network. 
+
+1. For each of the meso networks, the method creates feature classes for the disconnected nodes in a feature dataset called hanging_nodes.
+2. For each of the meso networks, disconnected links are then marked with HANGING = "Y." 
+
