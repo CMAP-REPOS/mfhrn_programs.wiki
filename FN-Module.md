@@ -21,9 +21,9 @@ These are the building blocks for the rest of the scripts. There are 4 main meth
 ### Main Methods
 
 1. **[[generate_mfhn()]]** - copies MHN_all.gdb in the highway output folder to MFHN_all.gdb in the freight output folder. 
-2. **[[check_mfn_fcs()]]** - checks the feature classes in the MFN for data integrity. 
-3. **[[create_override_meso()]]** - creates a spatial override file to select for meso links. 
-4. **[[create_meso_layers()]]** - creates link and node layers for the meso freight highway network. 
+2. **check_mfn_fcs()** - checks the feature classes in the MFN for data integrity. 
+3. **create_override_meso()** - creates a spatial override file to select for meso links. 
+4. **create_meso_layers()** - creates link and node layers for the meso freight highway network. 
 
 ### Helper Methods
 
