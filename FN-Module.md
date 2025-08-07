@@ -15,3 +15,10 @@ The FN module refers to a_FN.py. This file contains the FreightNetwork class, wh
 7. **years_list** a list of the years that were passed into `years.csv` (located in the input folder).
 
 ## Methods
+
+These are the building blocks for the rest of the scripts. There are 4 main methods (which are used in other scripts) and 8 helper methods (which are called by the main methods).
+
+### Main Methods
+
+
+### Helper Methods
