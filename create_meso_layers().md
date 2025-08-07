@@ -11,7 +11,7 @@ This copies the required feature classes from the MFN into a feature dataset cal
 
 **subset_to_meso()**
 
-For the years specified in `input_years.csv`, this method copies the highway links into a feature dataset called hwylinks_meso and subsets to the links which (1) exist in that year and (2) intersect with the override shapefile where USE = 1. 
+For the years specified in `input_years.csv`, this method copies the highway links into a feature dataset called hwylinks_meso and subsets to the links which (1) exist in that year and (2) intersect with the override shapefile where USE = 1. There is also a check to ensure that centroid connectors are not part of the network. 
 
 **find_hanging_nodes()**
 
