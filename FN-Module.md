@@ -7,5 +7,10 @@ The FN module refers to a_FN.py. This file contains the FreightNetwork class, wh
 ### Final Attributes
 
 1. **mfn_in_folder**: the absolute path to the `mfhrn_programs/input/3_MFN_Freight` folder. 
+2. **mhn_in_gdb**: the absolute path to `mfhrn_programs/input/3_MFN_Freight/MFN.gdb`. 
+3. **mhn_all_gdb**: the absolute path to `mfhrn_programs/output/1_MHN/MHN_all.gdb`.
+4. **mfn_out_folder**: the absolute path to the `mfhrn_programs/output/3_MFN_Freight` folder. (The actual folder does not exist yet. This is just the path.)
+5. **mfhn_all_gdb**: the absolute path to `mfhrn_programs/output/3_MFN_Freight/MFHN_all.gdb`. (The actual GDB does not exit yet. This is just the path.) 
+
 
 ## Methods
