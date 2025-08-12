@@ -8,6 +8,6 @@ This directory does the processing which was originally part of Karly Cazzato's 
 
 This folder contains the following scripts:
 
-- `a_FN.py` (the [[FN Module]])
+- `modules/FN.py` (the [[FN Module]])
 - `u_create_meso_layers.py` ([[Create Meso Layers]]) - creates link and node layers for the meso-scale freight network. 
 - `u_create_override_meso.py` ([[Create Override Meso]]) - makes an override file to select links which are part of the meso-scale freight network. 
