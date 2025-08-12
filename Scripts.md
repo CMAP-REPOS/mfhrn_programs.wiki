@@ -1,6 +1,6 @@
 The scripts are separated into 3 folders: 1_MHN, 2_MRN_Travel, and 3_MFN_Freight. 
 
-Scripts which defines classes/functions to be used by the rest of the scripts are kept in a folder called "modules." 
+Scripts which defines classes/functions to be used by the rest of the scripts are kept in a folder called `modules`.
 
 Scripts starting with **g** represent files which **generate** files which are on the path you're taking. For example, in 1_MHN, g_highway_files.py generates highway files, and g_bus_files.py generates bus files. 
  
