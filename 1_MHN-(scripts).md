@@ -6,7 +6,7 @@ You can also think of this directory as a fairly direct translation of Noel Pete
 
 This folder contains the following scripts:
 
-- `a_HN.py` (the [[HN module]]) 
+- `modules/HN.py` (the [[HN module]]) 
 - `g_highway_files.py` ([[Generate Highway Files]]) - generates highway files for modeling in EMME. 
 - `m_highway_projects.py` ([[Maintain Highway Projects]]) - modifies and maintains the highway project coding table.
 - `u_export_future_networks.py` (Utilities: [[Export Future Networks]]) - exports future highway networks. 
