@@ -38,7 +38,6 @@ These are the building blocks for the rest of the scripts. There are 7 main meth
 4. **[[check_hwy_project_table()]]**: checks the validity of the base highway project coding. (_translates coding_overlap.sas and import_highway_projects_2.sas_) 
 5. **[[build_future_hwys()]]**: builds the network for the years specified in the years csv. (_translates process_highway_coding.sas and the first half of generate_highway_files_2.sas_) 
 6. **[[finalize_hwy_data()]]**: drops rows marked for deletion, removes added fields and comments, and ensures that all of the hwy_files agree with each other. 
-7. **[[generate_hwy_files()]]**: generates the highway files for the EMME model. (_translates the second half of generate_highway_files_2.sas_) 
 
 ![A diagram of the methods of the HN module.  ](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/hn_methods.png)
 
