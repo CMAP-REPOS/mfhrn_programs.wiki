@@ -28,7 +28,7 @@ The HN module refers to a_HN.py. This file contains the HighwayNetwork class, wh
 
 ## Methods
 
-These are the building blocks for the rest of the scripts. There are 7 main methods (which are used in other scripts) and 8 helper methods (which are called by the main methods). 
+These are the building blocks for the rest of the scripts. There are 6 main methods (which are used in other scripts) and 8 helper methods (which are called by the main methods). 
 
 ### Main Methods
 
