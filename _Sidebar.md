@@ -9,7 +9,7 @@
 - [[Scripts]]
   - [[1_MHN (scripts)]]
     - [[HN Module]]
-    - [[BHN Module]]
+    - [[EN1 Module]]
   - [[3_MFN_Freight (scripts)]]
     - [[FN Module]]
 - [[CS Concepts]]
