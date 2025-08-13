@@ -2,7 +2,7 @@ The HN module refers to modules/HN.py. This file contains the HighwayNetwork cla
 
 ## Attributes
 
-16 attributes are defined. There are 9 final attributes which do not change, and 7 which get updated by the methods. 
+15 attributes are defined. There are 8 final attributes which do not change, and 7 which get updated by the methods. 
 
 ### Final Attributes
 
@@ -11,10 +11,9 @@ The HN module refers to modules/HN.py. This file contains the HighwayNetwork cla
 3. **mhn_in_gdb**: the absolute path to `mfhrn_programs/input/1_MHN/MHN.gdb`. 
 4. **mhn_out_folder**: the absolute path to the `mfhrn_programs/output/1_MHN` folder. (The actual folder does not necessarily exist yet. This is just the path.)
 5. **years_list**: a list of the years that were passed into `input_years.csv` (located in the input folder). 
-6. **years_dict**: a dictionary of the years that were passed into `input_years.csv` and their corresponding scenarios. 
-7. **hwy_files**: a list of names of the files in the MHN gdb which have to do solely with the highway network. 
-8. **bus_files**: a list of names of the files in the MHN gdb which have to do with the bus network. 
-9. **rel_classes**: a list of the names of the relationship classes in the MHN gdb. 
+6. **hwy_files**: a list of names of the files in the MHN gdb which have to do solely with the highway network. 
+7. **bus_files**: a list of names of the files in the MHN gdb which have to do with the bus network. 
+8. **rel_classes**: a list of the names of the relationship classes in the MHN gdb. 
 
 ### Non-Final Attributes
 
