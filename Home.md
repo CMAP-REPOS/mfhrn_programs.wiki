@@ -36,6 +36,4 @@ templates
 
 After running the scripts, a folder called "output" will be created automatically. This will contain the output for the scripts. 
 
-No matter what you're doing, the MHN will be needed. 
-
 **My goal is to make things so simple that unless you're planning on modifying my scripts, you don't need to know anything at all about them to use them.**
