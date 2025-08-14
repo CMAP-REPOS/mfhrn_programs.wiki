@@ -4,7 +4,7 @@ This folder contains input data related to the freight network
 
 ### File Structure
 ```
-3_MFN_Freight
+2_freight
 `-- MFN.gdb
 `-- override_meso (shapefile)
 ```
