@@ -4,7 +4,7 @@ This folder contains input data related to the highway and bus network.
 
 ### File Structure
 ```
-1_MHN
+1_travel
 `-- MHN.gdb
 |-- import_hwy_project_coding.xlsx
 |-- subset_hwy_projects.csv
