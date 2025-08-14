@@ -1,4 +1,4 @@
-Before running the scripts, create 3 subfolders: 1_travel and 2_freight (mirroring the structure of the scripts folder). 
+Before running the scripts, create 2 subfolders: 1_travel and 2_freight (mirroring the structure of the scripts folder). 
 
 ### File Structure
 
