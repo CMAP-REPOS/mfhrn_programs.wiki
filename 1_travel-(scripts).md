@@ -1,8 +1,8 @@
-The idea behind the scripts in this directory is that no matter what path you're taking, freight or travel, you have to process the MHN.gdb first and generate the highway files. So start here! All scripts in this folder only need the MHN to run. 
+The idea behind the scripts in this directory is that no matter what path you're taking, freight or travel, you have to process the MHN.gdb first and generate the highway files. So start here! Several of the scripts in this folder only need the MHN to run. 
 
 ![Diagram of repository with highway highlighted.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/highway_process.png)
 
-You can also think of this directory as a fairly direct translation of Noel Peterson's GitHub repository [mhn_programs](https://github.com/CMAP-REPOS/mhn_programs), except generating transit files is not done here (as the MRN is not involved in this step of the process).
+You can also think of this directory as a combination of Noel Peterson's GitHub repository [mhn_programs](https://github.com/CMAP-REPOS/mhn_programs) and Nick Ferguson's GitHub repository [[mrn_programs]](https://github.com/CMAP-REPOS/mrn_programs). 
 
 This folder contains the following scripts:
 
