@@ -6,11 +6,11 @@ The FN module refers to modules/FN.py. This file contains the FreightNetwork cla
 
 ### Final Attributes
 
-1. **mfn_in_folder**: the absolute path to the `mfhrn_programs/input/3_MFN_Freight` folder. 
-2. **mfn_in_gdb**: the absolute path to `mfhrn_programs/input/3_MFN_Freight/MFN.gdb`. 
-3. **mhn_all_gdb**: the absolute path to `mfhrn_programs/output/1_MHN/MHN_all.gdb`.
-4. **mfn_out_folder**: the absolute path to the `mfhrn_programs/output/3_MFN_Freight` folder. (The actual folder does not exist yet. This is just the path.)
-5. **mfhn_all_gdb**: the absolute path to `mfhrn_programs/output/3_MFN_Freight/MFHN_all.gdb`. (The actual GDB does not exit yet. This is just the path.) 
+1. **mfn_in_folder**: the absolute path to the `mfhrn_programs/input/2_freight` folder. 
+2. **mfn_in_gdb**: the absolute path to `mfhrn_programs/input/2_freight/MFN.gdb`. 
+3. **mhn_all_gdb**: the absolute path to `mfhrn_programs/output/1_travel/MHN_all.gdb`.
+4. **mfn_out_folder**: the absolute path to the `mfhrn_programs/output/2_freight` folder. (The actual folder does not exist yet. This is just the path.)
+5. **mfhn_all_gdb**: the absolute path to `mfhrn_programs/output/2_freight/MFHN_all.gdb`. (The actual GDB does not exit yet. This is just the path.) 
 6. **node_dict**: a dictionary of important nodes. 
 7. **years_list**: a list of the years that were passed into `years.csv` (located in the input folder).
 
