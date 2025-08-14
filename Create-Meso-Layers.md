@@ -5,11 +5,11 @@ This page describes u_create_meso_layers.py, a script which creates link and nod
 ```
 input
 `-- input_years.csv
-`-- 3_MFN_Freight
+`-- 2_freight
     `-- MFN.gdb
     `-- override_meso (shapefile)
 output
-`-- 1_MHN
+`-- 1_travel
     `-- MHN_all.gdb
 ```
 
@@ -21,7 +21,7 @@ To run this script, you must have already run u_export_future_hwys.py from the 1
 
 ```
 output
-`-- 3_MFN_Freight
+`-- 2_freight
     `-- MFHN_all.gdb
     |-- base_feature_class_errors.txt
     |-- meso_join_errors.txt
