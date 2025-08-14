@@ -1,4 +1,4 @@
-This scripts in this folder do processing specific to the freight path as shown in the diagram. 
+The scripts in this folder do processing specific to the freight path as shown in the diagram. 
 
 ![Diagram of process with freight path highlighted.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/freight_concept.png)
 
