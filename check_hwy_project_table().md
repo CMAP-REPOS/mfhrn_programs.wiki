@@ -70,4 +70,4 @@ A violation of these will result in warnings:
 
 Note: it is possible for a row to have both of these warnings. Unfortunately, there is only room for 1 warning in the "PROCESS_NOTES" field.
 
-TODO: possibly add a warning if there are multiple actions on 1 link in the same year. 
+TODO: add a warning if there are multiple actions on 1 link in the same year. 
