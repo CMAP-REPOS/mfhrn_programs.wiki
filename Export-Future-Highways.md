@@ -1,4 +1,4 @@
-This page describes u_export_future_networks.py, a utility to export future highway networks. To use this utility, run 
+This page describes u_export_future_hwys.py, a utility to export future highway networks. To use this utility, run 
 
 `[path-to-utility]` with an optional -s (subset) flag if you only want certain projects to be built. 
 
