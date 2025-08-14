@@ -9,7 +9,7 @@ This utility is a translation of the [Export Future Network](https://github.com/
 ```
 input
 |-- input_years.csv
-`-- 1_MHN
+`-- 1_travel
     `-- MHN.gdb
     |-- subset_hwy_projects.csv
 ```
@@ -30,7 +30,7 @@ This script imports the HN module. The way it uses the methods is shown below:
 
 ```
 output
-`-- 1_MHN
+`-- 1_travel
     `-- MHN_{base}.gdb
     `-- MHN_{year1}.gdb
     `-- MHN_{year2}.gdb
