@@ -9,7 +9,7 @@ This script is a translation of the [Import Highway Projects](https://github.com
 ```
 input
 |-- input_years.csv
-`-- 1_MHN
+`-- 1_travel
     `-- MHN.gdb
     |-- import_hwy_project_coding.xlsx
 ```
@@ -32,7 +32,7 @@ This script imports the HN module. The way it uses the methods is shown below:
 
 ```
 output
-`-- 1_MHN
+`-- 1_travel
     `-- MHN_{base}.gdb
     |-- base_feature_class_errors.txt
     |-- base_project_table_errors.txt
