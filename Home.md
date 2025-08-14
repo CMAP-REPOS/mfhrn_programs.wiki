@@ -12,34 +12,30 @@ The concept of this repository is that it reimagines mhn_programs (the original 
 
 ### Directory Structure 
 
-The input and script folder structures mirror each other. Ex. the input in `input/1_MHN` will be processed by the scripts in `scripts/1_MHN`.
+The input and script folder structures mirror each other. Ex. the input in `input/1_travel` will be processed by the scripts in `scripts/1_travel`.
 
 ```
 images
 input
-`-- 1_MHN
-`-- 2_MRN_Travel
-`-- 3_MFN_Freight
+`-- 1_travel
+`-- 2_freight
 scripts 
-`-- 1_MHN 
-`-- 2_MRN_Travel
-`-- 3_MFN_Freight 
+`-- 1_travel
+`-- 2_freight
 templates
 ```
 
 - **images** - this folder contains images which are shown in the README.md and the wiki.
 - **[[input]]** - this folder contains data which the programs use as input. 
-  - **[[1_MHN (input)]]** - this contains input for processing the MHN. 
-  - **[[2_MRN_Travel (input)]]** - this contains input which is specific to travel modeling and involves the MRN.
-  - **[[3_MFN_Freight (input)]]** - this contains input which is specific to freight modeling and involves the MFN.
+  - **[[1_travel (input)]]** - this contains input which is specific to travel modeling and involves the MHN/MRN.
+  - **[[2_freight (input)]]** - this contains input which is specific to freight modeling and involves the MFN.
 - **[[scripts]]** - this folder contains scripts for running the programs. 
-  - **[[1_MHN (scripts)]]** - this contains scripts for processing the MHN. 
-  - **[[2_MRN_Travel (scripts)]]** - this contains scripts which are specific to travel modeling and involves information from the MRN. 
-  - **[[3_MFN_Freight (scripts)]]** - this contains scripts which are specific to freight modeling and involves information from the MFN.
+  - **[[1_travel (scripts)]]** - this contains scripts which are specific to travel modeling and involves information from the MHN/MRN. 
+  - **[[2_freight (scripts)]]** - this contains scripts which are specific to freight modeling and involves information from the MFN.
 - **templates** - contains template input files. 
 
 After running the scripts, a folder called "output" will be created automatically. This will contain the output for the scripts. 
 
-No matter what you're doing, the MHN will be needed, and it's enough to run all the scripts in 1_MHN. 
+No matter what you're doing, the MHN will be needed. 
 
 **My goal is to make things so simple that unless you're planning on modifying my scripts, you don't need to know anything at all about them to use them.**
