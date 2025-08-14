@@ -6,7 +6,7 @@ This page describes u_create_override_meso.py, a script which creates a spatial 
 input
 `-- input_years.csv
 output
-`-- 1_MHN
+`-- 1_travel
     `-- MHN_all.gdb
 ```
 
@@ -19,7 +19,7 @@ To run this script, you must have already run u_export_future_hwys.py from the 1
 
 ```
 output
-`-- 3_MFN_Freight
+`-- 2_freight
     `-- MFHN_all.gdb 
     `-- override_meso (shapefile)
     |-- override_file_creation_errors.txt
