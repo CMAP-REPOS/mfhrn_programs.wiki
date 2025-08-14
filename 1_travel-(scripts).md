@@ -1,4 +1,4 @@
-The idea behind the scripts in this directory is that no matter what path you're taking, freight or travel, you have to process the MHN.gdb first and generate the highway files. So start here! Several of the scripts in this folder only need the MHN to run. 
+The idea behind the scripts in this directory is that no matter what path you're taking, freight or travel, you have to process the MHN first and generate the highway files. So start here! Several of the scripts in this folder only need the MHN to run. 
 
 ![Diagram of repository with highway highlighted.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/highway_process.png)
 
