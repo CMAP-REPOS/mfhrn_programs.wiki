@@ -6,17 +6,17 @@ A diagram of the highway data schema is shown below. Arrows show relationships b
 
 The nodes are defined by their unique node ID. 
 
-In the table below, NULL refers to whether null values are allowed (Y = yes), and AUTO refers to whether the field will automatically be calculated (Y = yes). For nodes, all of the fields are automatically calculated, and no manual updates should be made on this feature class!
+**For nodes, all of the fields are automatically calculated, and no manual updates should be made on this feature class!**
 
-|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NULL|AUTO|NOTE|
+|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
 |---|---|---|---|---|---|---|---|---|
-|1|NODE🔑 |LONG|   |   |NODE|Y|Y|Node ID|
-|2|POINT_X|DOUBLE|   |   |   |Y|Y|Generated x-coordinate|
-|3|POINT_Y|DOUBLE|   |   |   |Y|Y|Generated y-coordinate|
-|4|subzone17|LONG|   |   |SUBZONE|Y|Y|CMAP trip generation zone|
-|5|zone17|LONG|    |    |ZONE|Y|Y|CMAP modeling zone|
-|6|capzone17|LONG|    |    |CAPZONE|Y|Y|CMAP capacity zone|
-|7|IMArea|SHORT|    |    |BINARY|Y|Y|Illinois Vehicle Inspection and Maintenance Program area flag|
+|1|NODE🔑 |LONG|   |   |NODE|Node ID|
+|2|POINT_X|DOUBLE|   |   |   |Generated x-coordinate|
+|3|POINT_Y|DOUBLE|   |   |   |Generated y-coordinate|
+|4|subzone17|LONG|   |   |SUBZONE|CMAP trip generation zone|
+|5|zone17|LONG|    |    |ZONE|CMAP modeling zone|
+|6|capzone17|LONG|    |    |CAPZONE|CMAP capacity zone|
+|7|IMArea|SHORT|    |    |BINARY|Illinois Vehicle Inspection and Maintenance Program area flag|
 
 **Links**
 
