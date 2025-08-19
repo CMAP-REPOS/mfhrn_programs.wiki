@@ -30,7 +30,7 @@ In the table below, AUTO refers to whether the field will automatically be calcu
 |---|---|---|---|---|---|---|---|---|
 |1|ANODE🔗 |LONG|   |0|NODE|Y|    |"From" node ID|
 |2|BNODE🔗 |LONG|   |0|NODE|Y|    |"To" node ID|
-|3|BASELINK|TEXT|1|0|BASELINK|    |Y|Regular vs skeleton link|
+|3|BASELINK|TEXT|1|0|BASELINK|    |Y|Regular vs skeleton link, updated by action code|
 |4|ABB🔑 |TEXT|13|   |   |Y|Y|Link identifier|
 |5|ROADNAME|TEXT|50|   |   |   |   |Name of road as string|
 |6|DIRECTIONS|TEXT|1|0|DIRECTIONS|   |Y|Link directions flag|
