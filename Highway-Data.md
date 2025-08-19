@@ -8,9 +8,9 @@ The nodes are defined by their unique node ID.
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NULL OK|AUTO|NOTE|
 |---|---|---|---|---|---|---|---|---|
-|1|NODE|LONG|||NODE|||Node ID|
-|2|POINT_X|DOUBLE||||||generated x-coordinate|
-|3|POINT_Y|DOUBLE||||||generated y-coordinate|
+|1|NODE|LONG|||NODE||Y|Node ID|
+|2|POINT_X|DOUBLE|||||Y|Generated x-coordinate|
+|3|POINT_Y|DOUBLE|||||Y|Generated y-coordinate|
 
 
 **Links**
