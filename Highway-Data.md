@@ -6,6 +6,8 @@ A diagram of the highway data schema is shown below. Arrows show relationships b
 
 The nodes are defined by their unique node ID. 
 
+In the table below, NULL refers to whether null values are allowed (Y = yes), and AUTO refers to whether the field will automatically be calculated (Y = yes). For nodes, all of the fields are automatically calculated, and no manual updates should be made on this feature class!
+
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NULL|AUTO|NOTE|
 |---|---|---|---|---|---|---|---|---|
 |1|NODE🔑 |LONG|   |   |NODE|Y|Y|Node ID|
@@ -18,11 +20,14 @@ The nodes are defined by their unique node ID.
 
 **Links**
 
-The links get their ANODE and BNODE values from the node feature class. The links are defined by their unique ABB (calculated from ANODE-BNODE-BASELINK). 
+The links get their ANODE and BNODE values from the node feature class. The links are defined by their unique ABB (calculated from ANODE-BNODE-BASELINK).
+
+In the table below, NULL refers to whether null values are allowed (Y = yes), AUTO refers to whether the field will automatically be calculated (Y = yes), and PROJ refers to whether the field is able to be updated by the highway project coding table.
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NULL|AUTO|PROJ|NOTE|
 |---|---|---|---|---|---|---|---|---|---|
 |1 & 2|A & BNODE🔗 |LONG|   |   |NODE|    |Y|    |    |
+|3|BASELINK|TEXT|1|0|BASELINK|    |    |    |    |
 
 
 **Projects**
