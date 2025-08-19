@@ -11,7 +11,7 @@ The nodes are defined by their unique node ID.
 |1|NODE|LONG|||NODE||Y|Node ID|
 |2|POINT_X|DOUBLE|||||Y|Generated x-coordinate|
 |3|POINT_Y|DOUBLE|||||Y|Generated y-coordinate|
-
+|4|subzone17|LONG|||SUBZONE||Y|CMAP trip generation zone|
 
 **Links**
 
