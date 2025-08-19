@@ -6,12 +6,12 @@ A diagram of the highway data schema is shown below. Arrows show relationships b
 
 The nodes are defined by their unique node ID. 
 
-|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NULL OK|AUTO|NOTE|
+|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NULL|AUTO|NOTE|
 |---|---|---|---|---|---|---|---|---|
-|1|NODE|LONG|||NODE||Y|Node ID|
-|2|POINT_X|DOUBLE|||||Y|Generated x-coordinate|
-|3|POINT_Y|DOUBLE|||||Y|Generated y-coordinate|
-|4|subzone17|LONG|||SUBZONE||Y|CMAP trip generation zone afdklj adsfklj dskfljslak|
+|1|NODE|LONG|   |   |NODE|Y|Y|Node ID|
+|2|POINT_X|DOUBLE|   |   |   |Y|Y|Generated x-coordinate|
+|3|POINT_Y|DOUBLE|   |   |   |Y|Y|Generated y-coordinate|
+|4|subzone17|LONG|   |   |SUBZONE|Y|Y|CMAP trip generation zone|
 
 **Links**
 
