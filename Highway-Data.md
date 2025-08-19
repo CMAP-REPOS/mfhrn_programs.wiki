@@ -26,10 +26,10 @@ In the table below, AUTO refers to whether the field will automatically be calcu
 
 **All fields in this feature class have been set to non-nullable.**
 
-|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NULL|AUTO|PROJ|NOTE|
-|---|---|---|---|---|---|---|---|---|---|
-|1 & 2|A & BNODE🔗 |LONG|   |0|NODE|    |Y|    |    |
-|3|BASELINK|TEXT|1|0|BASELINK|    |    |    |    |
+|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|AUTO|PROJ|NOTE|
+|---|---|---|---|---|---|---|---|---|
+|1 & 2|A & BNODE🔗 |LONG|   |0|NODE|Y|    |    |
+|3|BASELINK|TEXT|1|0|BASELINK|    |    |    |
 
 
 **Projects**
