@@ -33,6 +33,7 @@ In the table below, AUTO refers to whether the field will automatically be calcu
 |3|BASELINK|TEXT|1|0|BASELINK|    |Y|Updated by action code|
 |4|ABB🔑 |TEXT|13|   |   |Y|Y|   |
 |5|ROADNAME|TEXT|50|   |   |   |   |   |
+|6|DIRECTIONS|TEXT|1|0|DIRECTIONS|   |Y|   |
 
 
 ## Projects
