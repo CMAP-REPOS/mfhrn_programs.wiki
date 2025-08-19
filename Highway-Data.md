@@ -2,7 +2,7 @@ A diagram of the highway data schema is shown below. Arrows show relationships b
 
 ![A diagram showing the highway data relationships.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/highway_data.png)
 
-**Nodes** 
+## Nodes
 
 The nodes are defined by their unique node ID. 
 
@@ -18,7 +18,7 @@ The nodes are defined by their unique node ID.
 |6|capzone17|LONG|    |    |CAPZONE|CMAP capacity zone|
 |7|IMArea|SHORT|    |    |BINARY|Illinois Vehicle Inspection and Maintenance Program area flag|
 
-**Links**
+## Links
 
 The links get their ANODE and BNODE values from the node feature class. The links are defined by their unique ABB (calculated from ANODE-BNODE-BASELINK).
 
@@ -35,10 +35,10 @@ In the table below, AUTO refers to whether the field will automatically be calcu
 |5|ROADNAME|TEXT|50|   |   |   |   |   |
 
 
-**Projects**
+## Projects
 
 The projects are defined by their unique TIPID. 
 
-**Project Coding**
+## Project Coding
 
 The project coding gets its TIPID values from the projects and its ABB values from the links. The project coding rows are defined by their unique TIPID - ABB combination. 
