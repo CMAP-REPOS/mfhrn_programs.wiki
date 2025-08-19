@@ -8,7 +8,7 @@ The nodes are defined by their unique node ID.
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NULL|AUTO|NOTE|
 |---|---|---|---|---|---|---|---|---|
-|1|NODE 🔑 |LONG|   |   |NODE|Y|Y|Node ID|
+|1|NODE🔑 |LONG|   |   |NODE|Y|Y|Node ID|
 |2|POINT_X|DOUBLE|   |   |   |Y|Y|Generated x-coordinate|
 |3|POINT_Y|DOUBLE|   |   |   |Y|Y|Generated y-coordinate|
 |4|subzone17|LONG|   |   |SUBZONE|Y|Y|CMAP trip generation zone|
@@ -19,6 +19,11 @@ The nodes are defined by their unique node ID.
 **Links**
 
 The links get their ANODE and BNODE values from the node feature class. The links are defined by their unique ABB (calculated from ANODE-BNODE-BASELINK). 
+
+|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NULL|AUTO|PROJ|NOTE|
+|---|---|---|---|---|---|---|---|---|
+|1|ANODE🔗 |LONG|   |   |NODE|    |Y|    |    |
+
 
 **Projects**
 
