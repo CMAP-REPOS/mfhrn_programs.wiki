@@ -22,7 +22,9 @@ The nodes are defined by their unique node ID.
 
 The links get their ANODE and BNODE values from the node feature class. The links are defined by their unique ABB (calculated from ANODE-BNODE-BASELINK).
 
-In the table below, NULL refers to whether null values are allowed (Y = yes), AUTO refers to whether the field will automatically be calculated (Y = yes), and PROJ refers to whether the field is able to be updated by the highway project coding table.
+In the table below, AUTO refers to whether the field will automatically be calculated (Y = yes), and PROJ refers to whether the field is able to be updated by the highway project coding table.
+
+**All fields in this feature class have been set to non-nullable.**
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NULL|AUTO|PROJ|NOTE|
 |---|---|---|---|---|---|---|---|---|---|
