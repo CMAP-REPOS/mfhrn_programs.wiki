@@ -21,7 +21,7 @@ The nodes are defined by their unique node ID.
 The links get their ANODE and BNODE values from the node feature class. The links are defined by their unique ABB (calculated from ANODE-BNODE-BASELINK). 
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NULL|AUTO|PROJ|NOTE|
-|---|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|---|---|
 |1|ANODE🔗 |LONG|   |   |NODE|    |Y|    |    |
 
 
