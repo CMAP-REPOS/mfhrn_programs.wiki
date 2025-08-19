@@ -6,9 +6,9 @@ A diagram of the highway data schema is shown below. Arrows show relationships b
 
 The nodes are defined by their unique node ID. 
 
-|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NULL OK|CALCULATED|
-|---|---|---|---|---|---|---|---|
-
+|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NULL OK|CALCULATED|NOTE|
+|---|---|---|---|---|---|---|---|---|
+|1|NODE|LONG||||||
 
 **Links**
 
