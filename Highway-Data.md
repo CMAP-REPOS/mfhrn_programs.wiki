@@ -29,7 +29,8 @@ In the table below, AUTO refers to whether the field will automatically be calcu
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|AUTO|PROJ|NOTE|
 |---|---|---|---|---|---|---|---|---|
 |1 & 2|A & BNODE🔗 |LONG|   |0|NODE|Y|    |    |
-|3|BASELINK|TEXT|1|0|BASELINK|    |    |    |
+|3|BASELINK|TEXT|1|0|BASELINK|    |Y|0 = skeleton, 1 = regular|
+
 
 
 **Projects**
