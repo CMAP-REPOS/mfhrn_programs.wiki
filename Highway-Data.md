@@ -12,6 +12,9 @@ The nodes are defined by their unique node ID.
 |2|POINT_X|DOUBLE|   |   |   |Y|Y|Generated x-coordinate|
 |3|POINT_Y|DOUBLE|   |   |   |Y|Y|Generated y-coordinate|
 |4|subzone17|LONG|   |   |SUBZONE|Y|Y|CMAP trip generation zone|
+|5|zone17|LONG|    |    |ZONE|Y|Y|CMAP modeling zone|
+|6|capzone17|LONG|    |    |CAPZONE|Y|Y|CMAP capacity zone|
+|7|IMArea|SHORT|    |    |BINARY|Y|Y|Illinois Vehicle Inspection and Maintenance Program area flag|
 
 **Links**
 
