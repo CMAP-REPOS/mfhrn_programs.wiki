@@ -30,7 +30,7 @@ In the table below, AUTO refers to whether the field will automatically be calcu
 |---|---|---|---|---|---|---|---|---|
 |1 & 2|A & BNODE🔗 |LONG|   |0|NODE|Y|    |    |
 |3|BASELINK|TEXT|1|0|BASELINK|    |Y|(updated by ACTION)|
-|4|ABB:key:|TEXT|13|   |   |Y|Y|   |
+|4|ABB🔑 |TEXT|13|   |   |Y|Y|   |
 
 
 **Projects**
