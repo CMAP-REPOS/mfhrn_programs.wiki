@@ -9,7 +9,7 @@ The nodes are defined by their unique node ID.
 **For nodes, all of the fields are automatically calculated, and no manual updates should be made on this feature class!**
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
-|---|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 |1|NODE🔑 |LONG|   |   |NODE|Node ID|
 |2|POINT_X|DOUBLE|   |   |   |Generated x-coordinate|
 |3|POINT_Y|DOUBLE|   |   |   |Generated y-coordinate|
