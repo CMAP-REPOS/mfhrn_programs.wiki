@@ -22,7 +22,7 @@ The links get their ANODE and BNODE values from the node feature class. The link
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NULL|AUTO|PROJ|NOTE|
 |---|---|---|---|---|---|---|---|---|---|
-|1|ANODE🔗 |LONG|   |   |NODE|    |Y|    |    |
+|1 & 2|A & BNODE🔗 |LONG|   |   |NODE|    |Y|    |    |
 
 
 **Projects**
