@@ -34,6 +34,7 @@ In the table below, AUTO refers to whether the field will automatically be calcu
 |4|ABB🔑 |TEXT|13|   |   |Y|Y|Link identifier|
 |5|ROADNAME|TEXT|50|   |   |   |   |Name of road as string|
 |6|DIRECTIONS|TEXT|1|0|DIRECTIONS|   |Y|Link directions flag|
+|7&8|TYPE1&2|TEXT|2|0|VDF|   |Y|VDF flag|
 
 
 ## Projects
