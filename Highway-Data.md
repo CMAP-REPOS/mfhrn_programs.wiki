@@ -76,13 +76,8 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 |1|**TIPID**🔑|TEXT|10|    |    |TIP project ID (without hyphens or leading 0s)|
 |2|ACTION_CODE|TEXT|1|   |ACTION|CMAP action code|
 |3|NEW_DIRECTIONS|TEXT|1|0|DIRECTIONS|New directions flag| 
-|4|NEW_TYPE1|TEXT|2|0|VDF|New type 1 flag|
-|5|NEW_TYPE2|TEXT|2|0|VDF|New type 2 flag|
-|6|NEW_AMPM1|TEXT|1|0|AMPM|New AMPM 1 flag|
-|7|NEW_AMPM2|TEXT|1|0|AMPM|New AMPM 2 flag|
-|8|NEW_POSTEDSPEED1|SHORT|    |0|POSITIVE|New posted speed limit 1|
-|9|NEW_POSTEDSPEED2|SHORT|    |0|POSITIVE|New posted speed limit 2|
-|10|NEW_THRULANES1|SHORT|    |0|POSITIVE|New # of driving lanes 1|
-|11|NEW_THRULANES2|SHORT|    |0|POSITIVE|New # of driving lanes 2|
-|12|NEW_THRULANEWIDTH1|SHORT|    |0|POSITIVE|New width of lane (feet) 1|
-|13|NEW_THRULANEWIDTH2|SHORT|    |0|POSITIVE|New width of lane (feet) 1|
+|4|NEW_TYPE1 & 2|TEXT|2|0|VDF|New type flag|
+|6|NEW_AMPM1 & 2|TEXT|1|0|AMPM|New AMPM flag|
+|8|NEW_POSTEDSPEED1 & 2|SHORT|    |0|POSITIVE|New posted speed limit|
+|10|NEW_THRULANES1 & 2|SHORT|    |0|POSITIVE|New # of driving lanes|
+|12|NEW_THRULANEWIDTH1 & 2|SHORT|    |0|POSITIVE|New width of lane (feet)|
