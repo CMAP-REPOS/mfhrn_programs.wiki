@@ -60,7 +60,8 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |28|SRA|TEXT|6|    |SRA|    |Strategic Regional Arterial system route code|
 |29|CHIBLVD|SHORT|    |0|BINARY|    |Chicago boulevard system flag|
 |30|TRUCKRTE|TEXT|1|0|TRUCKRTE|    |Truck route code|
-
+|31|TRUCKRES_UPDATED|TEXT|8|    |    |    |Date of last truckres update (YYMMDD)|
+|32|VCLEARANCE|SHORT|    |0|VCLEARANCE|    |Overhead clearance (inches), 999 = ? above 162|
 
 ## Projects
 
