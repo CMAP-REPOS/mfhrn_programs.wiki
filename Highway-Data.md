@@ -10,7 +10,7 @@ The nodes are defined by their unique node ID.
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
 |---|---|---|---|---|---|---|
-|1|NODE🔑 |LONG|   |   |NODE|Node ID|
+|1|**NODE**🔑 |LONG|   |   |NODE|Node ID|
 |2|POINT_X|DOUBLE|   |   |   |Generated x-coordinate|
 |3|POINT_Y|DOUBLE|   |   |   |Generated y-coordinate|
 |4|subzone17|LONG|   |   |SUBZONE|CMAP trip generation zone|
@@ -30,7 +30,7 @@ In the table below, AUTO refers to whether the field will automatically be calcu
 |---|---|---|---|---|---|---|---|---|
 |1+2|ANODE & BNODE🔗 |LONG|   |0|NODE|Y|    |"From" & "To" node IDs|
 |3|BASELINK|TEXT|1|0|BASELINK|    |Y|Regular vs skeleton link|
-|4|ABB🔑 |TEXT|13|   |   |Y|Y|Link identifier|
+|4|**ABB**🔑 |TEXT|13|   |   |Y|Y|Link identifier|
 |5|ROADNAME|TEXT|50|   |   |   |   |Name of road as string|
 |6|DIRECTIONS|TEXT|1|0|DIRECTIONS|   |Y|Link directions flag|
 |7+8|TYPE1 & 2|TEXT|2|0|VDF|   |Y|VDF flag|
