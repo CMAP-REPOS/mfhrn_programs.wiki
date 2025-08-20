@@ -81,3 +81,7 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 |8|NEW_POSTEDSPEED1 & 2|SHORT|    |0|POSITIVE|New posted speed limit|
 |10|NEW_THRULANES1 & 2|SHORT|    |0|POSITIVE|New # of driving lanes|
 |12|NEW_THRULANEWIDTH1 & 2|SHORT|    |0|POSITIVE|New width of lane (feet)|
+|14|ADD_PARKLANES1 & 2|SHORT|    |0|     |Add/remove parking lanes|
+|16|ADD_SIGIC|SHORT|    |0|ADDBINARY|Add/remove signal interconnect flag|
+|17|CLTL|SHORT|    |0|ADDBINARY|Add/remove bi-directional continuous left turn flag|
+|18|RRGRADECROSS|SHORT|    |0|ADDBINARY|Add/remove at-grade railroad crossing flag|
