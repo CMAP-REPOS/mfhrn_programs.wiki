@@ -26,7 +26,7 @@ In the table below, AUTO refers to whether the field will automatically be calcu
 
 **All fields in this feature class have been set to non-nullable, except for PARKRES1, PARKRES2, and SRA.**
 
-|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|AUTO|PROJ|NOTE|
+|#|NAME|TYPE|LEN - GTH|DEF - AULT|DOMAIN|AUTO|PROJ|NOTE|
 |---|---|---|---|---|---|---|---|---|
 |1+2|ANODE & BNODE🔗 |LONG|   |0|NODE|Y|    |"From" & "To" node IDs|
 |3|BASELINK|TEXT|1|0|BASELINK|    |Y|Regular vs skeleton link|
