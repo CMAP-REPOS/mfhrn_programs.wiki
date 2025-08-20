@@ -62,6 +62,8 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |30|TRUCKRTE|TEXT|1|0|TRUCKRTE|    |Truck route code|
 |31|TRUCKRES_UPDATED|TEXT|8|    |    |    |Date of last truckres update (YYMMDD)|
 |32|VCLEARANCE|SHORT|    |0|VCLEARANCE|    |Overhead clearance (inches), 999 = ? above 162|
+|33|MILES|DOUBLE|    |0|    |    |Link length in miles|
+|34|BEARING|TEXT|3|X|BEARING|    |Simple bearing of link in from-to direction|
 
 ## Projects
 
