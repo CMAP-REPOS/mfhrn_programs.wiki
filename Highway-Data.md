@@ -26,12 +26,10 @@ In the table below, AUTO refers to whether the field will automatically be calcu
 
 **All fields in this feature class have been set to non-nullable.**
 
-|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NULL|AUTO|PROJ|NOTE|
-|---|---|---|---|---|---|---|---|---|---|
-|1+2|ANODE & BNODE🔗 |LONG|   |0|NODE|   |Y|    |"From" & "To" node IDs|
-|3|BASELINK|TEXT|1|0|BASELINK|    |    |Y|Regular vs skeleton link, updated by action code|
-
-
+|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|AUTO|PROJ|NOTE|
+|---|---|---|---|---|---|---|---|---|
+|1+2|ANODE & BNODE🔗 |LONG|   |0|NODE|Y|    |"From" & "To" node IDs|
+|3|BASELINK|TEXT|1|0|BASELINK|    |Y|Regular vs skeleton link, updated by action code|
 |4|ABB🔑 |TEXT|13|   |   |Y|Y|Link identifier|
 |5|ROADNAME|TEXT|50|   |   |   |   |Name of road as string|
 |6|DIRECTIONS|TEXT|1|0|DIRECTIONS|   |Y|Link directions flag|
