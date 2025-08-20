@@ -40,7 +40,8 @@ In the table below, AUTO refers to whether the field will automatically be calcu
 |15+16|THRULANEWIDTH1 & 2|SHORT|   |0|POSITIVE|   |Y|Width of lane in feet|
 |17+18|PARKLANES1 & 2|SHORT|   |0|POSITIVE|   |Y|# of parking lanes|
 |19+20|PARKRES1 & 2|TEXT|2|   |PARKRES|    |    |TOD parking restrictions|
-
+|21|SIGIC|SHORT|    |0|BINARY|    |Y|Signal interconnect flag|
+|22|CLTL|SHORT|    |0|BINARY|    |Y|Continuous left turn flag|
 
 ## Projects
 
