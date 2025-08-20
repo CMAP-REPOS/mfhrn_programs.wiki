@@ -45,6 +45,7 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |21|SIGIC|SHORT|    |0|BINARY|Y|Signal interconnect flag|
 |22|CLTL|SHORT|    |0|BINARY|Y|Bi-directional continuous left turn flag|
 |23|RRGRADECROSS|SHORT|    |0|BINARY|Y|At-grade railroad crossing flag|
+|24|TOLLSYS|SHORT|    |0|BINARY|    |Current/future toll system link flag|
 
 ## Projects
 
