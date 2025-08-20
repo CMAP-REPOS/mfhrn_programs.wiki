@@ -35,7 +35,7 @@ In the table below, AUTO refers to whether the field will automatically be calcu
 |6|DIRECTIONS|TEXT|1|0|DIRECTIONS|   |Y|Link directions flag|
 |7+8|TYPE1 & 2|TEXT|2|0|VDF|   |Y|Volume displacement function flag|
 |9+10|AMPM1 & 2|TEXT|1|0|AMPM|   |Y|AMPM restriction flag|
-|11+12|POSTEDSPEED1 & 2|SHORT|0|POSITIVE|   |Y|posted speed limit|
+|11+12|POSTEDSPEED1 & 2|SHORT|   |0|POSITIVE|   |Y|posted speed limit|
 
 ## Projects
 
