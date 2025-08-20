@@ -38,12 +38,18 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |6|DIRECTIONS|TEXT|1|0|DIRECTIONS|Y|Link directions flag|
 |7|TYPE1|TEXT|2|0|VDF|Y|Volume displacement function flag 1|
 |8|TYPE2|TEXT|2|0|VDF|Y|Volume displacement function flag 2|
-|9+10|AMPM1 & 2|TEXT|1|0|AMPM|Y|AMPM restriction flag|
-|11+12|POSTEDSPEED1 & 2|SHORT|   |0|POSITIVE|Y|Posted speed limit|
-|13+14|THRULANES1 & 2|SHORT|   |0|POSITIVE|Y|# of lanes|
-|15+16|THRULANEWIDTH1 & 2|SHORT|   |0|POSITIVE|Y|Width of lane in feet|
-|17+18|PARKLANES1 & 2|SHORT|   |0|POSITIVE|Y|# of parking lanes|
-|19+20|PARKRES1 & 2|TEXT|2|   |PARKRES|    |TOD parking restrictions|
+|9|AMPM1|TEXT|1|0|AMPM|Y|AMPM restriction flag 1|
+|10|AMPM2|TEXT|1|0|AMPM|Y|AMPM restriction flag 2|
+|11|POSTEDSPEED1|SHORT|   |0|POSITIVE|Y|Posted speed limit 1|
+|12|POSTEDSPEED2|SHORT|   |0|POSITIVE|Y|Posted speed limit 2|
+|13|THRULANES1|SHORT|   |0|POSITIVE|Y|# of lanes 1|
+|14|THRULANES2|SHORT|   |0|POSITIVE|Y|# of lanes 2|
+|15|THRULANEWIDTH1|SHORT|   |0|POSITIVE|Y|Width of lane in feet 1|
+|16|THRULANEWIDTH2|SHORT|   |0|POSITIVE|Y|Width of lane in feet 2|
+|17|PARKLANES1|SHORT|   |0|POSITIVE|Y|# of parking lanes 1|
+|18|PARKLANES2|SHORT|   |0|POSITIVE|Y|# of parking lanes 2|
+|19|PARKRES1|TEXT|2|   |PARKRES|    |TOD parking restrictions 1|
+|20|PARKRES2|TEXT|2|   |PARKRES|    |TOD parking restrictions 2|
 |21|SIGIC|SHORT|    |0|BINARY|Y|Signal interconnect flag|
 |22|CLTL|SHORT|    |0|BINARY|Y|Bi-directional continuous left turn flag|
 |23|RRGRADECROSS|SHORT|    |0|BINARY|Y|At-grade railroad crossing flag|
