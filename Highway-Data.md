@@ -29,11 +29,11 @@ In the table below, AUTO refers to whether the field will automatically be calcu
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|AUTO|PROJ|NOTE|
 |---|---|---|---|---|---|---|---|---|
 |1+2|ANODE & BNODE🔗 |LONG|   |0|NODE|Y|    |"From" & "To" node IDs|
-|3|BASELINK|TEXT|1|0|BASELINK|    |Y|Regular vs skeleton link, updated by action code|
+|3|BASELINK|TEXT|1|0|BASELINK|    |Y|Regular vs skeleton link|
 |4|ABB🔑 |TEXT|13|   |   |Y|Y|Link identifier|
 |5|ROADNAME|TEXT|50|   |   |   |   |Name of road as string|
 |6|DIRECTIONS|TEXT|1|0|DIRECTIONS|   |Y|Link directions flag|
-|7+8|TYPE1 & 2|TEXT|2|0|VDF|   |Y|Volume displacement function flag|
+|7+8|TYPE1 & 2|TEXT|2|0|VDF|   |Y|VDF flag|
 |9+10|AMPM1 & 2|TEXT|1|0|AMPM|   |Y|AMPM restriction flag|
 |11+12|POSTEDSPEED1 & 2|SHORT|   |0|POSITIVE|   |Y|posted speed limit|
 
