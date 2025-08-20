@@ -24,7 +24,7 @@ The links get their ANODE and BNODE values from the node feature class. The link
 
 In the table below, PROJ refers to whether the field has a corresponding field in the highway project coding table.
 
-**ANODE, BNODE, ABB, MILES, BEARING and TOLLTYPE are calculated automatically. Every other field should be changed manually." 
+**ANODE, BNODE, ABB, MILES, BEARING and TOLLTYPE are calculated automatically. Every other field should be changed manually.**
 
 **PARKRES1, PARKRES2, and SRA allow null values. Every other field is non-nullable.**
 
