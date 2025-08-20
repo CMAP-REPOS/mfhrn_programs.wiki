@@ -46,6 +46,10 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |22|CLTL|SHORT|    |0|BINARY|Y|Bi-directional continuous left turn flag|
 |23|RRGRADECROSS|SHORT|    |0|BINARY|Y|At-grade railroad crossing flag|
 |24|TOLLSYS|SHORT|    |0|BINARY|    |Current/future toll system link flag|
+|25|TOLLDOLLARS|TEXT|255|0|    |Y| Toll amount in dollars|
+|26|MODES|TEXT|3|0|    |MODES|Y|Modes permitted on link|
+|27|NHSIC|SHORT|    |0|BINARY|    |National Highway System intermodal connector flag|
+|28|SRA|TEXT|6|    |SRA|    |Strategic Regional Arterial system route code|
 
 ## Projects
 
