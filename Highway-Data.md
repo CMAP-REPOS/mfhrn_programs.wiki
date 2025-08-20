@@ -24,7 +24,7 @@ The links get their ANODE and BNODE values from the node feature class. The link
 
 In the table below, AUTO refers to whether the field will automatically be calculated (Y = yes), and PROJ refers to whether the field has a corresponding field in the highway project coding table.
 
-**All fields in this feature class have been set to non-nullable.**
+**All fields in this feature class have been set to non-nullable, except for PARKRES1, PARKRES2, and SRA.**
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|AUTO|PROJ|NOTE|
 |---|---|---|---|---|---|---|---|---|
