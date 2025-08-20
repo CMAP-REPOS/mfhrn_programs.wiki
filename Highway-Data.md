@@ -30,26 +30,18 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|PROJ|NOTE|
 |---|---|---|---|---|---|---|---|
-|1|ANODE🔗 |LONG|   |0|NODE|   |"From" node ID|
-|2|BNODE🔗 |LONG|   |0|NODE|   |"To" node IDs|
+|1|ANODE & BNODE🔗|LONG|   |0|NODE|   |"From" and "To" node IDs|
 |3|BASELINK|TEXT|1|0|BASELINK|Y|Regular vs skeleton link|
-|4|**ABB**🔑 |TEXT|13|   |   |Y|Link identifier|
+|4|**ABB**🔑|TEXT|13|   |   |Y|Link identifier|
 |5|ROADNAME|TEXT|50|   |   |   |Name of road as string|
 |6|DIRECTIONS|TEXT|1|0|DIRECTIONS|Y|Link directions flag|
-|7|TYPE1|TEXT|2|0|VDF|Y|Volume displacement function flag 1|
-|8|TYPE2|TEXT|2|0|VDF|Y|Volume displacement function flag 2|
-|9|AMPM1|TEXT|1|0|AMPM|Y|AMPM restriction flag 1|
-|10|AMPM2|TEXT|1|0|AMPM|Y|AMPM restriction flag 2|
-|11|POSTEDSPEED1|SHORT|   |0|POSITIVE|Y|Posted speed limit 1|
-|12|POSTEDSPEED2|SHORT|   |0|POSITIVE|Y|Posted speed limit 2|
-|13|THRULANES1|SHORT|   |0|POSITIVE|Y|# of driving lanes 1|
-|14|THRULANES2|SHORT|   |0|POSITIVE|Y|# of driving lanes 2|
-|15|THRULANEWIDTH1|SHORT|   |0|POSITIVE|Y|Width of lane (feet) 1|
-|16|THRULANEWIDTH2|SHORT|   |0|POSITIVE|Y|Width of lane (feet) 2|
-|17|PARKLANES1|SHORT|   |0|POSITIVE|Y|# of parking lanes 1|
-|18|PARKLANES2|SHORT|   |0|POSITIVE|Y|# of parking lanes 2|
-|19|PARKRES1|TEXT|2|   |PARKRES|    |TOD parking restrictions 1|
-|20|PARKRES2|TEXT|2|   |PARKRES|    |TOD parking restrictions 2|
+|7|TYPE1 & 2|TEXT|2|0|VDF|Y|Volume displacement function flag|
+|9|AMPM1 & 2|TEXT|1|0|AMPM|Y|AMPM restriction flag|
+|11|POSTEDSPEED1 & 2|SHORT|   |0|POSITIVE|Y|Posted speed limit|
+|13|THRULANES1 & 2|SHORT|   |0|POSITIVE|Y|# of driving lanes|
+|15|THRULANEWIDTH1 & 2|SHORT|   |0|POSITIVE|Y|Width of lane (feet)|
+|17|PARKLANES1 & 2|SHORT|   |0|POSITIVE|Y|# of parking lanes|
+|19|PARKRES1 & 2|TEXT|2|   |PARKRES|    |TOD parking restrictions|
 |21|SIGIC|SHORT|    |0|BINARY|Y|Signal interconnect flag|
 |22|CLTL|SHORT|    |0|BINARY|Y|Bi-directional continuous left turn flag|
 |23|RRGRADECROSS|SHORT|    |0|BINARY|Y|At-grade railroad crossing flag|
