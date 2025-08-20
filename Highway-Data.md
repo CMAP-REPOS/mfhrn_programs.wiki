@@ -36,9 +36,9 @@ In the table below, AUTO refers to whether the field will automatically be calcu
 |7+8|TYPE1 & 2|TEXT|2|0|VDF|   |Y|VDF flag|
 |9+10|AMPM1 & 2|TEXT|1|0|AMPM|   |Y|AMPM restriction flag|
 |11+12|POSTED SPEED1 & 2|SHORT|   |0|POSITIVE|   |Y|Posted speed limit|
-|13+14|THRULANES1 & 2|SHORT|   |0|POSITIVE|   |Y|# of lanes|
-|15+16|THRULANE WIDTH1 & 2|SHORT|   |0|POSITIVE|   |Y|Width of lane in feet|
-|17+18|PARKLANES1 & 2|SHORT|   |0|POSITIVE|   |Y|# of parking lanes|
+|13+14|THRU LANES1 & 2|SHORT|   |0|POSITIVE|   |Y|# of lanes|
+|15+16|THRU LANE WIDTH1 & 2|SHORT|   |0|POSITIVE|   |Y|Width of lane in feet|
+|17+18|PARK LANES1 & 2|SHORT|   |0|POSITIVE|   |Y|# of parking lanes|
 
 
 ## Projects
