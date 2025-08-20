@@ -26,22 +26,22 @@ In the table below, AUTO refers to whether the field will automatically be calcu
 
 **All fields in this feature class have been set to non-nullable, except for PARKRES1, PARKRES2, and SRA.**
 
-|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|AUTO|PROJ|NOTE|
+|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|PROJ|NOTE|
 |---|---|---|---|---|---|---|---|---|
-|1+2|ANODE & BNODE🔗 |LONG|   |0|NODE|Y|    |"From" & "To" node IDs|
+|1+2|ANODE & BNODE🔗 |LONG|   |0|NODE|   |"From" & "To" node IDs|
 |3|BASELINK|TEXT|1|0|BASELINK|    |Y|Regular vs skeleton link|
-|4|**ABB**🔑 |TEXT|13|   |   |Y|Y|Link identifier|
-|5|ROADNAME|TEXT|50|   |   |   |   |Name of road as string|
-|6|DIRECTIONS|TEXT|1|0|DIRECTIONS|   |Y|Link directions flag|
-|7+8|TYPE1 & 2|TEXT|2|0|VDF|   |Y|VDF flag|
-|9+10|AMPM1 & 2|TEXT|1|0|AMPM|   |Y|AMPM restriction flag|
-|11+12|POSTEDSPEED1 & 2|SHORT|   |0|POSITIVE|   |Y|Posted speed limit|
-|13+14|THRULANES1 & 2|SHORT|   |0|POSITIVE|   |Y|# of lanes|
-|15+16|THRULANEWIDTH1 & 2|SHORT|   |0|POSITIVE|   |Y|Width of lane in feet|
-|17+18|PARKLANES1 & 2|SHORT|   |0|POSITIVE|   |Y|# of parking lanes|
-|19+20|PARKRES1 & 2|TEXT|2|   |PARKRES|    |    |TOD parking restrictions|
-|21|SIGIC|SHORT|    |0|BINARY|    |Y|Signal interconnect flag|
-|22|CLTL|SHORT|    |0|BINARY|    |Y|Bi-directional continuous left turn flag|
+|4|**ABB**🔑 |TEXT|13|   |   |Y|Link identifier|
+|5|ROADNAME|TEXT|50|   |   |   |Name of road as string|
+|6|DIRECTIONS|TEXT|1|0|DIRECTIONS|Y|Link directions flag|
+|7+8|TYPE1 & 2|TEXT|2|0|VDF|Y|VDF flag|
+|9+10|AMPM1 & 2|TEXT|1|0|AMPM|Y|AMPM restriction flag|
+|11+12|POSTEDSPEED1 & 2|SHORT|   |0|POSITIVE|Y|Posted speed limit|
+|13+14|THRULANES1 & 2|SHORT|   |0|POSITIVE|Y|# of lanes|
+|15+16|THRULANEWIDTH1 & 2|SHORT|   |0|POSITIVE|Y|Width of lane in feet|
+|17+18|PARKLANES1 & 2|SHORT|   |0|POSITIVE|Y|# of parking lanes|
+|19+20|PARKRES1 & 2|TEXT|2|   |PARKRES|    |TOD parking restrictions|
+|21|SIGIC|SHORT|    |0|BINARY|Y|Signal interconnect flag|
+|22|CLTL|SHORT|    |0|BINARY|Y|Bi-directional continuous left turn flag|
 
 ## Projects
 
