@@ -30,12 +30,14 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|PROJ|NOTE|
 |---|---|---|---|---|---|---|---|
-|1+2|ANODE & BNODE🔗 |LONG|   |0|NODE|   |"From" & "To" node IDs|
+|1|ANODE🔗 |LONG|   |0|NODE|   |"From" node ID|
+|1|BNODE🔗 |LONG|   |0|NODE|   |"To" node IDs|
 |3|BASELINK|TEXT|1|0|BASELINK|Y|Regular vs skeleton link|
 |4|**ABB**🔑 |TEXT|13|   |   |Y|Link identifier|
 |5|ROADNAME|TEXT|50|   |   |   |Name of road as string|
 |6|DIRECTIONS|TEXT|1|0|DIRECTIONS|Y|Link directions flag|
-|7+8|TYPE1 & 2|TEXT|2|0|VDF|Y|Volume displacement function flag|
+|7|TYPE1|TEXT|2|0|VDF|Y|Volume displacement function flag 1|
+|8|TYPE2|TEXT|2|0|VDF|Y|Volume displacement function flag 2|
 |9+10|AMPM1 & 2|TEXT|1|0|AMPM|Y|AMPM restriction flag|
 |11+12|POSTEDSPEED1 & 2|SHORT|   |0|POSITIVE|Y|Posted speed limit|
 |13+14|THRULANES1 & 2|SHORT|   |0|POSITIVE|Y|# of lanes|
