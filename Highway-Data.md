@@ -84,3 +84,6 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 |1|**TIPID**🔑|TEXT|10|    |    |TIP project ID (w/o hyphens or leading 0s)|
 |2|ACTION_CODE|TEXT|1|   |ACTION|CMAP action code|
 |3|NEW_DIRECTIONS|TEXT|1|0|DIRECTIONS|New directions flag| 
+|4|NEW_TYPE1|TEXT|2|0|VDF|New type 1 flag|
+|5|NEW_TYPE2|TEXT|2|0|VDF|New type 2 flag|
+|6|
