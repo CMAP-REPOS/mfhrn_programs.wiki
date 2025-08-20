@@ -31,7 +31,7 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|PROJ|NOTE|
 |---|---|---|---|---|---|---|---|
 |1|ANODE🔗 |LONG|   |0|NODE|   |"From" node ID|
-|1|BNODE🔗 |LONG|   |0|NODE|   |"To" node IDs|
+|2|BNODE🔗 |LONG|   |0|NODE|   |"To" node IDs|
 |3|BASELINK|TEXT|1|0|BASELINK|Y|Regular vs skeleton link|
 |4|**ABB**🔑 |TEXT|13|   |   |Y|Link identifier|
 |5|ROADNAME|TEXT|50|   |   |   |Name of road as string|
@@ -74,3 +74,11 @@ The projects are defined by their unique TIPID.
 ## Project Coding
 
 The project coding gets its TIPID values from the projects and its ABB values from the links. The project coding rows are defined by their unique TIPID - ABB combination. 
+
+**ABB is automatically calculated by the [[Maintain Highway Project Coding]] tool. Do not manually update!**
+
+**All fields are non-nullable.**
+
+|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
+|---|---|---|---|---|---|---|
+|TIPID
