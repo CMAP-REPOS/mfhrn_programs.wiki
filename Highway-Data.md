@@ -42,10 +42,10 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |10|AMPM2|TEXT|1|0|AMPM|Y|AMPM restriction flag 2|
 |11|POSTEDSPEED1|SHORT|   |0|POSITIVE|Y|Posted speed limit 1|
 |12|POSTEDSPEED2|SHORT|   |0|POSITIVE|Y|Posted speed limit 2|
-|13|THRULANES1|SHORT|   |0|POSITIVE|Y|# of lanes 1|
-|14|THRULANES2|SHORT|   |0|POSITIVE|Y|# of lanes 2|
-|15|THRULANEWIDTH1|SHORT|   |0|POSITIVE|Y|Width of lane in feet 1|
-|16|THRULANEWIDTH2|SHORT|   |0|POSITIVE|Y|Width of lane in feet 2|
+|13|THRULANES1|SHORT|   |0|POSITIVE|Y|# of driving lanes 1|
+|14|THRULANES2|SHORT|   |0|POSITIVE|Y|# of driving lanes 2|
+|15|THRULANEWIDTH1|SHORT|   |0|POSITIVE|Y|Width of lane (feet) 1|
+|16|THRULANEWIDTH2|SHORT|   |0|POSITIVE|Y|Width of lane (feet) 2|
 |17|PARKLANES1|SHORT|   |0|POSITIVE|Y|# of parking lanes 1|
 |18|PARKLANES2|SHORT|   |0|POSITIVE|Y|# of parking lanes 2|
 |19|PARKRES1|TEXT|2|   |PARKRES|    |TOD parking restrictions 1|
@@ -81,9 +81,16 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
 |---|---|---|---|---|---|---|
-|1|**TIPID**🔑|TEXT|10|    |    |TIP project ID (w/o hyphens or leading 0s)|
+|1|**TIPID**🔑|TEXT|10|    |    |TIP project ID (without hyphens or leading 0s)|
 |2|ACTION_CODE|TEXT|1|   |ACTION|CMAP action code|
 |3|NEW_DIRECTIONS|TEXT|1|0|DIRECTIONS|New directions flag| 
 |4|NEW_TYPE1|TEXT|2|0|VDF|New type 1 flag|
 |5|NEW_TYPE2|TEXT|2|0|VDF|New type 2 flag|
-|6|
+|6|NEW_AMPM1|TEXT|1|0|AMPM|New AMPM 1 flag|
+|7|NEW_AMPM2|TEXT|1|0|AMPM|New AMPM 2 flag|
+|8|NEW_POSTEDSPEED1|SHORT|    |0|POSITIVE|New posted speed limit 1|
+|9|NEW_POSTEDSPEED2|SHORT|    |0|POSITIVE|New posted speed limit 2|
+|10|NEW_THRULANES1|SHORT|    |0|POSITIVE|New # of driving lanes 1|
+|11|NEW_THRULANES2|SHORT|    |0|POSITIVE|New # of driving lanes 2|
+|12|NEW_THRULANEWIDTH1|SHORT|    |0|POSITIVE|New width of lane (feet) 1|
+|13|NEW_THRULANEWIDTH2|SHORT|    |0|POSITIVE|New width of lane (feet) 1|
