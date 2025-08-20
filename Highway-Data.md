@@ -35,7 +35,7 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |4|**ABB**🔑 |TEXT|13|   |   |Y|Link identifier|
 |5|ROADNAME|TEXT|50|   |   |   |Name of road as string|
 |6|DIRECTIONS|TEXT|1|0|DIRECTIONS|Y|Link directions flag|
-|7+8|TYPE1 & 2|TEXT|2|0|VDF|Y|VDF flag|
+|7+8|TYPE1 & 2|TEXT|2|0|VDF|Y|Volume displacement function flag|
 |9+10|AMPM1 & 2|TEXT|1|0|AMPM|Y|AMPM restriction flag|
 |11+12|POSTEDSPEED1 & 2|SHORT|   |0|POSITIVE|Y|Posted speed limit|
 |13+14|THRULANES1 & 2|SHORT|   |0|POSITIVE|Y|# of lanes|
