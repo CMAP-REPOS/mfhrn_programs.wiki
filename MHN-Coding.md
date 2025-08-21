@@ -1,20 +1,20 @@
-## Node Domains
+## Node Coding
 
-### NODE
+### NODE Domain
 
 Node IDs in the MHN are restricted to <= 29999 (as nodes >= 30000 are reserved for the MRN).
 
 Of the node IDs in the MHN, 1-3632 are special nodes which refer to zone centroids. 3633-3649 refer to point-of-entries (POEs). 
 
-### SUBZONE
+### SUBZONE Domain
 
 (From the travel model appendix) "Trip generation zones (or subzones) are the smallest level of geography used in the travel demand model. Subzones are quarter-section-sized geographies that CMAP uses for household and employment forecasting." There are 17418 subzones. A subzone of 0 means that there is no corresponding subzone for that node. 
 
-### ZONE
+### ZONE Domain
 
 There are 3649 modeling zones. 1-3632 are part of the CMAP region, while 3633-3649 are POEs (corresponding to the node IDs). The modeling zones were built by aggregating the subzones. 
 
-### CAPZONE
+### CAPZONE Domain
 
 The capacity zones were also built by aggregating the subzones. 
 
@@ -34,7 +34,7 @@ The capacity zones were also built by aggregating the subzones.
 |**11**|External area|
 |**99**|Point of entry|
 
-## Link Domains
+## Link Coding
 
 While physically, a road does not change throughout the day, the attributes of a road (such as the toll) might vary depending on the time-of-day (TOD). 
 
