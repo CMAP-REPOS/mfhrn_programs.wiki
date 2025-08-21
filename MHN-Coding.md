@@ -51,4 +51,16 @@ While physically, a road does not change throughout the day, the attributes of a
 |**7**|PM peak: 4PM - 6PM|
 |**8**|PM end shoulder: 6PM - 8PM|
 
-Several domains are coded into the MHN to specifically control for the link attributes.
+Several domains are coded into the MHN to specifically control for the link attributes. A few of these domains are expounded on below.
+
+### AMPM
+
+Some roads are only open during a certain part of the day. 
+
+|Code|Description|
+|0|0 - N/A|
+|1|Unrestricted (open 12345678)|
+|2|AM Only (open 2345)|
+|3|PM Only (open 1678)|
+|4|Off-Peak Only (open 15)|
+|5|Peak/Shoulder (open 234678)|
