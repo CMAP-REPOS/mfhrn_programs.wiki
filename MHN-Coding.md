@@ -1,5 +1,7 @@
 ## Node Coding
 
+Several domains are coded into the MHN to specifically control for the node attributes.
+
 ### NODE
 
 Node IDs in the MHN are restricted to <= 29999 (as nodes >= 30000 are reserved for the MRN).
@@ -48,3 +50,5 @@ While physically, a road does not change throughout the day, the attributes of a
 |**6**|PM start shoulder: 2PM - 4PM|
 |**7**|PM peak: 4PM - 6PM|
 |**8**|PM end shoulder: 6PM - 8PM|
+
+Several domains are coded into the MHN to specifically control for the link attributes.
