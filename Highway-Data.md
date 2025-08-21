@@ -70,7 +70,7 @@ The projects are defined by their unique TIPID.
 |3|MCP_ID|TEXT|6|    |Major Capital Project ID number| 
 |4|RSP_ID|LONG|    |    |Regionally Significant Project ID number|
 |5|RCP_ID|LONG|    |    |Regional Capital Project ID number|
-|6|NOTES|TEXT|255|    |    |Notes to self|
+|6|NOTES|TEXT|255|    |Notes to self|
 
 ## Project Coding
 
