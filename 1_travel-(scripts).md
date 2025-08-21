@@ -8,5 +8,5 @@ This folder contains the following scripts:
 
 - `modules/HN.py` (the [[HN module]]) 
 - `g_hwy_files.py` ([[Generate Highway Files]]) - generates highway files for modeling in EMME. 
-- `m_hwy_project_coding.py` ([[Maintain Highway Project Coding]]) - modifies and maintains the highway project coding table.
+- `m_hwyproj_coding.py` ([[Maintain Highway Project Coding]]) - modifies and maintains the highway project coding table.
 - `u_export_future_hwys.py` (Utilities: [[Export Future Highways]]) - exports future highway networks. 
