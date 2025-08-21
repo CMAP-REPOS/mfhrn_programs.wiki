@@ -6,5 +6,32 @@ Node IDs in the MHN are restricted to <= 29999 (as nodes >= 30000 are reserved f
 
 Of the node IDs in the MHN, 1-3632 are special nodes which refer to zone centroids. 3633-3649 refer to point-of-entries (POEs). 
 
+### SUBZONE
+
+(From the travel model appendix) "Trip generation zones (or subzones) are the smallest level of geography used in the travel demand model. Subzones are quarter-section-sized geographies that CMAP uses for household and employment forecasting." There are 17418 subzones. A subzone of 0 means that there is no corresponding subzone for that node. 
+
+### ZONE
+
+There are 3649 modeling zones. 1-3632 are part of the CMAP region, while 3633-3649 are POEs (corresponding to the node IDs). The modeling zones were built by aggregating the subzones. 
+
+### CAPZONE
+
+The capacity zones were also built by aggregating the subzones. 
+
+|Code|Description|
+|---|---|
+|0|Unassigned|
+|1|1 - Chicago CBD|
+|2|2 - Chicago central area|
+|3|3 - Chicago|
+|4|4 - Inner-ring suburbs|
+|5|5 - Chicago urbanized area (IL)|
+|6|6 - Chicago urbanized area (IN)|
+|7|7 - Other urbanized area (IL)|
+|8|8 - Other urbanized area (IN)|
+|9|9 - Rural CMAP region|
+|10|10 - Rural Lake County (IN)|
+|11|11 - External area|
+|99|99 - Point of entry|
 
 ## Link Domains
