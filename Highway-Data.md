@@ -99,4 +99,4 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 |22|NEW_MODES|TEXT|3|0|MODES|New modes permitted on link|
 |23|NEW_VCLEARANCE|SHORT|    |0|VCLEARANCE|Overhead clearance (inches), 999 = ? above 162|
 |24|**ABB**🔑🔗|TEXT|13|   |   |Link identifier|
-|25|REP_ABB🔗|LONG|   |0|NODE|Note of CMAP link providing attributes|
+|25|REP_ABB🔗|TEXT|10|    |    |Note of CMAP link providing attributes|
