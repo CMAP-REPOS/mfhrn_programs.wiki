@@ -69,7 +69,7 @@ Some roads are only open during a certain part of the day.
 
 ### MODES
 
-The field "MODES" is a 3-digit code. It's a combination of the mode (1-digit) and the truck restriction (2-digit). 
+The field "MODES" is a 3-digit code. It's a combination of the mode (1-digit) and the truck restriction (2-digit). It describes what kind of vehicles are allowed on the link. 
 
 |Code|Description|Allowed|
 |---|---|---|
@@ -79,3 +79,15 @@ The field "MODES" is a 3-digit code. It's a combination of the mode (1-digit) an
 |**300**|Trucks only|AThmlb|
 |**400**|Transit only (only called for transit networks)|None|
 |**500**|HOV only|AH|
+
+... I cannot believe I need a table for this table but:
+
+|Mode|Description|
+|**A**|Primary auto|
+|**S**|Single occupant auto (SOV)|
+|**H**|High occupancy (HOV)|
+|**T**|General truck|
+|**b**|B-plate truck|
+|**l**|Light truck|
+|**m**|Medium truck|
+|**h**|Heavy truck|
