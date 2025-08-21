@@ -40,9 +40,9 @@ While physically, a road does not change throughout the day, the attributes of a
 
 |TOD|Description|
 |---|---|
-|**1**|8PM - 6AM (overnight)|
-|**2**|6AM - 7AM (AM start shoulder)|
-|**3**|7AM - 9AM (AM peak)|
-|**4**|9AM - 10AM (AM end shoulder)|
-|**5**|10AM - 2PM (midday)|
-|**6**|2PM - 4PM (PM start shoulder)|
+|**1**|Overnight: 8PM - 6AM|
+|**2**|AM start shoulder: 6AM - 7AM|
+|**3**|AM peak: 7AM - 9AM|
+|**4**|AM end shoulder: 9AM - 10AM|
+|**5**|Midday: 10AM - 2PM|
+|**6**|PM start shoulder: 2PM - 4PM|
