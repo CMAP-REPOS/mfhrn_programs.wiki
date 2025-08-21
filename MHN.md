@@ -7,4 +7,4 @@ We can think of the MHN in two layers. Layer 1 is the highway layer, and Layer 2
 - [[Highway Data]] - only involves `hwynet/hwynet_arc`, `hwynet/hwynet_node`, `hwynet/hwyproj`, and `hwyproj_coding`. 
 - [[Bus Data]] 
 - [[MHN Coding]] - elaboration on the meaning of the coding in the MHN
-- [[MHN Analysis]] - notes taken by ccai (2025)
+- [[MHN Analysis]] - additional analysis on the MHN
