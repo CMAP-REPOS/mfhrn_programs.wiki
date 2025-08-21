@@ -63,10 +63,14 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 
 The projects are defined by their unique TIPID. 
 
-|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
-|---|---|---|---|---|---|---|
-|1|**TIPID**🔑|TEXT|10|    |    |TIP project ID (in the format 00-00-0000)|
-|2|COMPLETION_YEAR|SHORT|    |9999|    |Completion year of project|
+|#|NAME|TYPE|LENGTH|DEFAULT|NOTE|
+|---|---|---|---|---|---|
+|1|**TIPID**🔑|TEXT|10|    |TIP project ID (in the format 00-00-0000)|
+|2|COMPLETION_YEAR|SHORT|    |9999|Completion year of project - 9999 if not used|
+|3|MCP_ID|TEXT|6|    |Major Capital Project ID number| 
+|4|RSP_ID|LONG|    |    |Regionally Significant Project ID number|
+|5|RCP_ID|LONG|    |    |Regional Capital Project ID number|
+|6|NOTES|TEXT|255|    |    |Notes to self|
 
 ## Project Coding
 
