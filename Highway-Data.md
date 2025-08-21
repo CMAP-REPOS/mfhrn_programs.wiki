@@ -30,16 +30,16 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|PROJ|NOTE|
 |---|---|---|---|---|---|---|---|
-|1|ANODE & BNODE🔗|LONG|   |0|NODE|   |"From" and "To" node IDs|
+|1 & 2|ANODE & BNODE🔗|LONG|   |0|NODE|   |"From" and "To" node IDs|
 |3|BASELINK|TEXT|1|0|BASELINK|Y|Regular vs skeleton link|
 |4|**ABB**🔑|TEXT|13|   |   |Y|Link identifier|
 |5|ROADNAME|TEXT|50|   |   |   |Name of road as string|
 |6|DIRECTIONS|TEXT|1|0|DIRECTIONS|Y|Link directions flag|
-|7|TYPE1 & 2|TEXT|2|0|VDF|Y|Volume displacement function flag|
-|9|AMPM1 & 2|TEXT|1|0|AMPM|Y|AMPM restriction flag|
-|11|POSTEDSPEED1 & 2|SHORT|   |0|POSITIVE|Y|Posted speed limit|
-|13|THRULANES1 & 2|SHORT|   |0|POSITIVE|Y|# of driving lanes|
-|15|THRULANEWIDTH1 & 2|SHORT|   |0|POSITIVE|Y|Width of lane (feet)|
+|7 & 8|TYPE1 & 2|TEXT|2|0|VDF|Y|Volume displacement function flag|
+|9 & 10|AMPM1 & 2|TEXT|1|0|AMPM|Y|AMPM restriction flag|
+|11 & 12|POSTEDSPEED1 & 2|SHORT|   |0|POSITIVE|Y|Posted speed limit|
+|13 & 14|THRULANES1 & 2|SHORT|   |0|POSITIVE|Y|# of driving lanes|
+|15 & 16|THRULANEWIDTH1 & 2|SHORT|   |0|POSITIVE|Y|Width of lane (feet)|
 |17|PARKLANES1 & 2|SHORT|   |0|POSITIVE|Y|# of parking lanes|
 |19|PARKRES1 & 2|TEXT|2|   |PARKRES|    |TOD parking restrictions|
 |21|SIGIC|SHORT|    |0|BINARY|Y|Signal interconnect flag|
@@ -76,16 +76,16 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 |1|**TIPID**🔑🔗|TEXT|10|    |    |TIP project ID (without hyphens or leading 0s)|
 |2|ACTION_CODE|TEXT|1|   |ACTION|CMAP action code|
 |3|NEW_DIRECTIONS|TEXT|1|0|DIRECTIONS|New directions flag| 
-|4|NEW_TYPE1 & 2|TEXT|2|0|VDF|New type flag|
-|6|NEW_AMPM1 & 2|TEXT|1|0|AMPM|New AMPM flag|
-|8|NEW_POSTEDSPEED1 & 2|SHORT|    |0|POSITIVE|New posted speed limit|
-|10|NEW_THRULANES1 & 2|SHORT|    |0|POSITIVE|New # of driving lanes|
-|12|NEW_THRULANEWIDTH1 & 2|SHORT|    |0|POSITIVE|New width of lane (feet)|
-|14|ADD_PARKLANES1 & 2|SHORT|    |0|     |Add/remove parking lanes|
+|4 & 5|NEW_TYPE1 & 2|TEXT|2|0|VDF|New type flag|
+|6 & 7|NEW_AMPM1 & 2|TEXT|1|0|AMPM|New AMPM flag|
+|8 & 9|NEW_POSTEDSPEED1 & 2|SHORT|    |0|POSITIVE|New posted speed limit|
+|10 & 11|NEW_THRULANES1 & 2|SHORT|    |0|POSITIVE|New # of driving lanes|
+|12 & 13|NEW_THRULANEWIDTH1 & 2|SHORT|    |0|POSITIVE|New width of lane (feet)|
+|14 & 15|ADD_PARKLANES1 & 2|SHORT|    |0|     |Add/remove parking lanes|
 |16|ADD_SIGIC|SHORT|    |0|ADDBINARY|Add/remove signal interconnect flag|
 |17|ADD_CLTL|SHORT|    |0|ADDBINARY|Add/remove bi-directional continuous left turn flag|
 |18|ADD_RRGRADECROSS|SHORT|    |0|ADDBINARY|Add/remove at-grade railroad crossing flag|
 |19|NEW_TOLLDOLLARS|TEXT|255|0|    |New toll amount ($)|
 |20|NEW_MODES|TEXT|3|0|MODES|New modes permitted on link|
 |21|**ABB**🔑🔗|TEXT|13|   |   |Link identifier|
-|22|REP_ANODE & REP_BNODE🔗|LONG|   |0|NODE|CMAP nodes of link providing attributes, for action 2.|
+|22 & 23|REP_ANODE & REP_BNODE🔗|LONG|   |0|NODE|CMAP nodes of link providing attributes, for action 2.|
