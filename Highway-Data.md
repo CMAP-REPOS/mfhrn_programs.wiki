@@ -26,7 +26,7 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 
 **ANODE, BNODE, ABB, MILES, BEARING and TOLLTYPE are calculated automatically by the [[Maintain Highway Geometry]] tool. Do not manually update!**
 
-**All fields are non-nullable.**
+**SRA allows null values. Every other field is non-nullable.**
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|PROJ|NOTE|
 |---|---|---|---|---|---|---|---|
@@ -41,7 +41,7 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |13 & 14|THRULANES1 & 2|SHORT|   |0|POSITIVE|Y|# of driving lanes|
 |15 & 16|THRULANEWIDTH1 & 2|SHORT|   |0|POSITIVE|Y|Width of lane (feet)|
 |17 & 18|PARKLANES1 & 2|SHORT|   |0|POSITIVE|Y|# of parking lanes|
-|19 & 20|PARKRES1 & 2|TEXT|2|   |PARKRES|Y|TOD parking restrictions|
+|19 & 20|PARKRES1 & 2|TEXT|2|-|PARKRES|Y|TOD parking restrictions|
 |21|SIGIC|SHORT|    |0|BINARY|Y|Signal interconnect flag|
 |22|CLTL|SHORT|    |0|BINARY|Y|Bi-directional continuous left turn flag|
 |23|RRGRADECROSS|SHORT|    |0|BINARY|Y|At-grade railroad crossing flag|
