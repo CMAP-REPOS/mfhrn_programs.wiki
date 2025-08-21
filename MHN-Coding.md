@@ -83,6 +83,7 @@ The field "MODES" is a 3-digit code. It's a combination of the mode (1-digit) an
 ... I cannot believe I need a table for this table but:
 
 |Mode|Description|
+|---|---|
 |**A**|Primary auto|
 |**S**|Single occupant auto (SOV)|
 |**H**|High occupancy (HOV)|
