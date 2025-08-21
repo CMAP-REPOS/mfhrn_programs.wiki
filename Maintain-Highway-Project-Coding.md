@@ -1,4 +1,4 @@
-This page describes m_hwy_project_coding.py, a script which modifies and maintains the highway project coding table. To use this script, run
+This page describes m_hwyproj_coding.py, a script which modifies and maintains the highway project coding table. To use this script, run
 
 `[path-to-script]` with an optional -f flag if you want it to be the final version. 
 
@@ -11,14 +11,14 @@ input
 |-- input_years.csv
 `-- 1_travel
     `-- MHN.gdb
-    |-- import_hwy_project_coding.xlsx
+    |-- import_hwyproj_coding.xlsx
 ```
 
-To run this script, you must have a copy of the MHN as MHN.gdb and an excel file called import_hwy_project_coding.xlsx. The excel file will contain the project coding which will be imported. 
+To run this script, you must have a copy of the MHN as MHN.gdb and an excel file called import_hwyproj_coding.xlsx. The excel file will contain the project coding which will be imported. 
 
 The excel file must have 25 columns: tipid, anode, bnode, action, directions, type1, type2, ampm1, ampm2, speed1, speed2, lanes1, lanes2, feet1, feet2, parklanes1, parklanes2, sigic, cltl, rr_grade_sep, tolldollars, modes, tod, rep_anode, rep_bnode. It's alright if it has extra columns on top of that, but those 25 must be included. 
 
-In templates, there is a template file called import_hwy_project_coding_template.xlsx which you can just fill in. 
+In templates, there is a template file called import_hwyproj_coding_template.xlsx which you can just fill in. 
 
 ### Function
 
