@@ -88,4 +88,4 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 |19|NEW_TOLLDOLLARS|TEXT|255|0|    |New toll amount ($)|
 |20|NEW_MODES|TEXT|3|0|MODES|New modes permitted on link|
 |21|**ABB**🔑🔗|TEXT|13|   |   |Link identifier|
-|22 & 23|REP_ANODE & REP_BNODE🔗|LONG|   |0|NODE|CMAP nodes of link providing attributes, for action 2.|
+|22 & 23|REP_ANODE & REP_BNODE🔗|LONG|   |0|NODE|CMAP nodes of link providing attributes, only for action 2.|
