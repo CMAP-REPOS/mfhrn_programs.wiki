@@ -20,7 +20,7 @@ There are 3649 modeling zones. 1-3632 are part of the CMAP region, while 3633-36
 
 The capacity zones were also built by aggregating the subzones. 
 
-|Code|Description
+|Code|Description|
 |---|---|
 |**0**|Unassigned|
 |**1**|Chicago CBD|
@@ -59,9 +59,23 @@ Some roads are only open during a certain part of the day.
 
 |Code|Description|Open|
 |---|---|---|
-|0|N/A|   |
-|1|Unrestricted|12345678|
-|2|AM Only|2345|
-|3|PM Only|1678|
-|4|Off-Peak Only|15|
-|5|Peak/Shoulder|234678|
+|**0**|N/A|   |
+|**1**|Unrestricted|12345678|
+|**2**|AM Only|2345|
+|**3**|PM Only|1678|
+|**4**|Off-Peak Only|15|
+|**5**|Peak/Shoulder|234678|
+
+
+### MODES
+
+The field "MODES" is a 3-digit code. It's a combination of the mode (1-digit) and the truck restriction (2-digit). 
+
+|Code|Description|Allowed|
+|---|---|---|
+|**0**|N/A|   |
+|**100**|All vehicles|ASHThmlb|
+|**2XX**|All vehicles + truck restrictions|Varies|
+|**300**|Trucks only|AThmlb|
+|**400**|Transit only (only called for transit networks)|None|
+|**500**|HOV only|AH|
