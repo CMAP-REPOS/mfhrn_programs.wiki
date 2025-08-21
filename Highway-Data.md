@@ -91,10 +91,12 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 |10 & 11|NEW_THRULANES1 & 2|SHORT|    |0|POSITIVE|New # of driving lanes|
 |12 & 13|NEW_THRULANEWIDTH1 & 2|SHORT|    |0|POSITIVE|New width of lane (feet)|
 |14 & 15|ADD_PARKLANES1 & 2|SHORT|    |0|     |Add/remove parking lanes|
-|16|ADD_SIGIC|SHORT|    |0|ADDBINARY|Add/remove signal interconnect flag|
-|17|ADD_CLTL|SHORT|    |0|ADDBINARY|Add/remove bi-directional continuous left turn flag|
-|18|ADD_RRGRADECROSS|SHORT|    |0|ADDBINARY|Add/remove at-grade railroad crossing flag|
-|19|NEW_TOLLDOLLARS|TEXT|255|0|    |New toll amount ($)|
-|20|NEW_MODES|TEXT|3|0|MODES|New modes permitted on link|
-|21|**ABB**🔑🔗|TEXT|13|   |   |Link identifier|
-|22|REP_ABB🔗|LONG|   |0|NODE|Note of CMAP link providing attributes|
+|16 & 17|ADD_PARKRES1 & 2|SHORT|    |0|     |Add/remove parking restriction|
+|18|ADD_SIGIC|SHORT|    |0|ADDBINARY|Add/remove signal interconnect flag|
+|19|ADD_CLTL|SHORT|    |0|ADDBINARY|Add/remove bi-directional continuous left turn flag|
+|20|ADD_RRGRADECROSS|SHORT|    |0|ADDBINARY|Add/remove at-grade railroad crossing flag|
+|21|NEW_TOLLDOLLARS|TEXT|255|0|    |New toll amount ($)|
+|22|NEW_MODES|TEXT|3|0|MODES|New modes permitted on link|
+|23|NEW_VCLEARANCE|SHORT|    |0|VCLEARANCE|Overhead clearance (inches), 999 = ? above 162|
+|24|**ABB**🔑🔗|TEXT|13|   |   |Link identifier|
+|25|REP_ABB🔗|LONG|   |0|NODE|Note of CMAP link providing attributes|
