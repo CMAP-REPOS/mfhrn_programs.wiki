@@ -26,7 +26,7 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 
 **ANODE, BNODE, ABB, MILES, BEARING and TOLLTYPE are calculated automatically by the [[Maintain Highway Geometry]] tool. Do not manually update!**
 
-**PARKRES1, PARKRES2, and SRA allow null values. Every other field is non-nullable.**
+**All fields are non-nullable.**
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|PROJ|NOTE|
 |---|---|---|---|---|---|---|---|
