@@ -18,11 +18,11 @@ There are 3649 modeling zones. 1-3632 are part of the CMAP region, while 3633-36
 
 The capacity zones were also built by aggregating the subzones. 
 
-|Code|Description|
-|---|---|
-|0|Unassigned|
-|1|1 - Chicago CBD|
-|2|2 - Chicago central area|
+- **0** - Unassigned
+- **1** - Chicago CBD
+- **2** - Chicago central area
+
+
 |3|3 - Chicago|
 |4|4 - Inner-ring suburbs|
 |5|5 - Chicago urbanized area (IL)|
