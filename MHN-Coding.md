@@ -80,7 +80,9 @@ The field "MODES" is a 3-digit code. It's a combination of the mode (1-digit) an
 |**400**|Transit only (only called for transit networks)|None|
 |**500**|HOV only|AH|
 
-... I cannot believe I need a table for this table but:
+The mode 2XX indicates that there is a truck restriction applied by XX. A truck restriction of 0 (code 200) indicates that the truck restriction is unknown. Otherwise, codes vary from 1-49. To see their meanings you can just look in the geodatabase because I will not be typing it all out. 
+
+Also, I cannot believe I need a table for this table but:
 
 |Mode|Description|
 |---|---|
