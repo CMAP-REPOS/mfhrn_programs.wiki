@@ -40,20 +40,20 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |11 & 12|POSTEDSPEED1 & 2|SHORT|   |0|POSITIVE|Y|Posted speed limit|
 |13 & 14|THRULANES1 & 2|SHORT|   |0|POSITIVE|Y|# of driving lanes|
 |15 & 16|THRULANEWIDTH1 & 2|SHORT|   |0|POSITIVE|Y|Width of lane (feet)|
-|17|PARKLANES1 & 2|SHORT|   |0|POSITIVE|Y|# of parking lanes|
-|19|PARKRES1 & 2|TEXT|2|   |PARKRES|Y|TOD parking restrictions|
+|17 & 18|PARKLANES1 & 2|SHORT|   |0|POSITIVE|Y|# of parking lanes|
+|19 & 20|PARKRES1 & 2|TEXT|2|   |PARKRES|Y|TOD parking restrictions|
 |21|SIGIC|SHORT|    |0|BINARY|Y|Signal interconnect flag|
 |22|CLTL|SHORT|    |0|BINARY|Y|Bi-directional continuous left turn flag|
 |23|RRGRADECROSS|SHORT|    |0|BINARY|Y|At-grade railroad crossing flag|
-|25|TOLLDOLLARS|TEXT|255|0|    |Y| Toll amount ($)|
-|26|MODES|TEXT|3|0|MODES|Y|Modes permitted on link|
-|32|VCLEARANCE|SHORT|    |0|VCLEARANCE|Y|Overhead clearance (inches), 999 = ? above 162|
+|24|TOLLDOLLARS|TEXT|255|0|    |Y| Toll amount ($)|
+|25|MODES|TEXT|3|0|MODES|Y|Modes permitted on link|
+|26|VCLEARANCE|SHORT|    |0|VCLEARANCE|Y|Overhead clearance (inches), 999 = ? above 162|
 |27|NHSIC|SHORT|    |0|BINARY|    |National Highway System intermodal connector flag|
 |28|SRA|TEXT|6|    |SRA|    |Strategic Regional Arterial system route code|
 |29|CHIBLVD|SHORT|    |0|BINARY|    |Chicago boulevard system flag|
-|24|TOLLSYS|SHORT|    |0|BINARY|    |Current/future toll system link flag|
-|30|TRUCKRTE|TEXT|1|0|TRUCKRTE|    |Truck route code|
-|31|TRUCKRES_UPDATED|TEXT|8|    |    |    |Date of last modes / truckres update (YYMMDD)|
+|30|TOLLSYS|SHORT|    |0|BINARY|    |Current/future toll system link flag|
+|31|TRUCKRTE|TEXT|1|0|TRUCKRTE|    |Truck route code|
+|32|TRUCKRES_UPDATED|TEXT|8|    |    |    |Date of last modes / truckres update (YYMMDD)|
 |33|MILES|DOUBLE|    |0|    |    |Link length in miles|
 |34|BEARING|TEXT|3|X|BEARING|    |Simple bearing of link in from-to direction|
 |35|MESO|SHORT|    |0|BINARY|    |Meso-scale freight highway network flag|
