@@ -35,3 +35,9 @@ The capacity zones were also built by aggregating the subzones.
 |**99**|Point of entry|
 
 ## Link Domains
+
+While physically, a road does not change throughout the day, the attributes of a road (such as the toll) might vary depending on the time-of-day (TOD). 
+
+|TOD|Description|
+|1|8PM - 6AM (overnight)|
+|2|6AM - 7AM (AM beginning shoulder)|
