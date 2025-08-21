@@ -36,7 +36,7 @@ The capacity zones were also built by aggregating the subzones.
 
 ## Link Coding
 
-While physically, a road does not change throughout the day, the attributes of a road (such as the toll) might vary depending on the time-of-day (TOD). 
+While physically, a road does not change throughout the day, the attributes of a road (such as the toll) might vary depending on the time-of-day (TOD). The MHN is set up so that the attributes are flexible enough to accommodate those variations. 
 
 |TOD|Description|
 |---|---|
@@ -46,3 +46,5 @@ While physically, a road does not change throughout the day, the attributes of a
 |**4**|AM end shoulder: 9AM - 10AM|
 |**5**|Midday: 10AM - 2PM|
 |**6**|PM start shoulder: 2PM - 4PM|
+|**7**|PM peak: 4PM - 6PM|
+|**8**|PM end shoulder: 6PM - 8PM|
