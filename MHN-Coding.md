@@ -16,6 +16,8 @@ Of the node IDs in the MHN, 1-3632 are special nodes which refer to zone centroi
 
 There are 3649 modeling zones. 1-3632 are part of the CMAP region, while 3633-3649 are POEs (corresponding to the node IDs). The modeling zones were built by aggregating the subzones. 
 
+9999 - ?
+
 ### CAPZONE
 
 The capacity zones were also built by aggregating the subzones. 
