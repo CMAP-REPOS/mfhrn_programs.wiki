@@ -91,7 +91,7 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 |10 & 11|NEW_THRULANES1 & 2|SHORT|    |0|POSITIVE|New # of driving lanes|
 |12 & 13|NEW_THRULANEWIDTH1 & 2|SHORT|    |0|POSITIVE|New width of lane (feet)|
 |14 & 15|ADD_PARKLANES1 & 2|SHORT|    |0|     |Add/remove parking lanes|
-|16 & 17|NEW_PARKRES1 & 2|SHORT|    |0|     |New parking restriction|
+|16 & 17|NEW_PARKRES1 & 2|TEXT|2| |     |New parking restriction|
 |18|ADD_SIGIC|SHORT|    |0|ADDBINARY|Add/remove signal interconnect flag|
 |19|ADD_CLTL|SHORT|    |0|ADDBINARY|Add/remove bi-directional continuous left turn flag|
 |20|ADD_RRGRADECROSS|SHORT|    |0|ADDBINARY|Add/remove at-grade railroad crossing flag|
