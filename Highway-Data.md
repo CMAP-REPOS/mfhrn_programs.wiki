@@ -52,7 +52,7 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |28|SRA|TEXT|6|    |SRA|    |Strategic Regional Arterial system route code|
 |29|CHIBLVD|SHORT|    |0|BINARY|    |Chicago boulevard system flag|
 |30|TRUCKRTE|TEXT|1|0|TRUCKRTE|    |Truck route code|
-|31|TRUCKRES_UPDATED|TEXT|8|    |    |    |Date of last modes update (YYMMDD)|
+|31|TRUCKRES_UPDATED|TEXT|8|    |    |    |Date of last modes / truckres update (YYMMDD)|
 |32|VCLEARANCE|SHORT|    |0|VCLEARANCE|    |Overhead clearance (inches), 999 = ? above 162|
 |33|MILES|DOUBLE|    |0|    |    |Link length in miles|
 |34|BEARING|TEXT|3|X|BEARING|    |Simple bearing of link in from-to direction|
@@ -88,3 +88,4 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 |19|NEW_TOLLDOLLARS|TEXT|255|0|    |New toll amount ($)|
 |20|NEW_MODES|TEXT|3|0|MODES|New modes permitted on link|
 |21|**ABB**🔑🔗|TEXT|13|   |   |Link identifier|
+|22|REP_ANODE & REP_BNODE🔗|LONG|   |0|NODE|   |CMAP nodes of link providing attributes, for action 2.|
