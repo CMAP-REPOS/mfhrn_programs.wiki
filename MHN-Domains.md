@@ -39,5 +39,10 @@ The capacity zones were also built by aggregating the subzones.
 While physically, a road does not change throughout the day, the attributes of a road (such as the toll) might vary depending on the time-of-day (TOD). 
 
 |TOD|Description|
-|1|8PM - 6AM (overnight)|
-|2|6AM - 7AM (AM beginning shoulder)|
+|---|---|
+|**1**|8PM - 6AM (overnight)|
+|**2**|6AM - 7AM (AM start shoulder)|
+|**3**|7AM - 9AM (AM peak)|
+|**4**|9AM - 10AM (AM end shoulder)|
+|**5**|10AM - 2PM (midday)|
+|**6**|2PM - 4PM (PM start shoulder)|
