@@ -63,13 +63,14 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 
 The projects are defined by their unique TIPID. 
 
+|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
+|---|---|---|---|---|---|---|
+|1|**TIPID**🔑|TEXT|10|    |    |TIP project ID (in the format 00-00-0000)|
+|2|COMPLETION_YEAR|SHORT|    |9999|    |Completion year of project|
+
 ## Project Coding
 
 The project coding gets its TIPID values from the projects and its ABB values from the links. The project coding rows are defined by their unique TIPID - ABB combination. 
-
-|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
-
-
 
 **ABB is automatically calculated by the [[Maintain Highway Project Coding]] tool. Do not manually update!**
 
