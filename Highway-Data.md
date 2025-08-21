@@ -46,7 +46,7 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |22|CLTL|SHORT|    |0|BINARY|Y|Bi-directional continuous left turn flag|
 |23|RRGRADECROSS|SHORT|    |0|BINARY|Y|At-grade railroad crossing flag|
 |24|TOLLSYS|SHORT|    |0|BINARY|    |Current/future toll system link flag|
-|25|TOLLDOLLARS|TEXT|255|0|    |Y| Toll amount in dollars|
+|25|TOLLDOLLARS|TEXT|255|0|    |Y| Toll amount ($)|
 |26|MODES|TEXT|3|0|MODES|Y|Modes permitted on link|
 |27|NHSIC|SHORT|    |0|BINARY|    |National Highway System intermodal connector flag|
 |28|SRA|TEXT|6|    |SRA|    |Strategic Regional Arterial system route code|
@@ -85,3 +85,6 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 |16|ADD_SIGIC|SHORT|    |0|ADDBINARY|Add/remove signal interconnect flag|
 |17|ADD_CLTL|SHORT|    |0|ADDBINARY|Add/remove bi-directional continuous left turn flag|
 |18|ADD_RRGRADECROSS|SHORT|    |0|ADDBINARY|Add/remove at-grade railroad crossing flag|
+|19|NEW_TOLLDOLLARS|TEXT|255|0|    |New toll amount ($)|
+|20|NEW_MODES|TEXT|3|0|MODES|New modes permitted on link|
+|21|**ABB**🔑🔗|TEXT|13|   |   |Link identifier|
