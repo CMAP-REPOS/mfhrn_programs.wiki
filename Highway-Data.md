@@ -6,7 +6,7 @@ A diagram of the highway data schema is shown below. Arrows show relationships b
 
 The nodes are defined by their unique node ID. 
 
-**For nodes, all of the fields are automatically calculated by the [[Maintain Highway Geometry]] tool, and no manual updates should be made on this feature class!**
+**For nodes, all of the fields are automatically calculated by the [[Maintain Highway Features]] tool, and no manual updates should be made on this feature class!**
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
 |---|---|---|---|---|---|---|
@@ -24,7 +24,7 @@ The links get their ANODE and BNODE values from the node feature class. The link
 
 In the table below, PROJ refers to whether the field has a corresponding field in the highway project coding table.
 
-**ANODE, BNODE, ABB, MILES, BEARING and TOLLTYPE are calculated automatically by the [[Maintain Highway Geometry]] tool. Do not manually update!**
+**ANODE, BNODE, ABB, MILES, BEARING and TOLLTYPE are calculated automatically by the [[Maintain Highway Features]] tool. Do not manually update!**
 
 **SRA allows null values. Every other field is non-nullable.**
 
