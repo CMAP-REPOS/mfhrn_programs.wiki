@@ -2,7 +2,7 @@ A diagram of the highway data schema is shown below. Arrows show relationships b
 
 ![A diagram showing the highway data relationships.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/highway_data.png)
 
-## Nodes
+## Nodes (Point Feature Class)
 
 The nodes are defined by their unique node ID. 
 
@@ -18,7 +18,7 @@ The nodes are defined by their unique node ID.
 |6|capzone17|LONG|    |    |CAPZONE|CMAP capacity zone|
 |7|IMArea|SHORT|    |    |BINARY|Illinois Vehicle Inspection and Maintenance Program area flag|
 
-## Links
+## Links (Polyline Feature Class)
 
 The links get their ANODE and BNODE values from the node feature class. The links are defined by their unique ABB (calculated from ANODE-BNODE-BASELINK).
 
@@ -59,7 +59,7 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |36|BEARING|TEXT|3|X|BEARING|    |Simple bearing of link in from-to direction|
 |37|MESO|SHORT|    |0|BINARY|    |Meso-scale freight highway network flag|
 
-## Projects
+## Projects (Polyline Feature Class)
 
 The projects are defined by their unique TIPID. 
 
@@ -72,7 +72,7 @@ The projects are defined by their unique TIPID.
 |5|RCP_ID|LONG|    |    |Regional Capital Project ID number|
 |6|NOTES|TEXT|255|    |Notes to self|
 
-## Project Coding
+## Project Coding (Table)
 
 The project coding gets its TIPID values from the projects and its ABB values from the links. The project coding rows are defined by their unique TIPID - ABB combination. 
 
