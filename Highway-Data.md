@@ -84,20 +84,20 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
 |---|---|---|---|---|---|---|
 |1|**TIPID**🔑🔗|TEXT|10|    |    |TIP project ID (in the format 00-00-0000)|
-|2|ACTION_CODE|TEXT|1|   |ACTION|CMAP action code|
-|3|NEW_DIRECTIONS|TEXT|1|0|DIRECTIONS|New directions flag| 
-|4 & 5|NEW_TYPE1 & 2|TEXT|2|0|VDF|New type flag|
-|6 & 7|NEW_AMPM1 & 2|TEXT|1|0|AMPM|New AMPM flag|
-|8 & 9|NEW_POSTEDSPEED1 & 2|SHORT|    |0|POSITIVE|New posted speed limit|
-|10 & 11|NEW_THRULANES1 & 2|SHORT|    |0|POSITIVE|New # of driving lanes|
-|12 & 13|NEW_THRULANEWIDTH1 & 2|SHORT|    |0|POSITIVE|New width of lane (feet)|
-|14 & 15|ADD_PARKLANES1 & 2|SHORT|    |0|     |Add/remove parking lanes|
-|16 & 17|NEW_PARKRES1 & 2|TEXT|2|0|PARKRES|New parking restriction|
-|18 & 19|NEW_BUSLANES1 & 2|SHORT|    |0|ADDBINARY|Add/remove bus lanes|
-|20|ADD_SIGIC|SHORT|    |0|ADDBINARY|Add/remove signal interconnect flag|
-|21|ADD_CLTL|SHORT|    |0|ADDBINARY|Add/remove bi-directional continuous left turn flag|
-|22|ADD_RRGRADECROSS|SHORT|    |0|ADDBINARY|Add/remove at-grade railroad crossing flag|
-|23|NEW_TOLLDOLLARS|TEXT|255|0|    |New toll amount ($)|
-|24|NEW_MODES|TEXT|3|0|MODES|New modes permitted on link|
-|25|NEW_VCLEARANCE|SHORT|    |0|VCLEARANCE|Overhead clearance (inches), 999 = ? above 162|
-|26|**ABB**🔑🔗|TEXT|13|   |   |Link identifier|
+|2|**ABB**🔑🔗|TEXT|13|   |   |Link identifier|
+|3|ACTION_CODE|TEXT|1|   |ACTION|CMAP action code|
+|4|NEW_DIRECTIONS|TEXT|1|0|DIRECTIONS|New directions flag| 
+|5 & 6|NEW_TYPE1 & 2|TEXT|2|0|VDF|New type flag|
+|7 & 8|NEW_AMPM1 & 2|TEXT|1|0|AMPM|New AMPM flag|
+|9 & 10|NEW_POSTEDSPEED1 & 2|SHORT|    |0|POSITIVE|New posted speed limit|
+|11 & 12|NEW_THRULANES1 & 2|SHORT|    |0|POSITIVE|New # of driving lanes|
+|13 & 14|NEW_THRULANEWIDTH1 & 2|SHORT|    |0|POSITIVE|New width of lane (feet)|
+|15 & 16|ADD_PARKLANES1 & 2|SHORT|    |0|     |Add/remove parking lanes|
+|17 & 18|NEW_PARKRES1 & 2|TEXT|2|0|PARKRES|New parking restriction|
+|19 & 20|NEW_BUSLANES1 & 2|SHORT|    |0|ADDBINARY|Add/remove bus lanes|
+|21|ADD_SIGIC|SHORT|    |0|ADDBINARY|Add/remove signal interconnect flag|
+|22|ADD_CLTL|SHORT|    |0|ADDBINARY|Add/remove bi-directional continuous left turn flag|
+|23|ADD_RRGRADECROSS|SHORT|    |0|ADDBINARY|Add/remove at-grade railroad crossing flag|
+|24|NEW_TOLLDOLLARS|TEXT|255|0|    |New toll amount ($)|
+|25|NEW_MODES|TEXT|3|0|MODES|New modes permitted on link|
+|26|NEW_VCLEARANCE|SHORT|    |0|VCLEARANCE|Overhead clearance (inches), 999 = ? above 162|
