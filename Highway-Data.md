@@ -54,10 +54,9 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |31|CHIBLVD|SHORT|    |0|BINARY|    |Chicago boulevard system flag|
 |32|TOLLSYS|SHORT|    |0|BINARY|    |Current/future toll system link flag|
 |33|TRUCKRTE|TEXT|1|0|TRUCKRTE|    |Truck route code|
-|34|TRUCKRES_UPDATED|TEXT|8|    |    |    |Date of last modes / truckres update (YYMMDD)|
+|34|MESO|SHORT|    |0|BINARY|    |Meso-scale freight highway network flag|
 |35|MILES|DOUBLE|    |0|    |    |Link length in miles|
 |36|BEARING|TEXT|3|X|BEARING|    |Simple bearing of link in from-to direction|
-|37|MESO|SHORT|    |0|BINARY|    |Meso-scale freight highway network flag|
 
 ## Projects (Polyline Feature Class)
 
