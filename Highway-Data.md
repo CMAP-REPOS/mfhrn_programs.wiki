@@ -24,7 +24,7 @@ The links get their ANODE and BNODE values from the node feature class. The link
 
 In the table below, PROJ refers to whether the field has a corresponding field in the highway project coding table.
 
-**ANODE, BNODE, ABB, MILES, BEARING and TOLLTYPE are calculated automatically by the [[Maintain Highway Features]] tool. Do not manually update!**
+**ANODE, BNODE, ABB, MILES, and BEARING are calculated automatically by the [[Maintain Highway Features]] tool. Do not manually update!**
 
 **SRA allows null values. Every other field is non-nullable.**
 
@@ -58,7 +58,6 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |35|MILES|DOUBLE|    |0|    |    |Link length in miles|
 |36|BEARING|TEXT|3|X|BEARING|    |Simple bearing of link in from-to direction|
 |37|MESO|SHORT|    |0|BINARY|    |Meso-scale freight highway network flag|
-|38|TOLLTYPE|TEXT|1|0|TOLLTYPE|    |Fixed-cost vs distance-based toll|
 
 ## Projects
 
