@@ -93,11 +93,12 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 |12 & 13|NEW_THRULANEWIDTH1 & 2|SHORT|    |0|POSITIVE|New width of lane (feet)|
 |14 & 15|ADD_PARKLANES1 & 2|SHORT|    |0|     |Add/remove parking lanes|
 |16 & 17|NEW_PARKRES1 & 2|TEXT|2|0|PARKRES|New parking restriction|
-|18|ADD_SIGIC|SHORT|    |0|ADDBINARY|Add/remove signal interconnect flag|
-|19|ADD_CLTL|SHORT|    |0|ADDBINARY|Add/remove bi-directional continuous left turn flag|
-|20|ADD_RRGRADECROSS|SHORT|    |0|ADDBINARY|Add/remove at-grade railroad crossing flag|
-|21|NEW_TOLLDOLLARS|TEXT|255|0|    |New toll amount ($)|
-|22|NEW_MODES|TEXT|3|0|MODES|New modes permitted on link|
-|23|NEW_VCLEARANCE|SHORT|    |0|VCLEARANCE|Overhead clearance (inches), 999 = ? above 162|
-|24|**ABB**🔑🔗|TEXT|13|   |   |Link identifier|
-|25|REP_ABB🔗|TEXT|10|    |    |Note of CMAP link providing attributes|
+|18 & 19|NEW_BUSLANES1 & 2|SHORT|    |0|ADDBINARY|Add/remove bus lanes|
+|20|ADD_SIGIC|SHORT|    |0|ADDBINARY|Add/remove signal interconnect flag|
+|21|ADD_CLTL|SHORT|    |0|ADDBINARY|Add/remove bi-directional continuous left turn flag|
+|22|ADD_RRGRADECROSS|SHORT|    |0|ADDBINARY|Add/remove at-grade railroad crossing flag|
+|23|NEW_TOLLDOLLARS|TEXT|255|0|    |New toll amount ($)|
+|24|NEW_MODES|TEXT|3|0|MODES|New modes permitted on link|
+|25|NEW_VCLEARANCE|SHORT|    |0|VCLEARANCE|Overhead clearance (inches), 999 = ? above 162|
+|26|**ABB**🔑🔗|TEXT|13|   |   |Link identifier|
+|27|REP_ABB🔗|TEXT|10|    |    |Note of CMAP link providing attributes|
