@@ -58,6 +58,8 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |35|MILES|DOUBLE|    |0|    |    |Link length in miles|
 |36|BEARING|TEXT|3|X|BEARING|    |Simple bearing of link in from-to direction|
 
+In order to allow the toll to change during the day, the toll can be either saved as a decimal (for example, "0.25" to indicate that it's $0.25 the entire day) or a string of 8 decimals separated by spaces, (for example "0 0.16 0.24 0.16 0.12 0.16 0.24 0.16" to indicate that's it $0 TOD 1, $0.16 TOD 2468, $0.24 TOD 37, and $0.12 TOD 5). 
+
 ## Projects (Polyline Feature Class)
 
 The projects are defined by their unique TIPID. 
