@@ -22,7 +22,7 @@ The nodes are defined by their unique node ID.
 
 The links get their ANODE and BNODE values from the node feature class. The links are defined by their unique ABB (calculated from ANODE-BNODE-BASELINK).
 
-In the table below, PROJ refers to whether the field has a corresponding field in the highway project coding table. Skeleton links (where the baselink is 0) have fields 7-28 set to 0. 
+In the table below, PROJ refers to whether the field has a corresponding field in the highway project coding table. Skeleton links (where the baselink is 0) have fields 7-28 set to 0, but can have information stored in fields 29-34. 
 
 **ANODE, BNODE, ABB, MILES, and BEARING are calculated automatically by the [[Maintain Highway Features]] tool. Do not manually update!**
 
