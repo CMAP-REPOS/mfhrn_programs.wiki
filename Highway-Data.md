@@ -106,4 +106,5 @@ Fields which start with **ADD**: When a link is modified (action 1) or added (ac
 
 Fields which start with **CHANGE**: 
 
-- **CHANGE_PARKRES1 & 2**: 
+- **CHANGE_PARKRES1 & 2**: Since the default value of the link field is "-", it acts a little differently than **NEW**. When a link is modified (action 1) or added (action 4), the link field will change only if that project field is not set to 0. 
+- **CHANGE_TOLLDOLLARS**: Same behavior as **NEW**, except to change a tolled link to a non-tolled link, write "setzero" in the project field. 
