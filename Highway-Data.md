@@ -106,3 +106,4 @@ Fields which start with **ADD**: When a link is modified (action 1) or added (ac
 
 Fields which start with **CHANGE**: 
 
+- **CHANGE_PARKRES1 & 2**: 
