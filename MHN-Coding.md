@@ -53,6 +53,25 @@ While physically, a road does not change throughout the day, the attributes of a
 
 Several domains are coded into the MHN to specifically control for the link attributes. A few of these domains are expounded on below.
 
+### VDF
+
+The facility type determines the volume displacement function. 
+
+|Code|Description|
+|---|---|
+|**1**|Arterial|
+|**2**|Freeway (controlled-access)|
+|**3**|Freeway-Arterial Ramp|
+|**4**|Expressway (limited-access)|
+|**5**|Freeway-Freeway Ramp|
+|**6**|Centroid Connector|
+|**7**|Toll Plaza|
+|**8**|Metered Ramp|
+
+Centroid connectors are a special kind of link connecting the zone centroids to the highway network. They do not physically exist.
+
+Toll plazas indicate a fixed-cost toll. Otherwise the toll is distance-based. 
+
 ### AMPM
 
 Some roads are only open during a certain part of the day. 
