@@ -42,22 +42,23 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |15 & 16|THRULANEWIDTH1 & 2|SHORT|   |0|POSITIVE|Y|Width of lane (feet)|
 |17 & 18|PARKLANES1 & 2|SHORT|   |0|POSITIVE|Y|# of parking lanes|
 |19 & 20|PARKRES1 & 2|TEXT|2|-|PARKRES|Y|TOD parking restrictions|
-|21|SIGIC|SHORT|    |0|BINARY|Y|Signal interconnect flag|
-|22|CLTL|SHORT|    |0|BINARY|Y|Bi-directional continuous left turn flag|
-|23|RRGRADECROSS|SHORT|    |0|BINARY|Y|At-grade railroad crossing flag|
-|24|TOLLDOLLARS|TEXT|255|0|    |Y| Toll amount ($)|
-|25|MODES|TEXT|3|0|MODES|Y|Modes permitted on link|
-|26|VCLEARANCE|SHORT|    |0|VCLEARANCE|Y|Overhead clearance (inches), 999 = ? above 162|
-|27|NHSIC|SHORT|    |0|BINARY|    |National Highway System intermodal connector flag|
-|28|SRA|TEXT|6|    |SRA|    |Strategic Regional Arterial system route code|
-|29|CHIBLVD|SHORT|    |0|BINARY|    |Chicago boulevard system flag|
-|30|TOLLSYS|SHORT|    |0|BINARY|    |Current/future toll system link flag|
-|31|TRUCKRTE|TEXT|1|0|TRUCKRTE|    |Truck route code|
-|32|TRUCKRES_UPDATED|TEXT|8|    |    |    |Date of last modes / truckres update (YYMMDD)|
-|33|MILES|DOUBLE|    |0|    |    |Link length in miles|
-|34|BEARING|TEXT|3|X|BEARING|    |Simple bearing of link in from-to direction|
-|35|MESO|SHORT|    |0|BINARY|    |Meso-scale freight highway network flag|
-|36|TOLLTYPE|TEXT|1|0|TOLLTYPE|    |Fixed-cost vs distance-based toll|
+|21 & 22|BUSLANES1 & 2|SHORT|    |0|BINARY|Y|Bus lane present- yes/no|
+|23|SIGIC|SHORT|    |0|BINARY|Y|Signal interconnect flag|
+|24|CLTL|SHORT|    |0|BINARY|Y|Bi-directional continuous left turn flag|
+|25|RRGRADECROSS|SHORT|    |0|BINARY|Y|At-grade railroad crossing flag|
+|26|TOLLDOLLARS|TEXT|255|0|    |Y| Toll amount ($)|
+|27|MODES|TEXT|3|0|MODES|Y|Modes permitted on link|
+|28|VCLEARANCE|SHORT|    |0|VCLEARANCE|Y|Overhead clearance (inches), 999 = ? above 162|
+|29|NHSIC|SHORT|    |0|BINARY|    |National Highway System intermodal connector flag|
+|30|SRA|TEXT|6|    |SRA|    |Strategic Regional Arterial system route code|
+|31|CHIBLVD|SHORT|    |0|BINARY|    |Chicago boulevard system flag|
+|32|TOLLSYS|SHORT|    |0|BINARY|    |Current/future toll system link flag|
+|33|TRUCKRTE|TEXT|1|0|TRUCKRTE|    |Truck route code|
+|34|TRUCKRES_UPDATED|TEXT|8|    |    |    |Date of last modes / truckres update (YYMMDD)|
+|35|MILES|DOUBLE|    |0|    |    |Link length in miles|
+|36|BEARING|TEXT|3|X|BEARING|    |Simple bearing of link in from-to direction|
+|37|MESO|SHORT|    |0|BINARY|    |Meso-scale freight highway network flag|
+|38|TOLLTYPE|TEXT|1|0|TOLLTYPE|    |Fixed-cost vs distance-based toll|
 
 ## Projects
 
