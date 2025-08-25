@@ -96,6 +96,13 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 |21|ADD_SIGIC|SHORT|    |0|ADDBINARY|Add/remove signal interconnect flag|
 |22|ADD_CLTL|SHORT|    |0|ADDBINARY|Add/remove bi-directional continuous left turn flag|
 |23|ADD_RRGRADECROSS|SHORT|    |0|ADDBINARY|Add/remove at-grade railroad crossing flag|
-|24|NEW_TOLLDOLLARS|TEXT|255|0|    |New toll amount ($)|
+|24|CHANGE_TOLLDOLLARS|TEXT|255|0|    |Change toll amount ($)|
 |25|NEW_MODES|TEXT|3|0|MODES|New modes permitted on link|
 |26|NEW_VCLEARANCE|SHORT|    |0|VCLEARANCE|Overhead clearance (inches), 999 = ? above 162|
+
+Fields which start with **NEW**: When a link is modified (action 1), the link field will change only if that project field is not set to 0. When a link is added (action 4), the link will become that project field value no matter what. 
+
+Fields which start with **ADD**: When a link is modified (action 1) or added (action 4), the link field will have that project field value added to it. 
+
+Fields which start with **CHANGE**: 
+
