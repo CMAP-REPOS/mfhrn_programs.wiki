@@ -74,7 +74,7 @@ There are 3 bus itinerary feature classes- base, present, and future.
 |13|DEP_TIME|LONG|    |    |0|Time departing from ITIN_A (seconds since midnight)|
 |14|ARR_TIME|LONG|    |    |0|Time arriving to ITIN_B (seconds since midnight)|
 
-## Park n Ride (Table)
+## Park n' Ride (Table)
 
 This table stores information about park-n-ride locations serving Pace and CTA bus riders.
 
