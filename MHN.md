@@ -5,6 +5,6 @@ This page is an update of [MHN Wiki Page](http://wiki.cmap.local/mediawiki/index
 We can think of the MHN in two layers. Layer 1 is the highway layer, and Layer 2 is the bus layer which is built on top of the highway layer. Logically, a road is a road no matter what, but a bus route is determined by the roads the bus can drive on. We want the schema to reflect this. 
 
 - [[Highway Data]] - only involves `hwynet/hwynet_arc`, `hwynet/hwynet_node`, `hwynet/hwyproj`, and `hwyproj_coding`. 
-- [[Bus Data]] 
+- [[Bus Data]] - only involves `hwynet/hwynet_arc`, `hwynet/hwynet_node` (from the highway data), `bus_itin_x`
 - [[MHN Coding]] - elaboration on the meaning of the coding in the MHN
 - [[MHN Analysis]] - additional analysis on the MHN
