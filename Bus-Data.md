@@ -27,7 +27,7 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 |---|---|---|---|---|---|
 |7|ROUTE_ID|TEXT|5|    |Actual CTA/Pace route number|
 |8|LONGNAME|TEXT|50|    |CTA/Pace route name|
-|9|DIRECTION|TEXT|5|    |Cardinal direction of travel (NORTH/SOUTH/EAST/WEST)|
+|9|DIRECTION|TEXT|5|CARDINAL|Cardinal direction of travel (NORTH/SOUTH/EAST/WEST)|
 |10|TERMINAL|TEXT|50|    |Name of bus destination|
 |11|START|LONG|    |    |Start time (seconds after midnight)|
 |12|STARTHOUR|SHORT|    |HOUR|Hour of the day in which the run begins (0-23)|
