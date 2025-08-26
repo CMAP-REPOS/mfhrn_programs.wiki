@@ -2,6 +2,8 @@ A diagram of the bus data schema is shown below. Arrows show relationships betwe
 
 ![A diagram showing the bus data relationships.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/bus_data.png)
 
+Since bus data is imported from another process, there is less reason to assign default values to fields (as rows should not be added manually). 
+
 ## Nodes and Links
 
 As a refresher, the primary key🔑 for nodes is **NODE**, while the primary key🔑 for links is **ABB**. See [[Highway Data]] for more information.
@@ -58,3 +60,7 @@ There are 3 bus itinerary feature classes- base, present, and future.
 |4|ITIN_B🔗|LONG|    |NODE|CMAP node number bus travels to|
 |5|ABB🔗|TEXT|13|    |Unique link ID that bus travels on|
 |6|LAYOVER|SHORT|    |    |Layover time (minutes) applied to ITIN_B|
+|7|DWELL_CODE|TEXT|1|DWELLCODE|Code for stops (corresponding Emme code), applied to ITIN_B|
+|8|ZONE_FARE|SHORT|    |    |Incremental zone fare in cents|
+|9|LINE_SERV_TIME|FLOAT|   |    |Itinerary segment travel time (minutes)|
+|10|TTF|
