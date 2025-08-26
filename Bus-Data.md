@@ -21,18 +21,25 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 |5|HEADWAY|SHORT|    |    |Headway (minutes)|
 |6|SPEED|SHORT|    |    |Average speed (mph)|
 
-**These fields are specific to bus base/current**. There are no domains on these fields. 
+**These fields are specific to bus base/current**.
+
+|#|NAME|TYPE|LENGTH|NOTE|
+|---|---|---|---|---|
+|7|ROUTE_ID|TEXT|5|Actual CTA/Pace route number|
+|8|LONGNAME|TEXT|50|CTA/Pace route name|
+|9|DIRECTION|TEXT|5|Cardinal direction of travel (NORTH/SOUTH/EAST/WEST)|
+|10|TERMINAL|TEXT|50|Name of bus destination|
+|11|START|LONG|    |Start time (seconds after midnight)|
+|12|STARTHOUR|SHORT|    |Hour of the day in which the run begins (0-23)|
+|13|AM_SHARE|DOUBLE|    |Proportion of run falling within the AM peak period|
+|14|FEEDLINE|TEXT|20|Unique ID based on raw GTFS data|
+
+**These fields are specific to bus future**. 
 
 |#|NAME|TYPE|LENGTH|DOMAIN|NOTE|
 |---|---|---|---|---|---|
-|7|ROUTE_ID|TEXT|5|    |Actual CTA/Pace route number|
-|8|LONGNAME|TEXT|50|    |CTA/Pace route name|
-|9|DIRECTION|TEXT|5|    |Cardinal direction of travel (NORTH/SOUTH/EAST/WEST)|
-|10|TERMINAL|TEXT|50|    |Name of bus destination|
+|7|SCENARIO|TEXT|5|    |Actual CTA/Pace route number|
+|8|REPLACE|TEXT|50|    |CTA/Pace route name|
+|9|REROUTE|TEXT|5|    |Cardinal direction of travel (NORTH/SOUTH/EAST/WEST)|
+|10|TOD|TEXT|50|    |Name of bus destination|
 |11|START|LONG|    |    |Start time (seconds after midnight)|
-|12|STARTHOUR|SHORT|    |    |Hour of the day in which the run begins (0-23)|
-|13|AM_SHARE|DOUBLE|    |    |Proportion of run falling within the AM peak period|
-|14|FEEDLINE|TEXT|20|    |Unique ID based on raw GTFS data|
-
-
-
