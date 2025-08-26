@@ -21,7 +21,7 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 |5|HEADWAY|SHORT|    |    |Headway (minutes)|
 |6|SPEED|SHORT|    |    |Average speed (mph)|
 
-**These fields are specific to bus base/current**.
+**These fields are specific to bus base/current and are derived from GTFS input**:
 
 |#|NAME|TYPE|LENGTH|NOTE|
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 |13|AM_SHARE|DOUBLE|    |Proportion of run falling within the AM peak period|
 |14|FEEDLINE|TEXT|20|Unique ID based on raw GTFS data|
 
-**These fields are specific to bus future**. 
+**These fields are specific to bus future**:
 
 |#|NAME|TYPE|LENGTH|DEFAULT|NOTE|
 |---|---|---|---|---|---|
