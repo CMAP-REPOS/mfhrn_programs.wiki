@@ -4,8 +4,13 @@ This page is an update of [MHN Wiki Page](http://wiki.cmap.local/mediawiki/index
 
 We can think of the MHN in two layers. Layer 1 is the highway layer, and Layer 2 is the bus layer which is built on top of the highway layer. Logically, a road is a road no matter what, but a bus route is determined by the roads the bus can drive on. We want the schema to reflect this. 
 
-- [[Highway Data]] - only involves `hwynet/hwynet_arc`, `hwynet/hwynet_node`, `hwynet/hwyproj`, and `hwyproj_coding`. 
+- [[Highway Data]] 
+    - `hwynet/hwynet_arc` and `hwynet/hwynet_node` determine the geometry 
+    - `hwynet/hwyproj`, and `hwyproj_coding` determines the way the links will change
 - [[Bus Data]] 
-    - `hwynet/hwynet_arc`, `hwynet/hwynet_node`, `bus_x` (3), `bus_x_itin` (3), and `park_n_ride`.
+    - `hwynet/hwynet_arc` and `hwynet/hwynet_node` determine the geometry (same as above)
+    - `bus_base`, `bus_current`, and `bus_future` are the bus runs 
+    - `bus_base_itin`, `bus_current_itin`, and `bus_future_itin` are the bus runs fitted to the geometry 
+    - `parknride` are Pace/CTA park-n-ride locations 
 - [[MHN Coding]] - elaboration on the meaning of the coding in the MHN
 - [[MHN Analysis]] - additional analysis on the MHN
