@@ -44,5 +44,13 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 |10|TOD|TEXT|10|0|Text string of affected time periods|
 |11|NOTES|TEXT|50|    |Optional additional information (such as TIPID)|
 
-## Bus Itineraries
+## Bus Itineraries (Tables)
 
+There are 3 bus itinerary feature classes- base, present, and future. 
+
+**The fields in the following table are present for all 3 bus run feature classes.**
+
+|#|NAME|TYPE|LENGTH|DOMAIN|NOTE|
+|---|---|---|---|---|---|
+|1|TRANSIT_LINE🔑🔗|TEXT|6|    |CMAP unique bus run ID|
+|2|ITIN_ORDER🔑|ITIN_ORDER|LONG|    |    |Order number of bus segment in itinerary, beginning with 1|
