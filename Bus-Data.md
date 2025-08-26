@@ -4,4 +4,4 @@ A diagram of the bus data schema is shown below. Arrows show relationships betwe
 
 ## Nodes and Links
 
-As a refresher, the primary key🔑 for nodes is **NODE**, while the primary key🔑 for links is **ABB**.
+As a refresher, the primary key🔑 for nodes is **NODE**, while the primary key🔑 for links is **ABB**. See [[Highway Data]] for more information.
