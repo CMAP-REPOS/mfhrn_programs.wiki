@@ -39,7 +39,7 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 |#|NAME|TYPE|LENGTH|DEFAULT|NOTE|
 |---|---|---|---|---|---|
 |7|SCENARIO|TEXT|10|    |Scenarios bus line will be used in (ex. 234)|
-|8|REPLACE|TEXT|50|    |MODE-ROUTE_ID (s) which will be replaced by the future project. Only affects specified TOD|
-|9|REROUTE|TEXT|50|    |MODE-ROUTE_ID (s) which will be rerouted by the future project. Only affects specified TOD|
+|8|REPLACE|TEXT|50|    |MODE-ROUTE_ID (s) which will be replaced by the future project, separated by colons (:). Only affects specified TOD|
+|9|REROUTE|TEXT|50|    |MODE-ROUTE_ID (s) which will be rerouted by the future project, separated by colons (:).. Only affects specified TOD|
 |10|TOD|TEXT|10|0|Text string of affected time periods|
-|11|NOTES|TEXT|    |    |Optional additional information (such as TIPID)|
+|11|NOTES|TEXT|50|    |Optional additional information (such as TIPID)|
