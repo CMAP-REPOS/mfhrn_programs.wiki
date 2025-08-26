@@ -24,7 +24,7 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 **These fields are specific to bus base/current and are derived from GTFS input**:
 
 |#|NAME|TYPE|LENGTH|DOMAIN|NOTE|
-|---|---|---|---|---|
+|---|---|---|---|---|---|
 |7|ROUTE_ID|TEXT|5|    |Actual CTA/Pace route number|
 |8|LONGNAME|TEXT|50|    |CTA/Pace route name|
 |9|DIRECTION|TEXT|5|    |Cardinal direction of travel (NORTH/SOUTH/EAST/WEST)|
