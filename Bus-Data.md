@@ -50,20 +50,20 @@ There are 3 bus itinerary feature classes- base, present, and future.
 
 **The fields in the following table are present for all 3 bus run feature classes.**
 
-|#|NAME|TYPE|LENGTH|DOMAIN|NOTE|
-|---|---|---|---|---|---|
-|1|**TRANSIT_LINE**🔑🔗|TEXT|6|    |CMAP unique bus run ID|
-|2|**ITIN_ORDER**🔑|LONG|    |    |Order number of bus segment in itinerary, beginning with 1|
-|3|ITIN_A🔗|LONG|    |NODE|CMAP node number bus travels from|
-|4|ITIN_B🔗|LONG|    |NODE|CMAP node number bus travels to|
-|5|ABB🔗|TEXT|13|    |Unique link ID that bus travels on|
-|6|LAYOVER|SHORT|    |    |Layover time (minutes) applied to ITIN_B|
-|7|DWELL_CODE|TEXT|1|DWELLCODE|Code for stops (corresponding Emme code), applied to ITIN_B|
-|8|ZONE_FARE|SHORT|    |    |Incremental zone fare in cents|
-|9|LINE_SERV_TIME|FLOAT|    |    |Itinerary segment travel time (minutes)|
-|10|TTF|TEXT|1|TTF|Emme transit time function code|
-|15|F_MEAS|DOUBLE|    |    |Percentage of route already passed at ITIN_A (0-100)|
-|16|T_MEAS|DOUBLE|    |    |Percentage of route already passed at ITIN_B (0-100)|
+|#|NAME|TYPE|LENGTH|DOMAIN|DEFAULT|NOTE|
+|---|---|---|---|---|---|---|
+|1|**TRANSIT_LINE**🔑🔗|TEXT|6|    |    |CMAP unique bus run ID|
+|2|**ITIN_ORDER**🔑|LONG|    |    |0|Order number of bus segment in itinerary, beginning with 1|
+|3|ITIN_A🔗|LONG|    |NODE|0|CMAP node number bus travels from|
+|4|ITIN_B🔗|LONG|    |NODE|0|CMAP node number bus travels to|
+|5|ABB🔗|TEXT|13|    |    |Unique link ID that bus travels on|
+|6|LAYOVER|SHORT|    |    |0|Layover time (minutes) applied to ITIN_B|
+|7|DWELL_CODE|TEXT|1|DWELLCODE|0|Code for stops (corresponding Emme code), applied to ITIN_B|
+|8|ZONE_FARE|SHORT|    |    |0|Incremental zone fare in cents|
+|9|LINE_SERV_TIME|FLOAT|    |    |0|Itinerary segment travel time (minutes)|
+|10|TTF|TEXT|1|TTF|1|Emme transit time function code|
+|15|F_MEAS|DOUBLE|    |    |0|Percentage of route already passed at ITIN_A (0-100)|
+|16|T_MEAS|DOUBLE|    |    |0|Percentage of route already passed at ITIN_B (0-100)|
 
 **These fields are specific to bus base/current and are derived from GTFS input**:
 
