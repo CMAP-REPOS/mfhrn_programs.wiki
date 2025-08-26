@@ -2,8 +2,6 @@ A diagram of the bus data schema is shown below. Arrows show relationships betwe
 
 ![A diagram showing the bus data relationships.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/bus_data.png)
 
-Since bus data is imported from another process, there is less reason to assign default values to fields (as rows should not be added manually). 
-
 ## Nodes and Links
 
 As a refresher, the primary key🔑 for nodes is **NODE**, while the primary key🔑 for links is **ABB**. See [[Highway Data]] for more information.
