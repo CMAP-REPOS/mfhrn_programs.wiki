@@ -53,7 +53,7 @@ There are 3 bus itinerary feature classes- base, present, and future.
 |#|NAME|TYPE|LENGTH|DOMAIN|DEFAULT|NOTE|
 |---|---|---|---|---|---|---|
 |1|**TRANSIT_LINE**🔑🔗|TEXT|6|    |    |CMAP unique bus run ID|
-|2|**ITIN_ORDER**🔑|LONG|    |    |0|Order number of bus segment in itinerary, beginning with 1|
+|2|**ITIN_ORDER**🔑|SHORT|    |POSITIVE|0|Order number of bus segment in itinerary, beginning with 1|
 |3|ITIN_A🔗|LONG|    |NODE|0|CMAP node number bus travels from|
 |4|ITIN_B🔗|LONG|    |NODE|0|CMAP node number bus travels to|
 |5|ABB🔗|TEXT|13|    |    |Unique link ID that bus travels on|
