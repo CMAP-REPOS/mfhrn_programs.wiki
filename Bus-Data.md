@@ -36,10 +36,10 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 
 **These fields are specific to bus future**. 
 
-|#|NAME|TYPE|LENGTH|DOMAIN|NOTE|
+|#|NAME|TYPE|LENGTH|DEFAULT|NOTE|
 |---|---|---|---|---|---|
-|7|SCENARIO|TEXT|5|    |Actual CTA/Pace route number|
-|8|REPLACE|TEXT|50|    |CTA/Pace route name|
-|9|REROUTE|TEXT|5|    |Cardinal direction of travel (NORTH/SOUTH/EAST/WEST)|
-|10|TOD|TEXT|50|    |Name of bus destination|
-|11|START|LONG|    |    |Start time (seconds after midnight)|
+|7|SCENARIO|TEXT|10|    |Scenarios bus line will be used in (ex. 234)|
+|8|REPLACE|TEXT|50|    |MODE-ROUTE_ID (s) which will be replaced by the future project. Only affects specified TOD|
+|9|REROUTE|TEXT|50|    |MODE-ROUTE_ID (s) which will be rerouted by the future project. Only affects specified TOD|
+|10|TOD|TEXT|10|0|Text string of affected time periods|
+|11|NOTES|TEXT|    |    |Optional additional information (such as TIPID)|
