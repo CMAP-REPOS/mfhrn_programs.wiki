@@ -47,7 +47,7 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |24|CLTL|SHORT|    |0|BINARY|Y|Bi-directional continuous left turn flag|
 |25|RRGRADECROSS|SHORT|    |0|BINARY|Y|At-grade railroad crossing flag|
 |26|TOLLDOLLARS|TEXT|255|0|    |Y| Toll amount ($)|
-|27|MODES|TEXT|3|0|MODES|Y|Modes permitted on link|
+|27|MODES|TEXT|3|0|HWYMODES|Y|Modes permitted on link|
 |28|VCLEARANCE|SHORT|    |0|VCLEARANCE|Y|Overhead clearance (inches), 999 = ? above 162|
 |29|NHSIC|SHORT|    |0|BINARY|    |National Highway System intermodal connector flag|
 |30|SRA|TEXT|6|    |SRA|    |Strategic Regional Arterial system route code|
@@ -99,7 +99,7 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 |22|ADD_CLTL|SHORT|    |0|ADDBINARY|Add/remove bi-directional continuous left turn flag|
 |23|ADD_RRGRADECROSS|SHORT|    |0|ADDBINARY|Add/remove at-grade railroad crossing flag|
 |24|CHANGE_TOLLDOLLARS|TEXT|255|0|    |Change toll amount ($)|
-|25|NEW_MODES|TEXT|3|0|MODES|New modes permitted on link|
+|25|NEW_MODES|TEXT|3|0|HWYMODES|New modes permitted on link|
 |26|NEW_VCLEARANCE|SHORT|    |0|VCLEARANCE|Overhead clearance (inches), 999 = ? above 162|
 
 Fields which start with **NEW**: When a link is modified (action 1), the link field will change only if that project field is not set to 0. When a link is added (action 4), the link will become that project field value no matter what. 
