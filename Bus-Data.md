@@ -43,3 +43,6 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 |9|REROUTE|TEXT|50|    |MODE-ROUTE_ID (s) which will be rerouted by the future project, separated by colons. Only affects specified TOD|
 |10|TOD|TEXT|10|0|Text string of affected time periods|
 |11|NOTES|TEXT|50|    |Optional additional information (such as TIPID)|
+
+## Bus Itineraries
+
