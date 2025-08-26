@@ -14,4 +14,6 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
 |---|---|---|---|---|---|---|
-
+|1|TRANSIT_LINE🔑 |TEXT|6|    |    |CMAP unique bus run ID|
+|2|DESCRIPTION|TEXT|255|    |    |format - ROUTE_ID LONGNAME: DIRECTION TO TERMINAL|
+|3|MODE|TEXT|1|
