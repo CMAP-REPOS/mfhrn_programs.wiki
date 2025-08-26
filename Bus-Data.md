@@ -81,3 +81,6 @@ There are 3 bus itinerary feature classes- base, present, and future.
 |1|FACILITY|TEXT|255|    |Name of park-n-ride facility|
 |2|NODE🔗|LONG|    |NODE|CMAP node number|
 |3|COST|LONG|   |    |Daily cost of parking at facility (in cents)|
+|4|SPACES|LONG|    |    |Number of parking spaces at facility|
+|5|ESTIMATE|SHORT|   |BINARY|If data is verified (0) or just an estimate (1)|
+|6|SCENARIO|TEXT|20|    |Scenarios park-n-ride lot will be used in|
