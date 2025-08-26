@@ -2,7 +2,7 @@ The scripts in this folder do processing specific to the travel path as shown in
 
 ![Diagram of repository with travel path highlighted.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/travel_concept.png)
 
-You can also think of this directory as a combination of Noel Peterson's GitHub repository [mhn_programs](https://github.com/CMAP-REPOS/mhn_programs) and Nick Ferguson's GitHub repository [[mrn_programs]](https://github.com/CMAP-REPOS/mrn_programs). 
+You can also think of this directory as a combination of Noel Peterson's GitHub repository [mhn_programs](https://github.com/CMAP-REPOS/mhn_programs) and Nick Ferguson's GitHub repository [mrn_programs](https://github.com/CMAP-REPOS/mrn_programs). 
 
 This folder contains the following scripts:
 
