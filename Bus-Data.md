@@ -62,5 +62,7 @@ There are 3 bus itinerary feature classes- base, present, and future.
 |6|LAYOVER|SHORT|    |    |Layover time (minutes) applied to ITIN_B|
 |7|DWELL_CODE|TEXT|1|DWELLCODE|Code for stops (corresponding Emme code), applied to ITIN_B|
 |8|ZONE_FARE|SHORT|    |    |Incremental zone fare in cents|
-|9|LINE_SERV_TIME|FLOAT|   |    |Itinerary segment travel time (minutes)|
-|10|TTF|
+|9|LINE_SERV_TIME|FLOAT|    |    |Itinerary segment travel time (minutes)|
+|10|TTF|TEXT|1|TTF|Emme transit time function code|
+|15|F_MEAS|DOUBLE|    |    |Percentage of route already passed at ITIN_A (0-100)|
+|16|T_MEAS|DOUBLE|    |    |Percentage of route already passed at ITIN_B (0-100)|
