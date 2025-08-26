@@ -83,4 +83,4 @@ There are 3 bus itinerary feature classes- base, present, and future.
 |3|COST|LONG|   |    |Daily cost of parking at facility (in cents)|
 |4|SPACES|LONG|    |    |Number of parking spaces at facility|
 |5|ESTIMATE|SHORT|   |BINARY|If data is verified (0) or just an estimate (1)|
-|6|SCENARIO|TEXT|20|    |Scenarios park-n-ride lot will be used in|
+|6|SCENARIO|TEXT|20|    |Scenarios park-n-ride lot will be used in. Cannot be blank|
