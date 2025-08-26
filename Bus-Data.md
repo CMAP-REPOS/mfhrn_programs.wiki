@@ -15,6 +15,24 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
 |---|---|---|---|---|---|---|
 |1|TRANSIT_LINE🔑 |TEXT|6|    |    |CMAP unique bus run ID|
-|2|DESCRIPTION|TEXT|255|    |    |ROUTE_ID LONGNAME: DIRECTION TO TERMINAL|
+|2|DESCRIPTION|TEXT|255|    |    |Format - ROUTE_ID LONGNAME: DIRECTION TO TERMINAL|
 |3|MODE|TEXT|1|    |BUSMODE|Bus mode code|
 |4|VEHICLE_TYPE|TEXT|2|    |CTVEH|Bus vehicle type code|
+|5|HEADWAY|SHORT|    |    |Headway (minutes)|
+|6|SPEED|SHORT|    |    |Average speed (mph)|
+
+**These fields are specific to bus base/current**:
+
+|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
+|---|---|---|---|---|---|---|
+|7|ROUTE_ID|TEXT|5|    |     |Actual CTA/Pace route number|
+|8|LONGNAME|TEXT|50|    |    |CTA/Pace route name|
+|9|DIRECTION|TEXT|5|    |    |Cardinal direction of travel (NORTH/SOUTH/EAST/WEST)|
+|10|TERMINAL|TEXT|50|    |    |Name of bus destination|
+|11|START|LONG|    |    |    |Start time (seconds after midnight)|
+|12|STARTHOUR|SHORT|    |    |    |Hour of the day in which the run begins (0-23)|
+|13|AM_SHARE|DOUBLE|    |    |    |Proportion of run falling within the AM peak period|
+|14|FEEDLINE|TEXT|20|   |    |Unique ID based on raw GTFS data|
+
+
+
