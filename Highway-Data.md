@@ -6,8 +6,6 @@ A diagram of the highway data schema is shown below. Arrows show relationships b
 
 The nodes are defined by their unique node ID. 
 
-> [!IMPORTANT]  
-
 **For nodes, all of the fields are automatically calculated by the [[Maintain Highway Features]] tool, and no manual updates should be made on this feature class!**
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
