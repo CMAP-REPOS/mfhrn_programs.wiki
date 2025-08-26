@@ -18,8 +18,8 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 |2|DESCRIPTION|TEXT|255|    |Format - ROUTE_ID LONGNAME: DIRECTION TO TERMINAL|
 |3|MODE|TEXT|1|BUSMODE|Bus mode code|
 |4|VEHICLE_TYPE|TEXT|2|CTVEH|Bus vehicle type code|
-|5|HEADWAY|SHORT|    |    |Headway (minutes)|
-|6|SPEED|SHORT|    |    |Average speed (mph)|
+|5|HEADWAY|SHORT|    |POSITIVE|Headway (minutes)|
+|6|SPEED|SHORT|    |POSITIVE|Average speed (mph)|
 
 **These fields are specific to bus base/current and are derived from GTFS input**:
 
@@ -57,9 +57,9 @@ There are 3 bus itinerary feature classes- base, present, and future.
 |3|ITIN_A🔗|LONG|    |NODE|0|CMAP node number bus travels from|
 |4|ITIN_B🔗|LONG|    |NODE|0|CMAP node number bus travels to|
 |5|ABB🔗|TEXT|13|    |    |Unique link ID that bus travels on|
-|6|LAYOVER|SHORT|    |    |0|Layover time (minutes) applied to ITIN_B|
+|6|LAYOVER|SHORT|    |POSITIVE|0|Layover time (minutes) applied to ITIN_B|
 |7|DWELL_CODE|TEXT|1|DWELLCODE|0|Code for stops (corresponding Emme code), applied to ITIN_B|
-|8|ZONE_FARE|SHORT|    |    |0|Incremental zone fare in cents|
+|8|ZONE_FARE|SHORT|    |POSITIVE|0|Incremental zone fare in cents|
 |9|LINE_SERV_TIME|FLOAT|    |    |0|Itinerary segment travel time (minutes)|
 |10|TTF|TEXT|1|TTF|1|Emme transit time function code|
 |15|F_MEAS|DOUBLE|    |    |0|Percentage of route already passed at ITIN_A (0-100)|
@@ -69,7 +69,7 @@ There are 3 bus itinerary feature classes- base, present, and future.
 
 |#|NAME|TYPE|LENGTH|DOMAIN|DEFAULT|NOTE|
 |---|---|---|---|---|---|---|
-|11|LINK_STOPS|SHORT|   |   |0|Number of GTFS stops along link|
+|11|LINK_STOPS|SHORT|   |POSITIVE|0|Number of GTFS stops along link|
 |12|IMPUTED|TEXT|1|IMPUTED|0|Flag indicating segment was imputed by shortest path algorithm|
 |13|DEP_TIME|LONG|    |    |0|Time departing from ITIN_A (seconds since midnight)|
 |14|ARR_TIME|LONG|    |    |0|Time arriving to ITIN_B (seconds since midnight)|
