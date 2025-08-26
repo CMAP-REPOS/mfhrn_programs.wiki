@@ -86,7 +86,7 @@ Some roads are only open during a certain part of the day.
 |**5**|Peak/Shoulder|234678|
 
 
-### MODES
+### HWYMODE
 
 The field "MODES" is a 3-digit code. It's a combination of the mode (1-digit) and the truck restriction (2-digit). It describes what kind of vehicles are allowed on the link. 
 
