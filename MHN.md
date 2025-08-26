@@ -11,6 +11,6 @@ We can think of the MHN in two layers. Layer 1 is the highway layer, and Layer 2
     - `hwynet/hwynet_arc` and `hwynet/hwynet_node` determine the geometry (same as above)
     - `bus_base`, `bus_current`, and `bus_future` are the bus runs 
     - `bus_base_itin`, `bus_current_itin`, and `bus_future_itin` are the bus runs fitted to the geometry 
-    - `parknride` are Pace/CTA park-n-ride locations 
+    - `parknride` describes Pace/CTA park-n-ride locations 
 - [[MHN Coding]] - elaboration on the meaning of the coding in the MHN
 - [[MHN Analysis]] - additional analysis on the MHN
