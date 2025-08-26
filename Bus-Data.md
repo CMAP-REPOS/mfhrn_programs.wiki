@@ -8,7 +8,7 @@ As a refresher, the primary key🔑 for nodes is **NODE**, while the primary key
 
 ## Bus Runs (Polyline Feature Classes)
 
-There are 3 bus run feature classes- base, present, and future. The bus runs are defined by their CMAP unique bus run ID (Mode + 5-digit number, starting at 00000 for base, 50000 for current, and 99000 for future).
+There are 3 bus run feature classes- base, present, and future. The bus runs are defined by their CMAP unique bus run ID (Lowercase mode + 5-digit number, starting at 00000 for base, 50000 for current, and 99000 for future).
 
 **The fields in the following table are present for all 3 bus run feature classes.**
 
