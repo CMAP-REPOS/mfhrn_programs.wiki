@@ -76,6 +76,8 @@ There are 3 bus itinerary feature classes- base, present, and future.
 
 ## Park n Ride (Table)
 
+This table stores information about park-n-ride locations serving Pace and CTA bus riders.
+
 |#|NAME|TYPE|LENGTH|DOMAIN|NOTE|
 |---|---|---|---|---|---|
 |1|FACILITY|TEXT|255|    |Name of park-n-ride facility|
