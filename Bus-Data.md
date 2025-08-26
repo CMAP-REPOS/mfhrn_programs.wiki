@@ -66,3 +66,9 @@ There are 3 bus itinerary feature classes- base, present, and future.
 |10|TTF|TEXT|1|TTF|Emme transit time function code|
 |15|F_MEAS|DOUBLE|    |    |Percentage of route already passed at ITIN_A (0-100)|
 |16|T_MEAS|DOUBLE|    |    |Percentage of route already passed at ITIN_B (0-100)|
+
+**These fields are specific to bus base/current and are derived from GTFS input**:
+
+|#|NAME|TYPE|LENGTH|DOMAIN|NOTE|
+|---|---|---|---|---|---|
+|11|LINK_STOPS|SHORT| 
