@@ -69,4 +69,7 @@ There are 3 bus itinerary feature classes- base, present, and future.
 
 |#|NAME|TYPE|LENGTH|DOMAIN|NOTE|
 |---|---|---|---|---|---|
-|11|LINK_STOPS|SHORT|   |Number of GTFS stops along link|
+|11|LINK_STOPS|SHORT|   |   |Number of GTFS stops along link|
+|12|IMPUTED|TEXT|1|IMPUTED|Flag indicating segment was imputed by shortest path algorithm|
+|13|DEP_TIME|LONG|    |    |Time departing from ITIN_A (seconds since midnight)|
+|14|ARR_TIME|LONG|    |    |Time arriving to ITIN_B (seconds since midnight)|
