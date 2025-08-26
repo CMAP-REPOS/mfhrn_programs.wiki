@@ -30,7 +30,7 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 |9|DIRECTION|TEXT|5|Cardinal direction of travel (NORTH/SOUTH/EAST/WEST)|
 |10|TERMINAL|TEXT|50|Name of bus destination|
 |11|START|LONG|    |Start time (seconds after midnight)|
-|12|STARTHOUR|SHORT|    |Hour of the day in which the run begins (0-23)|
+|12|STARTHOUR|SHORT|HOUR|Hour of the day in which the run begins (0-23)|
 |13|AM_SHARE|DOUBLE|    |Proportion of run falling within the AM peak period|
 |14|FEEDLINE|TEXT|20|Unique ID based on raw GTFS data|
 
@@ -76,3 +76,8 @@ There are 3 bus itinerary feature classes- base, present, and future.
 
 ## Park n Ride (Table)
 
+|#|NAME|TYPE|LENGTH|DOMAIN|NOTE|
+|---|---|---|---|---|---|
+|1|FACILITY|TEXT|255|    |Name of park-n-ride facility|
+|2|NODE🔗|LONG|    |NODE|CMAP node number|
+|3|COST|LONG|   |    |Daily cost of parking at facility (in cents)|
