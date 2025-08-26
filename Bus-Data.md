@@ -14,7 +14,7 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 
 |#|NAME|TYPE|LENGTH|DOMAIN|NOTE|
 |---|---|---|---|---|---|
-|1|TRANSIT_LINE🔑 |TEXT|6|    |CMAP unique bus run ID|
+|1|**TRANSIT_LINE**🔑 |TEXT|6|    |CMAP unique bus run ID|
 |2|DESCRIPTION|TEXT|255|    |Format - ROUTE_ID LONGNAME: DIRECTION TO TERMINAL|
 |3|MODE|TEXT|1|BUSMODE|Bus mode code|
 |4|VEHICLE_TYPE|TEXT|2|CTVEH|Bus vehicle type code|
@@ -52,8 +52,8 @@ There are 3 bus itinerary feature classes- base, present, and future.
 
 |#|NAME|TYPE|LENGTH|DOMAIN|NOTE|
 |---|---|---|---|---|---|
-|1|TRANSIT_LINE🔑🔗|TEXT|6|    |CMAP unique bus run ID|
-|2|ITIN_ORDER🔑|LONG|    |    |Order number of bus segment in itinerary, beginning with 1|
+|1|**TRANSIT_LINE**🔑🔗|TEXT|6|    |CMAP unique bus run ID|
+|2|**ITIN_ORDER**🔑|LONG|    |    |Order number of bus segment in itinerary, beginning with 1|
 |3|ITIN_A🔗|LONG|    |NODE|CMAP node number bus travels from|
 |4|ITIN_B🔗|LONG|    |NODE|CMAP node number bus travels to|
 |5|ABB🔗|TEXT|13|    |Unique link ID that bus travels on|
@@ -69,4 +69,4 @@ There are 3 bus itinerary feature classes- base, present, and future.
 
 |#|NAME|TYPE|LENGTH|DOMAIN|NOTE|
 |---|---|---|---|---|---|
-|11|LINK_STOPS|SHORT| 
+|11|LINK_STOPS|SHORT|   |Number of GTFS stops along link|
