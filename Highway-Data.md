@@ -46,7 +46,7 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |23|SIGIC|SHORT|    |0|BINARY|Y|Signal interconnect flag|
 |24|CLTL|SHORT|    |0|BINARY|Y|Bi-directional continuous left turn flag|
 |25|RRGRADECROSS|SHORT|    |0|BINARY|Y|At-grade railroad crossing flag|
-|26|TOLLDOLLARS|TEXT|255|-|    |Y| Toll amount ($)|
+|26|TOLLDOLLARS|TEXT|255|-|    |Y| Toll amount ($), "-" indicates zero toll|
 |27|MODES|TEXT|3|0|HWYMODE|Y|Modes permitted on link|
 |28|VCLEARANCE|SHORT|    |0|VCLEARANCE|Y|Overhead clearance (inches), 999 = ? above 162|
 |29|NHSIC|SHORT|    |0|BINARY|    |National Highway System intermodal connector flag|
