@@ -42,14 +42,14 @@ While physically, a road does not change throughout the day, the attributes of a
 
 |TOD|Description|
 |---|---|
-|**1**|Overnight: 8PM - 6AM|
-|**2**|AM start shoulder: 6AM - 7AM|
-|**3**|AM peak: 7AM - 9AM|
-|**4**|AM end shoulder: 9AM - 10AM|
-|**5**|Midday: 10AM - 2PM|
-|**6**|PM start shoulder: 2PM - 4PM|
-|**7**|PM peak: 4PM - 6PM|
-|**8**|PM end shoulder: 6PM - 8PM|
+|**1**|Overnight: 8 PM - 6 AM|
+|**2**|AM start shoulder: 6 AM - 7 AM|
+|**3**|AM peak: 7 AM - 9 AM|
+|**4**|AM end shoulder: 9 AM - 10 AM|
+|**5**|Midday: 10 AM - 2 PM|
+|**6**|PM start shoulder: 2 PM - 4 PM|
+|**7**|PM peak: 4 PM - 6 PM|
+|**8**|PM end shoulder: 6 PM - 8 PM|
 
 Several domains are coded into the MHN to specifically control for the link attributes. A few of these domains are expounded on below.
 
