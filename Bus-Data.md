@@ -18,7 +18,7 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 |2|DESCRIPTION|TEXT|255|    |Description of bus route, for base/current formatted ROUTE_ID LONGNAME: DIRECTION TO TERMINAL|
 |3|MODE|TEXT|1|BUSMODE|Bus mode code|
 |4|VEHICLE_TYPE|TEXT|2|CTVEH|Bus vehicle type code|
-|5|HEADWAY|SHORT|    |POSITIVE|Headway (minutes)|
+|5|HEADWAY|SHORT|    |POSITIVE|Headway (minutes) - represents length of TOD period that this run fits into|
 |6|SPEED|SHORT|    |POSITIVE|Average speed (mph)|
 
 **These fields are specific to bus base/current and are derived from GTFS input**:
