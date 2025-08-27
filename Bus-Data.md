@@ -21,7 +21,7 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 |5|HEADWAY|SHORT|    |POSITIVE|Headway (minutes) - see note below table|
 |6|SPEED|SHORT|    |POSITIVE|Average speed (mph)|
 
-Headway: For base/current runs, the headway describes the length of the TOD period that the run falls into. For example, if it's TOD 1 (8 PM - 6 AM), then the headway is 10 hours, or 600 minutes. The actual headway (duration of time between buses) is calculated later. However, for future runs, the headway is the actual headway. 
+For base/current runs, HEADWAY describes the length of the TOD period that the run falls into. For example, if it's TOD 1 (8 PM - 6 AM), then the headway is 10 hours, or 600 minutes. The actual headway (duration of time between buses) is calculated later. However, for future runs, HEADWAY describes the actual headway. 
 
 **These fields are specific to bus base/current and are derived from GTFS input**:
 
