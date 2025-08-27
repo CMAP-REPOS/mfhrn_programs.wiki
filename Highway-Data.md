@@ -108,4 +108,4 @@ Fields which start with **ADD**: When a link is modified (action 1) or added (ac
 
 Fields which start with **CHANGE**: Since the default value of the link field is "-", it acts a little differently than **NEW**. When a link is modified (action 1) or added (action 4), the link field will change only if that project field is not set to 0. 
 
-Note: the need for ADD and CHANGE arises from the issue of project coding being unable to differentiate between 0 (no change) and 0 (set to zero). 
+Note: the need for **ADD** and **CHANGE** arises from the issue of project coding being unable to differentiate between 0 (no change) and 0 (set to zero). 
