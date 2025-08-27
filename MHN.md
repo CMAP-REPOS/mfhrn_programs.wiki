@@ -1,4 +1,4 @@
-This page is an update of [MHN Wiki Page](http://wiki.cmap.local/mediawiki/index.php/MHN). The diagram from that page shows the schema of the MHN. 
+This page is an update of [MHN Wiki Page](http://wiki.cmap.local/mediawiki/index.php/MHN). The diagram (credit: Noel Peterson) from that page shows the schema of the MHN. 
 
 ![A diagram of the schema of the MHN](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/mhn_schema.png)
 
