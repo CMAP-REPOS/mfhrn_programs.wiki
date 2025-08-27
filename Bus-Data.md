@@ -18,8 +18,10 @@ There are 3 bus run feature classes- base, present, and future. The bus runs are
 |2|DESCRIPTION|TEXT|255|    |Description of bus route, for base/current formatted ROUTE_ID LONGNAME: DIRECTION TO TERMINAL|
 |3|MODE|TEXT|1|BUSMODE|Bus mode code|
 |4|VEHICLE_TYPE|TEXT|2|CTVEH|Bus vehicle type code|
-|5|HEADWAY|SHORT|    |POSITIVE|Headway (minutes) - represents length of TOD period that this run fits into|
+|5|HEADWAY|SHORT|    |POSITIVE|Headway (minutes)*|
 |6|SPEED|SHORT|    |POSITIVE|Average speed (mph)|
+
+*For base/current runs, the headway describes the length of the TOD period that the run falls into. For example, if it's TOD 1 (8 PM - 6 AM), then the headway is 10 hours, or 600 minutes. The actual headway (duration of time between buses) is calculated later. However, for future runs, the headway is the actual headway. 
 
 **These fields are specific to bus base/current and are derived from GTFS input**:
 
