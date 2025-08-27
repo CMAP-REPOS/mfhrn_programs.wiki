@@ -46,7 +46,7 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |23|SIGIC|SHORT|    |0|BINARY|Y|Signal interconnect flag|
 |24|CLTL|SHORT|    |0|BINARY|Y|Bi-directional continuous left turn flag|
 |25|RRGRADECROSS|SHORT|    |0|BINARY|Y|At-grade railroad crossing flag|
-|26|TOLLDOLLARS|TEXT|255|0|    |Y| Toll amount ($)|
+|26|TOLLDOLLARS|TEXT|255|-|    |Y| Toll amount ($)|
 |27|MODES|TEXT|3|0|HWYMODE|Y|Modes permitted on link|
 |28|VCLEARANCE|SHORT|    |0|VCLEARANCE|Y|Overhead clearance (inches), 999 = ? above 162|
 |29|NHSIC|SHORT|    |0|BINARY|    |National Highway System intermodal connector flag|
@@ -106,7 +106,4 @@ Fields which start with **NEW**: When a link is modified (action 1), the link fi
 
 Fields which start with **ADD**: When a link is modified (action 1) or added (action 4), the link field will have that project field value added to it. 
 
-Fields which start with **CHANGE**: 
-
-- **CHANGE_PARKRES1 & 2**: Since the default value of the link field is "-", it acts a little differently than **NEW**. When a link is modified (action 1) or added (action 4), the link field will change only if that project field is not set to 0. 
-- **CHANGE_TOLLDOLLARS**: Same behavior as **NEW**, except to change a tolled link to a non-tolled link, write "setzero" in the project field. 
+Fields which start with **CHANGE**: Since the default value of the link field is "-", it acts a little differently than **NEW**. When a link is modified (action 1) or added (action 4), the link field will change only if that project field is not set to 0. 
