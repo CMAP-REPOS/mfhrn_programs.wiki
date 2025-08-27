@@ -43,7 +43,7 @@ Note: for base/current runs, HEADWAY describes the length of the TOD period that
 |7|SCENARIO|TEXT|10|    |Scenarios bus line will be used in (ex. 234)|
 |8|REPLACE|TEXT|50|    |MODE-ROUTE_ID (s) which will be replaced by the future project, separated by colons. Only affects specified TOD|
 |9|REROUTE|TEXT|50|    |MODE-ROUTE_ID (s) which will be rerouted by the future project, separated by colons. Only affects specified TOD|
-|10|TOD|TEXT|10|0|Text string of affected time periods|
+|10|TOD|TEXT|10|0|Text string of affected time periods (0 indicates all)|
 |11|NOTES|TEXT|50|    |Optional additional information (such as TIPID)|
 
 ## Bus Itineraries (Tables)
