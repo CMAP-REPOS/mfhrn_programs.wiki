@@ -17,8 +17,7 @@ Rectangles with rounded corners indicate feature classes (located in the hwynet 
 |9|**bus_current_itin**|Table|
 |10|**bus_future_itin**|Table|
 
-FC = Feature Class
-RC = Relationship Class
+(FC = Feature Class, RC = Relationship Class)
 
 We can think of the MHN in two layers. Layer 1 is the highway layer, and Layer 2 is the bus layer which is built on top of the highway layer. Logically, a road is a road no matter what, but a bus route is determined by the roads the bus can drive on. We want the schema to reflect this. 
 
