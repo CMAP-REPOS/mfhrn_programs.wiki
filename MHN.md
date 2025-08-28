@@ -1,6 +1,8 @@
-This page is an update of [MHN Wiki Page](http://wiki.cmap.local/mediawiki/index.php/MHN). The diagram (credit: Noel Peterson) from that page shows the schema of the MHN. 
+This page is an update of [MHN Wiki Page](http://wiki.cmap.local/mediawiki/index.php/MHN).
 
 ![A diagram of the schema of the MHN](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/mhn_schema.png)
+
+Rectangles with rounded corners indicate feature classes (located in the hwynet dataset), rectangles with sharp corners indicate tables, solid lines indicate relationship classes, and dashed lines indicate logical connections. 
 
 |#|Name|Data Type|Description|
 |---|---|---|---|
