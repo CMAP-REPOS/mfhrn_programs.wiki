@@ -2,8 +2,6 @@ Here, the base links and nodes will be checked, along with the project feature c
 
 ![A diagram showing what check_hwy_fcs() checks.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/check_hwy1.png)
 
-The data which is being checked for integrity is colored orange in the diagram above. 
-
 ## Nodes
 
 - **Each NODE ID must be unique**- nodes cannot share IDs. 
