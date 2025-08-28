@@ -6,18 +6,16 @@ Rectangles with rounded corners indicate feature classes (located in the hwynet 
 
 |#|Name|Data Type|#|Name|Data Type|
 |---|---|---|---|---|---|
-|1|**hwynet_node**|Point FC|11|**parknride**|Table|
-|2|**hwynet_link**|Line FC|12|**rel_hwyproj_to_coding**|Composite RC| 
-|3|**hwyproj**|Line FC|13|**rel_arcs_to_hwyproj_coding**|Simple RC|
-|4|**hwyproj_coding**|Table|14|**rel_bus_base_to_itin**|Composite RC|
-|5|**bus_base**|Line FC|15|**rel_bus_current_to_itin**|Composite RC|
-|6|**bus_current**|Line FC|16|**rel_bus_future_to_itin**|Composite RC|
-|7|**bus_future**|Line FC|17|**rel_arcs_to_bus_base_itin**|Simple RC|
+|1|**hwynet_node**|Point Feature Class|11|**parknride**|Table|
+|2|**hwynet_link**|Line Feature Class|12|**rel_hwyproj_to_coding**|Composite Relationship Class| 
+|3|**hwyproj**|Line Feature Class|13|**rel_arcs_to_hwyproj_coding**|Simple Relationship Class|
+|4|**hwyproj_coding**|Table|14|**rel_bus_base_to_itin**|Composite Relationship Class|
+|5|**bus_base**|Line Feature Class|15|**rel_bus_current_to_itin**|Composite Relationship Class|
+|6|**bus_current**|Line Feature Class|16|**rel_bus_future_to_itin**|Composite Relationship Class|
+|7|**bus_future**|Line Feature Class|17|**rel_arcs_to_bus_base_itin**|Simple Relationship Class|
 |8|**bus_base_itin**|Table|
 |9|**bus_current_itin**|Table|
 |10|**bus_future_itin**|Table|
-
-(FC = Feature Class, RC = Relationship Class)
 
 We can think of the MHN in two layers. Layer 1 is the highway layer, and Layer 2 is the bus layer which is built on top of the highway layer. Logically, a road is a road no matter what, but a bus route is determined by the roads the bus can drive on. We want the schema to reflect this. 
 
