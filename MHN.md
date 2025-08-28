@@ -12,7 +12,7 @@ Rectangles with rounded corners indicate feature classes (located in the hwynet 
 |4|**hwyproj_coding**|Table|14|**rel_bus_base_to_itin**|Composite Relationship Class|
 |5|**bus_base**|Line Feature Class|15|**rel_bus_current_to_itin**|Composite Relationship Class|
 |6|**bus_current**|Line Feature Class|16|**rel_bus_future_to_itin**|Composite Relationship Class|
-|7|**bus_future**|Line Feature Class|17|**rel_arcs_to_bus_base_itin|Simple Relationship Class|
+|7|**bus_future**|Line Feature Class|17|**rel_arcs_to_bus_base_itin**|Simple Relationship Class|
 |8|**bus_base_itin**|Table|
 |9|**bus_current_itin**|Table|
 |10|**bus_future_itin**|Table|
