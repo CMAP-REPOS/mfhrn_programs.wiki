@@ -6,6 +6,11 @@ Rectangles with rounded corners indicate feature classes (located in the hwynet 
 
 |#|Name|Data Type|Description|
 |---|---|---|---|
+|1|hwynet_node|Point Feature Class|Highway nodes|
+|2|hwynet_link|Line Feature Class|Highway links|
+|3|hwyproj|Line Feature Class|Transportation Improvement Program (TIP) projects|
+|4|hwyproj_coding|Table|TIP project coding on highway links| 
+
 
 We can think of the MHN in two layers. Layer 1 is the highway layer, and Layer 2 is the bus layer which is built on top of the highway layer. Logically, a road is a road no matter what, but a bus route is determined by the roads the bus can drive on. We want the schema to reflect this. 
 
