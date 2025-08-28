@@ -6,16 +6,16 @@ Rectangles with rounded corners indicate feature classes (located in the hwynet 
 
 |#|Name|Data Type|#|Name|Data Type|
 |---|---|---|---|---|---|
-|1|**hwynet_node**|Point FC|11|**parknride**|Table|
-|2|**hwynet_link**|Line FC|12|**rel_hwyproj_to_coding**|Composite RC| 
-|3|**hwyproj**|Line FC|13|**rel_arcs_to_hwyproj_coding**|Simple RC|
-|4|**hwyproj_coding**|Table|14|**rel_bus_base_to_itin**|Composite RC|
-|5|**bus_base**|Line FC|15|**rel_bus_current_to_itin**|Composite RC|
-|6|**bus_current**|Line FC|16|**rel_bus_future_to_itin**|Composite RC|
-|7|**bus_future**|Line FC|17|**rel_arcs_to_bus_base_itin**|Simple RC|
-|8|**bus_base_itin**|Table|18|**rel_arcs_to_bus_current_itin**|Simple RC|
-|9|**bus_current_itin**|Table|19|**rel_arcs_to_bus_future_itin**|Simple RC|
-|10|**bus_future_itin**|Table|20|**rel_nodes_to_parknride**|Simple RC|
+|1|**hwynet_node**|FC- Point|11|**parknride**|Table|
+|2|**hwynet_link**|FC- Line|12|**rel_hwyproj_to_coding**|RC- Composite| 
+|3|**hwyproj**|FC- Line|13|**rel_arcs_to_hwyproj_coding**|RC- Simple|
+|4|**hwyproj_coding**|Table|14|**rel_bus_base_to_itin**|RC- Composite|
+|5|**bus_base**|FC- Line|15|**rel_bus_current_to_itin**|RC- Composite|
+|6|**bus_current**|FC- Line|16|**rel_bus_future_to_itin**|RC- Composite|
+|7|**bus_future**|FC- Line|17|**rel_arcs_to_bus_base_itin**|RC- Simple|
+|8|**bus_base_itin**|Table|18|**rel_arcs_to_bus_current_itin**|RC- Simple|
+|9|**bus_current_itin**|Table|19|**rel_arcs_to_bus_future_itin**|RC- Simple|
+|10|**bus_future_itin**|Table|20|**rel_nodes_to_parknride**|RC- Simple|
 
 (FC = feature class, RC = relationship class)
 
