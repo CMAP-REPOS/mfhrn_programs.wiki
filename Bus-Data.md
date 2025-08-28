@@ -1,4 +1,4 @@
-A diagram of the bus data schema is shown below. Arrows show relationships between data.
+A diagram of the MHN is shown below, with data unrelated to buses grayed out. 
 
 ![A diagram showing the bus data relationships.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/bus_data.png)
 
