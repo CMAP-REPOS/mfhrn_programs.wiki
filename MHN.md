@@ -13,8 +13,8 @@ Rectangles with rounded corners indicate feature classes (located in the hwynet 
 |5|**bus_base**|Line Feature Class|15|**rel_bus_current_to_itin**|Composite Relationship Class|
 |6|**bus_current**|Line Feature Class|16|**rel_bus_future_to_itin**|Composite Relationship Class|
 |7|**bus_future**|Line Feature Class|17|**rel_arcs_to_bus_base_itin**|Simple Relationship Class|
-|8|**bus_base_itin**|Table|
-|9|**bus_current_itin**|Table|
+|8|**bus_base_itin**|Table|18|**rel_arcs_to_bus_current_itin**|Simple Relationship Class|
+|9|**bus_current_itin**|Table|19|**rel_arcs_to_bus_future_itin**|Simple Relationship Class|
 |10|**bus_future_itin**|Table|
 
 We can think of the MHN in two layers. Layer 1 is the highway layer, and Layer 2 is the bus layer which is built on top of the highway layer. Logically, a road is a road no matter what, but a bus route is determined by the roads the bus can drive on. We want the schema to reflect this. 
