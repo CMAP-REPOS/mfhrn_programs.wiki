@@ -6,8 +6,8 @@ Rectangles with rounded corners indicate feature classes (located in the hwynet 
 
 |#|Name|Data Type|
 |---|---|---|
-|1|**hwynet_node**|Point Feature Class|
-|2|**hwynet_link**|Line Feature Class|
+|1|**hwynet_node**|Point Feature Class|11|**parknride**|Table|
+|2|**hwynet_link**|Line Feature Class|12|
 |3|**hwyproj**|Line Feature Class|
 |4|**hwyproj_coding**|Table|
 |5|**bus_base**|Line Feature Class|
