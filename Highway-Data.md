@@ -1,4 +1,4 @@
-A diagram of the highway data schema is shown below. Arrows show relationships between data. 
+A diagram of the MHN is shown below, with bus-specific data grayed out. 
 
 ![A diagram showing the highway data relationships.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/highway_data.png)
 
