@@ -1,4 +1,4 @@
-The HN module refers to modules/HN.py. This file contains the HighwayNetwork class, which describes the attributes and methods for a HighwayNetwork object. It is meant to work ONLY with highway data. It does not contain functionality for working with bus data. 
+The HN module refers to modules/HN.py. This file contains the HighwayNetwork class, which describes the attributes and methods for a HighwayNetwork object. It is meant to work ONLY with [[highway data]]. It does not contain functionality for working with [[bus data]]. 
 
 ## Attributes
 
