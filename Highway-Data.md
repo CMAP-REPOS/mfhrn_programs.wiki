@@ -104,10 +104,8 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 
 Fields which start with **NEW**: When a link is modified (action 1), the link field will change only if that project field is not set to 0. When a link is added (action 4), the link will become that project field value no matter what. 
 
-(NEW_VCLEARANCE and NEW_TOLLDOLLARS is special in that putting the value of -1 sets the corresponding field to 0.) 
+**(The fields NEW_VCLEARANCE and NEW_TOLLDOLLARS are special in that putting the value of -1 sets the corresponding field to 0.)**
 
 Fields which start with **ADD**: When a link is modified (action 1) or added (action 4), the link field will have that project field value added to it. 
 
 Fields which start with **CHANGE**: Since the default value of the link field is "-", it acts a little differently than **NEW**. When a link is modified (action 1) or added (action 4), the link field will change only if that project field is not set to 0. 
-
-Note: the need for **ADD** and **CHANGE** arises from the issue of project coding being unable to differentiate between 0 (no change) and 0 (set to zero). 
