@@ -102,7 +102,7 @@ The project coding gets its TIPID values from the projects and its ABB values fr
 |25|NEW_MODES|TEXT|3|0|HWYMODE|New modes permitted on link|
 |26|NEW_VCLEARANCE|SHORT|    |0|VCLEARANCE|Overhead clearance (inches), 999 = ? above 162|
 
-Fields which start with **NEW**: When a link is modified (action 1), the link field will change only if that project field is not set to 0. When a link is added (action 4), the link will become that project field value no matter what. 
+Fields which start with **NEW**: When a link is modified (action 1), the link field will change only if that project field is not set to 0. When a link is added (action 4), the link will become that project field value no matter what. (NEW_VCLEARANCE is special in that putting the value of -1 sets it to 0.) 
 
 Fields which start with **ADD**: When a link is modified (action 1) or added (action 4), the link field will have that project field value added to it. 
 
