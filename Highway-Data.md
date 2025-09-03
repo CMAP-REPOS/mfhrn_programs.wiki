@@ -64,6 +64,8 @@ In order to allow the toll to change during the day, the toll can be either save
 
 The projects are defined by their unique TIPID. 
 
+**TIPID and COMPLETION_YEAR do not allow null values.**
+
 |#|NAME|TYPE|LENGTH|DEFAULT|NOTE|
 |---|---|---|---|---|---|
 |1|**TIPID**🔑|TEXT|10|    |TIP project ID (in the format 00-00-0000)|
