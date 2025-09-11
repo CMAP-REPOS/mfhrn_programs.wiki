@@ -30,7 +30,7 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 
 |#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|PROJ|NOTE|
 |---|---|---|---|---|---|---|---|
-|1 & 2|ANODE & BNODE🔗|LONG|   |0|NODE|   |"From" and "To" node IDs|
+|1 & 2|ANODE & BNODE🔗|LONG|   |    |NODE|   |"From" and "To" node IDs|
 |3|BASELINK|TEXT|1|0|BASELINK|Y|Regular vs skeleton link|
 |4|**ABB**🔑|TEXT|13|   |   |Y|Link identifier (ANODE-BNODE-BASELINK)|
 |5|ROADNAME|TEXT|50|   |   |   |Name of road as string|
