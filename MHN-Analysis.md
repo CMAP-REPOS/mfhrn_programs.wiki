@@ -21,28 +21,11 @@ The projects consist of an action code being applied to a base link. The project
 ![A graphic describing the project action codes](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/action_codes.png)
 
 - **Action Code 1: Modify** - a regular link becomes a regular link with different attributes. 
-- **Action Code 2: Replace** - a skeleton link becomes a regular link.  
 - **Action Code 3: Delete** - a regular link becomes a skeleton link. 
 - **Action Code 4: Add** - a skeleton link becomes a regular link. 
 
 If you think about the action codes like this, being applied to a number of links, then the **total number of links does not change**. Each link is either in a state of 0 or 1, and only the state changes. However, the state is only allowed to change once. For example, it can't go from a regular link to a skeleton link, then back to a regular link. 
 
-In the project table, only regular links (ABB ending with 1) are allowed to have action codes 1 and 3 applied to them; conversely, action codes 1 and 3 are only allowed to be applied to regular links. Only skeleton links (ABB ending with 0) are allowed to have action codes 2 and 4 applied to them; conversely, action codes 2 and 4 are only allowed to be applied to skeleton links. 
+In the project table, only regular links (ABB ending with 1) are allowed to have action codes 1 and 3 applied to them; conversely, action codes 1 and 3 are only allowed to be applied to regular links. Only skeleton links (ABB ending with 0) are allowed to have action code 4 applied to them; conversely, action code 4 is only allowed to be applied to skeleton links. 
 
 Since any project can become discontinued, **projects are independent from each other**. The action code is reflected on how it will change the base link, and no project builds on information from another project. 
-
-## 2 vs. 4
-
-In the diagram, 2 and 4 both do the same thing, changing a skeleton link to a regular link. 
-
-However, in the MHN wiki, 2 is defined as "replace" while 4 is defined as "add." 
-
-> Action code 2 is used when new links replace an old link without any change in its attributes (such as when a new intersection is introduced into the network). This action code requires that replace_anode and replace_bnode are filled in; these represent the nodes of the link where the attributes will be drawn from.
-
-> Action code 4 is applied to new links (skeleton links), which have no attributes except miles and directions.
-
-
-Action code 2 is special, because while action codes 1, 3, and 4 only depend on 1 link, action code 2 involves 2 links. Action code takes the attributes of 1 link and applies them to another link, so there are a few situations to consider. For example, if action code 2 is being applied to link A, taking the attributes from link B: 
-
-- Very often, link B would be deleted (action code 3), in the spirit of replacement. However, there are a few cases where B is not also deleted. 
-- Link A has no way of knowing what happened to link B before. For example, if somebody intended to replace link B in its 2015 state, but a change was made to link B in 2017 and the replacement was applied in 2018, then link A would use these new attributes instead.  
