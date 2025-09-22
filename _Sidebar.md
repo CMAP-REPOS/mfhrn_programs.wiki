@@ -10,7 +10,7 @@
 - [[Scripts]]
   - [[1_travel (scripts)]]
     - [[HN Module]]
-    - [[EN1 Module]]
+    - [[ETN Module]]
   - [[2_freight (scripts)]]
     - [[FN Module]]
 - [[CS Concepts]]
