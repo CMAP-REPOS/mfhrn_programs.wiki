@@ -18,7 +18,7 @@ The base year is the year before any project is applied. All the regular links a
 
 The projects consist of an action code being applied to a base link. The project table is well maintained as long as the project hasn't been discontinued (completion year 9999). With my expanded definition of a skeleton link, we can represent the action codes as this: 
 
-![A graphic describing the project action codes](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/action_codes.jpg)
+![A graphic describing the project action codes](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/action_codes.png)
 
 - **Action Code 1: Modify** - a regular link becomes a regular link with different attributes. 
 - **Action Code 2: Replace** - a skeleton link becomes a regular link.  
