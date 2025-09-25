@@ -20,10 +20,9 @@ Special care is given to links with potential for duplication. If both ANODE-BNO
 
 Any violation of these will result in the USE field being set to 0. 
 
-- **Certain fields should only have integer values:** due to ACTION_CODE, NEW_DIRECTIONS, NEW_TYPE1&2, NEW_AMPM1&2, and MODES being stored as TEXT fields in the table, there aren't technical restrictions on what can be written. However, logically, they must be able to be converted to a integer. 
 - **Each TIPID must reference a project in the hwyproj table.**
 - **Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class.**
-- **Rows must have values within a certain range:** see table at the end of the section. 
+- **Rows must not violate domains**: all attributes must conform to the domains described in [[Highway Data]]. 
 - **Skeleton links must have either action 2 or 4 applied to them:** conversely, regular links must have either action 1 or 3 applied to them.
 - **REP_ANODE + REP_BNODE should only be filled in for ACTION_CODE =  2.**
 - **Links with ACTION_CODE = 2 and 3 must have all 0s:** there cannot be unusable attribute values on replace links (ACTION_CODE = 2) or delete links (ACTION_CODE = 3). 
