@@ -41,8 +41,4 @@ Finally, a violation of these will result in warnings:
 A violation of these will result in warnings:
 
 - **Links which have multiple actions applied on it in one year should be reviewed:** for example, if a link has 2 actions applied in 2028, where one action sets the # of lanes to 2 and the other sets it to 3, this conflict should be resolved. 
-- **If a skeleton link does not have any project associated with it, this should be reviewed:** these 'dead' skeleton links 
-
-Note: it is possible for a row to have both of these warnings. Unfortunately, there is only room for 1 warning in the "PROCESS_NOTES" field.
-
-TODO: add a warning if there are multiple actions on 1 link in the same year. 
+- **If a skeleton link does not have any project associated with it, this should be reviewed:** these 'dead' skeleton links are marked in the highway link feature class. 
