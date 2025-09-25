@@ -18,7 +18,7 @@ At the end of this stage, if there are violations, the program will be crashed.
 
 ### Link Check
 
-- **ANODE and BNODE must be present in the node feature class:** A link must have valid end nodes. 
+- **ANODE and BNODE must be present in the node feature class:** a link must have valid end nodes. 
 - **ABB must be equal to ANODE-BNODE-BASELINK.**
 - **Links which share two common nodes must have DIRECTIONS == 1:** if link i is ANODE-BNODE and link j is BNODE-ANODE, then both i and j must have DIRECTIONS == 1.
 - **Rows must not violate domains:** all attributes must conform to the domains described in [[Highway Data]]. 
@@ -28,5 +28,8 @@ At the end of this stage, if there are violations, the program will be crashed.
 - **Regular links with DIRECTIONS = 1 or 2 should not have unusable 2 attributes filled in:** TYPE2, AMPM2, POSTEDSPEED2, THRULANES2, THRULANEWIDTH2, PARKLANES2, and BUSLANES2 should all be 0. 
 - **Regular links with DIRECTIONS = 1 should not have PARKRES2 filled in.**
 - **Regular links with DIRECTIONS = 3 should have all required 2 fields filled in:** TYPE2, AMPM2, THRULANES2, and THRULANEWIDTH2 should all be filled in. TYPE2 will determine whether POSTEDSPEED2 is required. 
+- **PARKRES1 and PARKRES2 should not be 0:" 0 is reserved for the coding table and means no change.
+- **VCLEARANCE should not be negative:" -1 is reserved as a value for the coding table which means "set to 0." 
+- **TOLLDOLLARS should be valid:" it should either be a decimal or a string of 8 decimals representing the 8 TODs. 
 
 TODO: check for connectivity
