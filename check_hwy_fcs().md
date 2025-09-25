@@ -8,10 +8,16 @@ Here, the base links and nodes will be checked, along with the project feature c
 - **ANODE-BNODE combos must be unique**- checks `hwynet\hwynet_arc`. One link cannot have ABB ANODE-BNODE-0 and another link ABB ANODE-BNODE-1. A link must have a unique ANODE-BNODE combo, and it must be in only 1 state (regular or existing). 
 - **TIPIDs must be unique** - checks `hwynet\hwyproj`. A TIPID must uniquely define a project.
 
+At the end of this stage, if there are violations, the program will be crashed. 
 
-## Links
+## Individual Row Check
+
+### Node Check 
 
 - **ANODE and BNODE must be present in the node feature class** - A link must have valid end nodes. 
+
+### Link Check
+
 - **Nodes must not be disconnected** - if a node does not appear as the ANODE or BNODE of any link, then it is disconnected. 
 - **Links which share two common nodes must have DIRECTIONS == 1**: if link i is ANODE-BNODE and link j is BNODE-ANODE, then both i and j must have DIRECTIONS == 1.
 
