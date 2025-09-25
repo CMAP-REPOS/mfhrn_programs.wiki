@@ -40,9 +40,7 @@ These are the building blocks for the rest of the scripts. There are 6 main meth
 
 ![A diagram of the methods of the HN module.  ](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/hn_methods.png)
 
-The diagram above describes the order which the methods should be called if you are building your own script. Order is important: you MUST start at 1 (generating the base year) no matter what. Even if you already have the output folder created, the HN object will not have the correct attributes if you don't start there. 
-
-For example, to get to 4 (checking the highway project table), you can either do 1-2-4 or 1-2-3-4. As long as your script takes a valid path, it works. 
+The diagram above describes the order which the methods should be called if you are building your own script. Order is important, as the HN object changes as the methods are called. For example, to get to 4 (checking the highway project table), you can either do 1-2-4 or 1-2-3-4. If you're starting anywhere besides [[create_base_hwy()]], be careful to ensure that the HN attributes are set correctly beforehand. 
 
 ### Helper Methods
 
