@@ -16,11 +16,11 @@ input
 
 To run this script, you must have a copy of the MHN as MHN.gdb.
 
-If you just want to check the integrity of the project table, you do not need import_hwyproj_coding.xlsx. 
+If you just want to check the integrity of the project table, you do not need import_hwyproj_coding.xlsx. In the diagram below, '3' will be skipped. 
 
-excel file called import_hwyproj_coding.xlsx. The excel file will contain the project coding which will be imported. 
+If you do want to import new project coding, you must have an excel file called import_hwyproj_coding.xlsx. This excel file must have 28 columns: tipid, anode, bnode, action, directions, type1, type2, ampm1, ampm2, speed1, speed2, lanes1, lanes2, feet1, feet2, parklanes1, parklanes2, buslanes1, buslanes2, sigic, cltl, rrgradex, tolldollars, modes, vclearance, and remove. It's alright if it has extra columns on top of that, but those 28 must be included. 
 
-The excel file must have 25 columns: tipid, anode, bnode, action, directions, type1, type2, ampm1, ampm2, speed1, speed2, lanes1, lanes2, feet1, feet2, parklanes1, parklanes2, sigic, cltl, rr_grade_sep, tolldollars, modes, tod, rep_anode, rep_bnode. It's alright if it has extra columns on top of that, but those 25 must be included. 
+The column 'remove' indicates rows to be dropped from the project table. Set remove = Y if you want to remove that row. 
 
 In templates, there is a template file called import_hwyproj_coding_template.xlsx which you can just fill in. 
 
@@ -52,4 +52,4 @@ output
 ### Notes
 
 1. This file maintains the highway project coding, but it can't add any TIPIDs which don't already exist in hwynet/hwyproj. If there's a new highway project TIPID, it has to be added to hwynet/hwyproj beforehand. 
-2. The output file base_project_table_errors.xlsx has the 25 required columns, so you can directly edit it to fix the errors, change the name to import_hwy_project_coding.xlsx, and then stick it in the input folder to be re-imported. 
+2. The output file base_project_table_errors.xlsx has the 28 required columns, so you can directly edit it to fix the errors, change the name to import_hwy_project_coding.xlsx, and then stick it in the input folder to be re-imported. 
