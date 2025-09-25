@@ -63,26 +63,14 @@ Action 1 modifies the links. This is pretty straightforward.
 
 In the project table, if there is an action 1 being applied to a link in 2016, and then an action 1 being applied to the same link in 2017, then when we push the base year up to 2016, the 2017 row will have a note saying that the link has been modified already. Also, for example, if action 1 changes the number of lanes to 3 in 2016, and it also changes the number of lanes to 3 in 2017, then 2017's lane change becomes 0 (as there are now already 3 lanes). 
 
-### Action 2- Replace
-
-Action 2 switches NEW_BASELINK from 0 to 1. 
-
-In the project table, if there is an action 2 being applied to a link in 2016, and then an action 2 being applied to the same link in 2017, then when we push the base year up to 2016, the latter row will have USE set to 0 (as when a link is replaced, it cannot be replaced again). 
-
-If there is an action 2 being applied to a link in 2016, and then an action 4 being applied to the same link as 2017, then when we push the base year up to 2016, the latter row will change from a 4 -> 1. If we replaced a link, we can't add it again; we can only modify it. 
-
 ### Action 3- Delete
 
 Action 3 switches NEW_BASELINK from 1 to 0. 
 
 In the project table, all further project-actions on that link will have USE set to 0. If a link is deleted, it can't be modified again, and if it's deleted, it can't be deleted again.
 
-A special case is that if Link A is deleted in 2016, and Link B replaces Link A in 2017, then when we push the base year up to 2016, replace becomes add (2->4). The code populates the action code 4 row with Link A's attributes before Link A is deleted. 
-
 ### Action 4- Add
 
 Action 4 switches NEW_BASELINK from 0 to 1. 
-
-In the project table, if there is action 4 being applied to a link in 2016, and an action 2 being applied to a link in 2017, then when we push the base year up to 2016, the latter row will have USE set to 0. 
 
 Further rows with action 4 on it will have their action code changed from 4 to 1 (as if we add a link we can't add it again, we can only modify it) and the attributes on the row will be changed accordingly. 
