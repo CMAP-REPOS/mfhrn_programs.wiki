@@ -4,9 +4,9 @@ Here, the base links and nodes will be checked, along with the project feature c
 
 ## Primary Key Check
 
-- **NODE IDs must be unique**- checks `hwynet\hwynet_node`. Nodes cannot share IDs. 
-- **ANODE-BNODE combos must be unique**- checks `hwynet\hwynet_arc`. One link cannot have ABB ANODE-BNODE-0 and another link ABB ANODE-BNODE-1. A link must have a unique ANODE-BNODE combo, and it must be in only 1 state (regular or existing). 
-- **TIPIDs must be unique** - checks `hwynet\hwyproj`. A TIPID must uniquely define a project.
+- **NODE IDs must be unique:** checks `hwynet\hwynet_node`. Nodes cannot share IDs. 
+- **ANODE-BNODE combos must be unique:** checks `hwynet\hwynet_arc`. One link cannot have ABB ANODE-BNODE-0 and another link ABB ANODE-BNODE-1. A link must have a unique ANODE-BNODE combo, and it must be in only 1 state (regular or existing). 
+- **TIPIDs must be unique:** checks `hwynet\hwyproj`. A TIPID must uniquely define a project.
 
 At the end of this stage, if there are violations, the program will be crashed. 
 
@@ -14,12 +14,18 @@ At the end of this stage, if there are violations, the program will be crashed.
 
 ### Node Check 
 
-- **Nodes must not be disconnected** - if a node does not appear as the ANODE or BNODE of any link, then it is disconnected. 
+- **Nodes must not be disconnected:** if a node does not appear as the ANODE or BNODE of any link, then it is disconnected. 
 
 ### Link Check
 
-- **ANODE and BNODE must be present in the node feature class** - A link must have valid end nodes. 
+- **ANODE and BNODE must be present in the node feature class:** A link must have valid end nodes. 
 - **ABB must be equal to ANODE-BNODE-BASELINK.**
-- **Links which share two common nodes must have DIRECTIONS == 1**: if link i is ANODE-BNODE and link j is BNODE-ANODE, then both i and j must have DIRECTIONS == 1.
+- **Links which share two common nodes must have DIRECTIONS == 1:** if link i is ANODE-BNODE and link j is BNODE-ANODE, then both i and j must have DIRECTIONS == 1.
+- **Rows must not violate domains:** all attributes must conform to the domains described in [[Highway Data]]. 
+- **DIRECTIONS should not be 0:** all links should have DIRECTIONS filled in.
+- **Skeleton links should not have coded information:** attributes which are modified by the project coding table should have their values set to the default.
+- **Regular links should have all required fields filled in:** TYPE1, AMPM1, THRULANES1, THRULANEWIDTH1, and MODES should all be filled in. TYPE1 will determine whether POSTEDSPEED1 is required. 
+- **Regular links with DIRECTIONS = 1 or 2 should not have unusable 2 attributes filled in:** TYPE2, AMPM2, POSTEDSPEED2, THRULANES2, THRULANEWIDTH2, PARKLANES2, and BUSLANES2 should all be 0. 
+- **Regular links with DIRECTIONS = 1 should not have PARKRES2 filled in.**
 
 TODO: check for multipart links
