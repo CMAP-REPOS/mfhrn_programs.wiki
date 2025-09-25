@@ -7,7 +7,6 @@ input
 `-- input_years.csv
 `-- 2_freight
     `-- MFN.gdb
-    `-- override_meso (shapefile)
 output
 `-- 1_travel
     `-- MHN_all.gdb
