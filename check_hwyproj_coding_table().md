@@ -25,16 +25,11 @@ Any violation of these will result in the USE field being set to 0.
 - **Rows must not violate domains**: all attributes must conform to the domains described in [[Highway Data]]. 
 - **Skeleton links must have ACTION_CODE = 4 applied to them:** conversely, regular links must have either action 1 or 3 applied to them.
 - **Links with ACTION_CODE = 3 must have all 0s:** there cannot be unusable attribute values on delete links (ACTION_CODE = 3). 
-
----
-
+- **NEW_TOLLDOLLARS should be valid:** it should either be a decimal or a string of eight decimals. 
 - **Links with ACTION_CODE = 4 must have required attributes filled in:** NEW_DIRECTIONS, NEW_TYPE1, NEW_AMPM1, NEW_THRULANES1, NEW_THRULANEWIDTH1, and NEW_MODES should always be filled in. NEW_TYPE1 will determine if NEW_POSTEDSPEED1 is needed. 
 - **Links with NEW_DIRECTIONS = 1 or 2 should not have unusable '2' attributes:** This is true no matter if the action is 1 or 4. 
-- **Links with NEW_DIRECTIONS = 3 should have all required '2' attributes filled in:** This is true no matter if the action is 1 or 4. NEW_TYPE2 will determine if NEW_POSTEDSPEED2 is needed. 
-- **Links with potential to become duplicates cannot have ACTION_CODE == 2 applied to them**: if a skeleton link is becoming a regular link, and it has a potential to become a duplicate, then ACTION_CODE == 4 must be used instead (so that NEW_DIRECTIONS can be checked.) 
-- **Links with potential to become duplicates cannot have NEW_DIRECTIONS > 1**: if both ANODE-BNODE and BNODE-ANODE exist in the base links, then they are not allowed to become bidirectional. 
-- **Links with ACTION_CODE = 1 must deal with this very specific situation:** if TYPE1 USED to be 7 and didn't have a POSTEDSPEED1, and there is a NEW_TYPE1, then there MUST be a NEW_POSTEDSPEED1. (this is also true of the '2' version). 
-
+- **Links with NEW_DIRECTIONS = 3 should have all required '2' attributes filled in:** This is true no matter if the action is 1 or 4. NEW_TYPE2 will determine if NEW_POSTEDSPEED2 is needed.
+- **Links with potential to become duplicates cannot have NEW_DIRECTIONS > 1**: if both ANODE-BNODE and BNODE-ANODE exist in the base links, then they are not allowed to become bidirectional.  
 
 Finally, a violation of these will result in warnings:
 
