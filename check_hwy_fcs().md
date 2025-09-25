@@ -19,8 +19,7 @@ At the end of this stage, if there are violations, the program will be crashed.
 ### Link Check
 
 - **ANODE and BNODE must be present in the node feature class** - A link must have valid end nodes. 
+- **ABB must be equal to ANODE-BNODE-BASELINK.**
 - **Links which share two common nodes must have DIRECTIONS == 1**: if link i is ANODE-BNODE and link j is BNODE-ANODE, then both i and j must have DIRECTIONS == 1.
 
 TODO: check for multipart links
-
-TODO: check for valid values for each row. 
