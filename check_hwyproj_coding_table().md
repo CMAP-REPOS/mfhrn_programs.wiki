@@ -23,10 +23,10 @@ Any violation of these will result in the USE field being set to 0.
 - **Each TIPID must reference a project in the hwyproj table.**
 - **Each ABB must reference an ABB in the hwynet/hwynet_arcs feature class.**
 - **Rows must not violate domains**: all attributes must conform to the domains described in [[Highway Data]]. 
-- **Skeleton links must have either action 2 or 4 applied to them:** conversely, regular links must have either action 1 or 3 applied to them.
-- **REP_ANODE + REP_BNODE should only be filled in for ACTION_CODE =  2.**
-- **Links with ACTION_CODE = 2 and 3 must have all 0s:** there cannot be unusable attribute values on replace links (ACTION_CODE = 2) or delete links (ACTION_CODE = 3). 
-- **Links with ACTION_CODE = 2 must have valid replace node values:** otherwise there is nothing to replace. 
+- **Skeleton links must have ACTION_CODE = 4 applied to them:** conversely, regular links must have either action 1 or 3 applied to them.
+- **Links with ACTION_CODE = 3 must have all 0s:** there cannot be unusable attribute values on delete links (ACTION_CODE = 3). 
+
+
 - **Links with ACTION_CODE = 4 must have required attributes filled in:** NEW_DIRECTIONS, NEW_TYPE1, NEW_AMPM1, NEW_THRULANES1, NEW_THRULANEWIDTH1, and NEW_MODES should always be filled in. NEW_TYPE1 will determine if NEW_POSTEDSPEED1 is needed. 
 - **Links with NEW_DIRECTIONS = 1 or 2 should not have unusable '2' attributes:** This is true no matter if the action is 1 or 4. 
 - **Links with NEW_DIRECTIONS = 3 should have all required '2' attributes filled in:** This is true no matter if the action is 1 or 4. NEW_TYPE2 will determine if NEW_POSTEDSPEED2 is needed. 
@@ -36,25 +36,7 @@ Any violation of these will result in the USE field being set to 0.
 
 Finally, a violation of these will result in warnings:
 
-- **Links with ACTION_CODE = 1 should not have all 0s:** If all the attributes are 0, then it isn't doing anything. This is let off with a warning because it's harmless, but it should be reviewed. 
-- **Links with potential duplication issues should be reviewed by hand:** While I have error checking in place, it might be best to review this by hand too. 
-
-### Valid Attribute Table  
-
-| Field | Range |
-|-------|---------------------------|
-|ACTION_CODE | 1, 2, 3, 4|
-|NEW_DIRECTIONS | 0, 1, 2, 3|
-|NEW_TYPE1&2 | 0, 1, 2, 3, 4, 5, 6, 7, 8|
-|NEW_AMPM1&2 | 0, 1, 2, 3, 4|
-|NEW_POSTEDSPEED1&2 | geq 0|
-|NEW_THRULANES1&2 | geq 0 |
-|NEW_THRULANESWIDTH1&2 | geq 0|
-|ADD_SIGIC| 0, 1|
-|ADD_CLTL| -1, 0, 1|
-|ADD_RRGRADECROSS| -1, 0, 1|
-|NEW_TOLLDOLLARS| geq 0|
-|NEW_MODES| 0, 1, 2, 3, 4, 5|
+- **Links with ACTION_CODE = 1 should not have all 0s:** If all the attributes are 0, then it isn't doing anything. This is let off with a warning because it's harmless, but it should be reviewed at some point. 
 
 ## Row Combination Check 
 
