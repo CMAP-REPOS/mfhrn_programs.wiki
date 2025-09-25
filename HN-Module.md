@@ -48,9 +48,10 @@ The diagram above describes the order which the methods should be called if you 
 2. **get_hwy_dfs():** reads hwylink_df, hwynode_df, hwyproj_df, and hwyproj_years_df from the data in current_gdb. 
 3. **del_rcs():** deletes the relationship classes specified by rel_classes out of current_gdb. 
 4. **copy_gdb_safe():** copies a gdb in a safe way (because arcpy's Copy occasionally crashes on me, T_T). 
-5. **get_field_domain_dict():** returns a dictionary like field:domain for all fields in a feature class. 
+5. **get_field_domain_dict():** returns a dictionary like field: domain for all fields in a feature class. 
 6. **get_domain_dicts():** returns two dictionaries: one dictionary for the coded value domains, and another dictionary for the range domains, of a geodatabase.
 7. **subset_to_projects():** sets the "USE" field of projects outside the chosen subset (like RSP) to 0, so that they won't be applied. 
 8. **copy_hwy_links():** copies the current highway links into the combined gdb. 
 9. **create_combined_gdb():** creates a gdb to store all the built highway networks, as well as project feature classes to easily verify how projects were applied.
 10. **[[hwy_forward_one_year()]]:** moves the highway base year up one year.
+11. **add_rcs:** adds relationship classes back into the current geodatabase. 
