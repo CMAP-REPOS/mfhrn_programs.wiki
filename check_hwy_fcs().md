@@ -27,5 +27,6 @@ At the end of this stage, if there are violations, the program will be crashed.
 - **Regular links should have all required fields filled in:** TYPE1, AMPM1, THRULANES1, THRULANEWIDTH1, and MODES should all be filled in. TYPE1 will determine whether POSTEDSPEED1 is required. 
 - **Regular links with DIRECTIONS = 1 or 2 should not have unusable 2 attributes filled in:** TYPE2, AMPM2, POSTEDSPEED2, THRULANES2, THRULANEWIDTH2, PARKLANES2, and BUSLANES2 should all be 0. 
 - **Regular links with DIRECTIONS = 1 should not have PARKRES2 filled in.**
+- **Regular links with DIRECTIONS = 3 should have all required 2 fields filled in:** TYPE2, AMPM2, THRULANES2, and THRULANEWIDTH2 should all be filled in. TYPE2 will determine whether POSTEDSPEED2 is required. 
 
 TODO: check for connectivity
