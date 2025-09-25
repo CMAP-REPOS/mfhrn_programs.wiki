@@ -32,4 +32,6 @@ At the end of this stage, if there are violations, the program will be crashed.
 - **VCLEARANCE should not be negative:** -1 is reserved as a value for the coding table which means "set to 0." 
 - **TOLLDOLLARS should be valid:** it should either be a decimal or a string of 8 decimals representing the 8 TODs. 
 
+## Connectivity Check
+
 TODO: check for connectivity
