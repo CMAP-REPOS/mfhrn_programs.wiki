@@ -14,5 +14,5 @@ This folder contains input data related to the highway and bus network.
 You MUST have MHN.gdb to run the scripts no matter what. 
 
 - `override_meso (shapefile)` - only necessary for running m_hwylink_meso_field.py
-- `import_hwyproj_coding.xlsx` - only relevant to m_hwyproj_coding.py 
+- `import_hwyproj_coding.xlsx` - only relevant to m_hwyproj_coding.py if you want to import new project coding
 - `subset_hwy_projects.csv` - only necessary for running u_export_future_networks.py or g_highway_files.py with the -s flag 
