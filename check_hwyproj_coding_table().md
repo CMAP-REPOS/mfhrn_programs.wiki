@@ -30,6 +30,7 @@ Any violation of these will result in the USE field being set to 0.
 - **Links with NEW_DIRECTIONS = 1 or 2 should not have unusable '2' attributes:** This is true no matter if the action is 1 or 4. 
 - **Links with NEW_DIRECTIONS = 3 should have all required '2' attributes filled in:** This is true no matter if the action is 1 or 4. NEW_TYPE2 will determine if NEW_POSTEDSPEED2 is needed.
 - **Links with potential to become duplicates cannot have NEW_DIRECTIONS > 1**: if both ANODE-BNODE and BNODE-ANODE exist in the base links, then they are not allowed to become bidirectional.  
+- **Coding should not be applied to centroid connectors.**
 
 Finally, a violation of these will result in warnings:
 
@@ -39,8 +40,8 @@ Finally, a violation of these will result in warnings:
 
 A violation of these will result in warnings:
 
-- **For any 1 skeleton link, if it's being both added and replaced it should be done carefully:** If, say, a link has both ACTION_CODE = 2 and ACTION_CODE = 4 being applied to it, please make sure you're comfortable with the interpretation of this behavior described in [[hwy_forward_one_year()]].
-- **If a skeleton link is replacing a regular link, usually the regular link is deleted with it**: In the vast majority of cases, if link A is replacing link B, then link A has 2 applied to it and link B has 3 applied to it. However, in some cases, link B does not have 3 applied to it. These cases are flagged in case you did, in fact, want to delete B. 
+- **Links which have multiple actions applied on it in one year should be reviewed:** for example, if a link has 2 actions applied in 2028, where one action sets the # of lanes to 2 and the other sets it to 3, this conflict should be resolved. 
+- **If a skeleton link does not have any project associated with it, this should be reviewed:** these 'dead' skeleton links 
 
 Note: it is possible for a row to have both of these warnings. Unfortunately, there is only room for 1 warning in the "PROCESS_NOTES" field.
 
