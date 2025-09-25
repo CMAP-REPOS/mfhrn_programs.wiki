@@ -2,7 +2,7 @@ The HN module refers to modules/HN.py. This file contains the HighwayNetwork cla
 
 ## Attributes
 
-13 attributes are defined. There are 6 final attributes which do not change, and 7 which get updated by the methods. 
+15 attributes are defined. There are 8 final attributes which do not change, and 7 which get updated by the methods. 
 
 ### Final Attributes
 
