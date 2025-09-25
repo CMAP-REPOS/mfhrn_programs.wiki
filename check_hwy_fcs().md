@@ -28,4 +28,4 @@ At the end of this stage, if there are violations, the program will be crashed.
 - **Regular links with DIRECTIONS = 1 or 2 should not have unusable 2 attributes filled in:** TYPE2, AMPM2, POSTEDSPEED2, THRULANES2, THRULANEWIDTH2, PARKLANES2, and BUSLANES2 should all be 0. 
 - **Regular links with DIRECTIONS = 1 should not have PARKRES2 filled in.**
 
-TODO: check for multipart links
+TODO: check for connectivity
