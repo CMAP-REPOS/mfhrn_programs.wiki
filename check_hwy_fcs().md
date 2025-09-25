@@ -4,19 +4,16 @@ Here, the base links and nodes will be checked, along with the project feature c
 
 ## Primary Key Check
 
-- **Each NODE ID must be unique**- checks `hwynet\hwynet_node`. Nodes cannot share IDs. 
+- **NODE IDs must be unique**- checks `hwynet\hwynet_node`. Nodes cannot share IDs. 
 - **ANODE-BNODE combos must be unique**- checks `hwynet\hwynet_arc`. One link cannot have ABB ANODE-BNODE-0 and another link ABB ANODE-BNODE-1. A link must have a unique ANODE-BNODE combo, and it must be in only 1 state (regular or existing). 
-- **Nodes must not be disconnected** - if a node does not appear as the ANODE or BNODE of any link, then it is disconnected. 
+- **TIPIDs must be unique** - checks `hwynet\hwyproj`. A TIPID must uniquely define a project.
+
 
 ## Links
 
 - **ANODE and BNODE must be present in the node feature class** - A link must have valid end nodes. 
-- 
+- **Nodes must not be disconnected** - if a node does not appear as the ANODE or BNODE of any link, then it is disconnected. 
 - **Links which share two common nodes must have DIRECTIONS == 1**: if link i is ANODE-BNODE and link j is BNODE-ANODE, then both i and j must have DIRECTIONS == 1.
-
-## Projects
-
-- **Each TIPID must be unique** - a TIPID must uniquely define a project.
 
 TODO: check for multipart links
 
