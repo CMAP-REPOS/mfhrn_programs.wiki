@@ -2,9 +2,9 @@ Here, the base links and nodes will be checked, along with the project feature c
 
 ![A diagram showing what check_hwy_fcs() checks.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/check_hwy1.png)
 
-## Nodes
+## Primary Key Check
 
-- **Each NODE ID must be unique**- nodes cannot share IDs. 
+- **Each NODE ID must be unique**- nodes cannot share IDs in `hwynet\hwynet_node`.
 - **Nodes must not be disconnected** - if a node does not appear as the ANODE or BNODE of any link, then it is disconnected. 
 
 ## Links
