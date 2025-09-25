@@ -14,11 +14,11 @@ At the end of this stage, if there are violations, the program will be crashed.
 
 ### Node Check 
 
-- **ANODE and BNODE must be present in the node feature class** - A link must have valid end nodes. 
+- **Nodes must not be disconnected** - if a node does not appear as the ANODE or BNODE of any link, then it is disconnected. 
 
 ### Link Check
 
-- **Nodes must not be disconnected** - if a node does not appear as the ANODE or BNODE of any link, then it is disconnected. 
+- **ANODE and BNODE must be present in the node feature class** - A link must have valid end nodes. 
 - **Links which share two common nodes must have DIRECTIONS == 1**: if link i is ANODE-BNODE and link j is BNODE-ANODE, then both i and j must have DIRECTIONS == 1.
 
 TODO: check for multipart links
