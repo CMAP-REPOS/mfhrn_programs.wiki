@@ -18,7 +18,9 @@ At the end of this stage, if there are violations, the program will be crashed.
 
 ### Link Check
 
+- **Links should not be multipart:** if a link is multipart, it should be redrawn. 
 - **ANODE and BNODE must be present in the node feature class:** a link must have valid end nodes. 
+- **The first point must be spatially equal to ANODE and the last point must be spatially equal to BNODE:** otherwise, the link should be redrawn. 
 - **ABB must be equal to ANODE-BNODE-BASELINK.**
 - **Links which share two common nodes must have DIRECTIONS == 1:** if link i is ANODE-BNODE and link j is BNODE-ANODE, then both i and j must have DIRECTIONS == 1.
 - **Rows must not violate domains:** all attributes must conform to the domains described in [[Highway Data]]. 
