@@ -1,0 +1,1 @@
+The HN module refers to modules/ETN.py. The file contains the EmmeTravelNetwork class, which describes the attributes and methods for an EmmeTravelNetwork object.
