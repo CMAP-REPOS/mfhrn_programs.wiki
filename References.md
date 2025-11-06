@@ -2,8 +2,8 @@ Helpful outside references:
 
 ### Wiki Pages
 
-- [MHN Page](http://wiki.cmap.local/mediawiki/index.php/MHN) - this wiki page documents the schema of the MHN. 
-- [MRN Page](http://wiki.cmap.local/mediawiki/index.php/Master_Rail_Network) - this wiki page documents the schema of the MRN. 
+- [MHN Wiki Page](http://wiki.cmap.local/mediawiki/index.php/MHN) - this wiki page documents the schema of the MHN. 
+- [MRN Wiki Page](http://wiki.cmap.local/mediawiki/index.php/Master_Rail_Network) - this wiki page documents the schema of the MRN. 
 - [Transit Coding Page](http://wiki.cmap.local/mediawiki/index.php/Coding_future_transit_routes_with_GTFS_base_year_data) - this wiki page elaborates on how to code future transit routes with GTFS base year data. 
 
 ### GitHub repositories
