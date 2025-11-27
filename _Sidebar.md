@@ -1,10 +1,7 @@
-### [[Home]]
-
-### [[Input]]
+- [[Home]]
+- [[Input]]
   - [[MHN]]
-
-### [[Scripts]]
+- [[Scripts]]
   - [[1_travel (scripts)]]
   - [[2_freight (scripts)]]
-
-### [[References]] 
+- [[References]] 
