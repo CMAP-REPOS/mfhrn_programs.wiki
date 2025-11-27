@@ -2,6 +2,8 @@
 
 ### [[Input]]
   - [[MHN]]
+  - [[MRN]]
+  - [[MFN]]
 
 ### [[Scripts]]
   - [[1_travel (scripts)]]
