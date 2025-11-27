@@ -2,9 +2,9 @@
 ### [[Input]]
 - [[MHN]]
 ### [[Scripts (travel)]]
-1. [[Create Bus Layers]]
-2. [[Export Future Highways]]
-3. [[Generate Highway Files]]
+1. [[Export Future Highways]]
+2. [[Generate Highway Files]]
+3. [[Create Bus Layers]]
 4. [[Generate Transit Files]]
 
 - [[Import Highway Project Coding]]
