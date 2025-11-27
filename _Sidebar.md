@@ -1,6 +1,6 @@
-[[Home]]
+# [[Home]]
 
-[[Input]]
+# [[Input]]
   - [[MHN]]
 - [[Scripts]]
   - [[1_travel (scripts)]]
