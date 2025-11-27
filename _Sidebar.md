@@ -4,7 +4,7 @@
 ### [[Scripts (travel)]]
 1. [[Export Future Highways]]
 2. [[Generate Highway Files]]
-3. [[Create Bus Scenarios]]
+3. [[Create Bus Layers]]
 4. [[Generate Transit Files]]
 
 - [[Import Highway Project Coding]]
