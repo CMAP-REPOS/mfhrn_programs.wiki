@@ -1,6 +1,5 @@
 ### [[Home]]
-### [[Input]]
-- [[MHN]]
+### [[About the MHN]]
 ### [[Scripts (travel)]]
 1. [[Export Future Highways]]
 2. [[Generate Highway Files]]
