@@ -69,7 +69,7 @@ There are 3 bus itinerary feature classes- base, present, and future.
 |15|F_MEAS|DOUBLE|    |    |0|Percentage of route already passed at ITIN_A (0-100)|
 |16|T_MEAS|DOUBLE|    |    |0|Percentage of route already passed at ITIN_B (0-100)|
 
-The strikethrough field LAYOVER is not used anymore (the value is always 3 minutes on the last line of a stop) and ZONE_FARE only applies to Metra. 
+The strikethrough field LAYOVER is not used anymore (the value is always 3 minutes on the last stop on a line) and ZONE_FARE only applies to Metra. 
 
 **These fields are specific to bus base/current and are derived from GTFS input**:
 
