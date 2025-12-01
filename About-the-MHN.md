@@ -17,3 +17,18 @@ Rectangles with rounded corners indicate feature classes (located in the hwynet 
 |9|**bus_current_itin**|Table|19|**rel_arcs_to_bus_future_itin**|Relationship Class (Simple)|
 |10|**bus_future_itin**|Table|20|**rel_nodes_to_parknride**|Relationship Class (Simple)|
 
+## Nodes (Point Feature Class)
+
+The nodes are defined by their unique node ID. 
+
+**For nodes, all of the fields are automatically calculated, and no manual updates should be made on this feature class!**
+
+|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
+|---|---|---|---|---|---|---|
+|1|**NODE**🔑 |LONG|   |   |NODE|Node ID|
+|2|POINT_X|DOUBLE|   |   |   |Generated x-coordinate|
+|3|POINT_Y|DOUBLE|   |   |   |Generated y-coordinate|
+|4|subzone17|LONG|   |   |SUBZONE|CMAP trip generation zone|
+|5|zone17|LONG|    |    |ZONE|CMAP modeling zone|
+|6|capzone17|LONG|    |    |CAPZONE|CMAP capacity zone|
+|7|IMArea|SHORT|    |    |BINARY|Illinois Vehicle Inspection and Maintenance Program area flag|
