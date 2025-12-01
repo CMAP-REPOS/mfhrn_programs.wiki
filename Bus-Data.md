@@ -79,3 +79,16 @@ The strikethrough field LAYOVER is not used anymore (the value is always 3 minut
 |12|~IMPUTED~|TEXT|1|IMPUTED|0|Flag indicating if segment was imputed|
 |13|DEP_TIME|LONG|    |    |0|Time departing from ITIN_A (seconds since midnight)|
 |14|ARR_TIME|LONG|    |    |0|Time arriving to ITIN_B (seconds since midnight)|
+
+## Park n' Ride (Table)
+
+This table stores information about park-n-ride locations serving Pace and CTA bus riders.
+
+|#|NAME|TYPE|LENGTH|DOMAIN|NOTE|
+|---|---|---|---|---|---|
+|1|FACILITY|TEXT|255|    |Name of park-n-ride facility|
+|2|NODE🔗|LONG|    |NODE|CMAP node number|
+|3|COST|SHORT|   |POSITIVE|Daily cost of parking at facility (cents)|
+|4|SPACES|SHORT|    |POSITIVE|Number of parking spaces at facility|
+|5|ESTIMATE|SHORT|   |BINARY|If data is verified (0) or just an estimate (1)|
+|6|SCENARIO|TEXT|20|    |Scenarios park-n-ride lot will be used in. Cannot be blank|
