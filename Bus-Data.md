@@ -28,11 +28,11 @@ Note: for base/current runs, HEADWAY describes the length of the TOD period that
 |#|NAME|TYPE|LENGTH|DOMAIN|NOTE|
 |---|---|---|---|---|---|
 |7|ROUTE_ID|TEXT|5|    |Actual CTA/Pace route number|
-|8|LONGNAME|TEXT|50|    |CTA/Pace route name|
+|8|~LONGNAME~|TEXT|50|    |CTA/Pace route name|
 |9|DIRECTION|TEXT|5|    |Direction of travel|
-|10|TERMINAL|TEXT|50|    |Name of bus destination|
+|10|~TERMINAL~|TEXT|50|    |Name of bus destination|
 |11|START|LONG|    |    |Start time (seconds after midnight)|
 |12|STARTHOUR|SHORT|    |HOUR|Hour of the day in which the run begins (0-23)|
-|13|AM_SHARE|DOUBLE|    |    |Proportion of run falling within the AM peak period (7 AM - 9 AM)|
+|13|~AM_SHARE~|DOUBLE|    |    |Proportion of run falling within the AM peak period (7 AM - 9 AM)|
 |14|FEEDLINE|TEXT|20|    |Unique ID based on raw GTFS data|
 
