@@ -1,4 +1,4 @@
-This page is an update of [MHN Wiki Page](http://wiki.cmap.local/mediawiki/index.php/MHN).
+This page is an update of the [MHN Wiki Page](http://wiki.cmap.local/mediawiki/index.php/MHN).
 
 ![A diagram of the schema of the MHN](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/docs/images/mhn_schema.png)
 
@@ -17,4 +17,3 @@ Rectangles with rounded corners indicate feature classes (located in the hwynet 
 |9|**bus_current_itin**|Table|19|**rel_arcs_to_bus_future_itin**|Relationship Class (Simple)|
 |10|**bus_future_itin**|Table|20|**rel_nodes_to_parknride**|Relationship Class (Simple)|
 
-We can think of the MHN in two layers. Layer 1 is the highway layer, and Layer 2 is the bus layer which is built on top of the highway layer. Logically, a road is a road no matter what, but a bus route is determined by the roads the bus can drive on. We want the schema to reflect this. 
