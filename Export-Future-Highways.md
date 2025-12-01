@@ -26,7 +26,9 @@ In templates, there is a template file called subset_hwy_projects_template.csv w
 There are 3 major steps in the script. 
 
 1. The feature classes (nodes, links, and projects) are checked for errors. If there are any errors with the feature classes, then the program will be crashed. 
-2. 
+2. The project coding table is checked for errors. If there are any rows with errors, the script will keep running, but a field called "USE" will be flagged (by setting it to 0 as opposed to 1) that this row is invalid, and the project coding in that row will not be applied. 
+3. 
+
 
 ### Output
 
