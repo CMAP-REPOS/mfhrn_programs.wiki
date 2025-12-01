@@ -79,7 +79,7 @@ The projects are defined by their unique TIPID.
 
 The project coding gets its TIPID values from the projects and its ABB values from the links. The project coding rows are defined by their unique TIPID - ABB combination. 
 
-**ABB is automatically calculated by the [[Maintain Highway Project Coding]] tool. Do not manually update!**
+**ABB is automatically calculated by the [[Import Highway Project Coding]] tool. Do not manually update!**
 
 **All fields are non-nullable.**
 
