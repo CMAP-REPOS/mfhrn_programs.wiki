@@ -36,3 +36,4 @@ Note: for base/current runs, HEADWAY describes the length of the TOD period that
 |13|~AM_SHARE~|DOUBLE|    |    |Proportion of run falling within the AM peak period (7 AM - 9 AM)|
 |14|FEEDLINE|TEXT|20|    |Unique ID based on raw GTFS data|
 
+The strikethrough fields (LONGNAME/ TERMINAL/ AM_SHARE) are legacy fields which do not have much use anymore. 
