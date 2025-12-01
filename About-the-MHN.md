@@ -19,7 +19,7 @@ Rectangles with rounded corners indicate feature classes (located in the hwynet 
 
 More information on the feature classes / tables is given below!
 
-# Nodes (Point Feature Class)
+## Nodes (Point Feature Class)
 
 The nodes are defined by their unique node ID. 
 
@@ -35,7 +35,7 @@ The nodes are defined by their unique node ID.
 |6|capzone17|LONG|    |    |CAPZONE|CMAP capacity zone|
 |7|IMArea|SHORT|    |    |BINARY|Illinois Vehicle Inspection and Maintenance Program area flag|
 
-# Links (Polyline Feature Class)
+## Links (Polyline Feature Class)
 
 The links get their ANODE and BNODE values from the node feature class. The links are defined by their unique ABB (calculated from ANODE-BNODE-BASELINK).
 
@@ -76,3 +76,18 @@ In the table below, PROJ refers to whether the field has a corresponding field i
 |36|BEARING|TEXT|3|X|BEARING|    |Simple bearing of link in from-to direction|
 
 In order to allow the toll to change during the day, the toll can be either saved as a decimal (for example, "0.25" to indicate that it's $0.25 the entire day) or a string of 8 decimals separated by spaces, (for example "0 0.16 0.24 0.16 0.12 0.16 0.24 0.16" to indicate that's it $0 at TOD 1, $0.16 at TOD 2468, $0.24 at TOD 37, and $0.12 at TOD 5). 
+
+## Projects (Polyline Feature Class)
+
+The projects are defined by their unique TIPID. 
+
+**TIPID and COMPLETION_YEAR do not allow null values.**
+
+|#|NAME|TYPE|LENGTH|DEFAULT|NOTE|
+|---|---|---|---|---|---|
+|1|**TIPID**🔑|TEXT|10|    |TIP project ID (in the format 00-00-0000)|
+|2|COMPLETION_YEAR|SHORT|    |9999|Completion year of project - 9999 if not used|
+|3|MCP_ID|TEXT|6|    |Major Capital Project ID number| 
+|4|RSP_ID|LONG|    |    |Regionally Significant Project ID number|
+|5|RCP_ID|LONG|    |    |Regional Capital Project ID number|
+|6|NOTES|TEXT|255|    |Notes to self|
