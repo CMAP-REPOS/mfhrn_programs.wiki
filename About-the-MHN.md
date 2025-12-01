@@ -91,3 +91,38 @@ The projects are defined by their unique TIPID.
 |4|RSP_ID|LONG|    |    |Regionally Significant Project ID number|
 |5|RCP_ID|LONG|    |    |Regional Capital Project ID number|
 |6|NOTES|TEXT|255|    |Notes to self|
+
+## Project Coding (Table)
+
+The project coding gets its TIPID values from the projects and its ABB values from the links. The project coding rows are defined by their unique TIPID - ABB combination. 
+
+**All fields are non-nullable.**
+
+|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|NOTE|
+|---|---|---|---|---|---|---|
+|1|**TIPID**🔑🔗|TEXT|10|    |    |TIP project ID (in the format 00-00-0000)|
+|2|**ABB**🔑🔗|TEXT|13|   |   |Link identifier|
+|3|ACTION_CODE|TEXT|1|   |ACTION|CMAP action code|
+|4|NEW_DIRECTIONS|TEXT|1|0|DIRECTIONS|New directions flag| 
+|5 & 6|NEW_TYPE1 & 2|TEXT|2|0|VDF|New type flag|
+|7 & 8|NEW_AMPM1 & 2|TEXT|1|0|AMPM|New AMPM flag|
+|9 & 10|NEW_POSTEDSPEED1 & 2|SHORT|    |0|POSITIVE|New posted speed limit|
+|11 & 12|NEW_THRULANES1 & 2|SHORT|    |0|POSITIVE|New # of driving lanes|
+|13 & 14|NEW_THRULANEWIDTH1 & 2|SHORT|    |0|POSITIVE|New width of lane (feet)|
+|15 & 16|ADD_PARKLANES1 & 2|SHORT|    |0|     |Add/remove parking lanes|
+|17 & 18|CHANGE_PARKRES1 & 2|TEXT|2|0|PARKRES|Change parking restriction|
+|19 & 20|ADD_BUSLANES1 & 2|SHORT|    |0|ADDBINARY|Add/remove bus lanes|
+|21|ADD_SIGIC|SHORT|    |0|ADDBINARY|Add/remove signal interconnect flag|
+|22|ADD_CLTL|SHORT|    |0|ADDBINARY|Add/remove bi-directional continuous left turn flag|
+|23|ADD_RRGRADECROSS|SHORT|    |0|ADDBINARY|Add/remove at-grade railroad crossing flag|
+|24|NEW_TOLLDOLLARS|TEXT|255|0|    |Change toll amount ($)|
+|25|NEW_MODES|TEXT|3|0|HWYMODE|New modes permitted on link|
+|26|NEW_VCLEARANCE|SHORT|    |0|VCLEARANCE|Overhead clearance (inches), 999 = ? above 162|
+
+Fields which start with **NEW**: When a link is modified (action 1), the link field will change only if that project field is not set to 0. When a link is added (action 4), the link will become that project field value no matter what. 
+
+The fields **NEW_VCLEARANCE** and **NEW_TOLLDOLLARS** are special in that putting the value of -1 sets the corresponding field to 0.
+
+Fields which start with **ADD**: When a link is modified (action 1) or added (action 4), the link field will have that project field value added to it. 
+
+Fields which start with **CHANGE**: Since the default value of the link field is "-", it acts a little differently than **NEW**. When a link is modified (action 1) or added (action 4), the link field will change only if that project field is not set to 0. 
