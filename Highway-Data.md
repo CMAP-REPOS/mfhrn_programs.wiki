@@ -1,6 +1,6 @@
 A diagram of the MHN is shown below, with bus-specific data grayed out. 
 
-![A diagram showing the highway data relationships.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/highway_data.png)
+![A diagram showing the highway data relationships.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/docs/images/highway_data.png)
 
 ## Nodes (Point Feature Class)
 
