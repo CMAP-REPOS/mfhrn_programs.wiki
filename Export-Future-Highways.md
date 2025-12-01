@@ -42,7 +42,7 @@ To elaborate on Step 3: This works as a for loop inside of a for loop. For examp
     -> 2021 -> 2022 -> 2023 -> 2024 -> 2025
 ```
 
-The outer for loop indicates what gdb is being worked on. `MHN_2015.gdb` gets copied to `MHN_2020.gdb`, and then `MHN_2020.gdb` gets copied to `MHN_2025.gdb`. Once the new geodatabase is created, the current geodatabase is set to that geodatabase. The inner for loop pushes up the base year. Once `MHN_2015.gdb` gets copied to `MHN_2020.gdb`, the base year is still 2015, so the base year then gets pushed up to 2016, then 2017, up to 2020. 
+The outer for loop indicates what gdb is being worked on. `MHN_2015.gdb` gets copied to `MHN_2020.gdb`, and then `MHN_2020.gdb` gets copied to `MHN_2025.gdb`. The inner for loop pushes up the base year. Once `MHN_2015.gdb` gets copied to `MHN_2020.gdb`, the base year is still 2015, so the base year then gets pushed up to 2016, then 2017, up to 2020. 
 
 ## Output
 
