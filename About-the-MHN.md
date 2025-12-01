@@ -19,7 +19,7 @@ Rectangles with rounded corners indicate feature classes (located in the hwynet 
 
 More information on the feature classes / tables is given below!
 
-## Nodes (Point Feature Class)
+# Nodes (Point Feature Class)
 
 The nodes are defined by their unique node ID. 
 
@@ -35,7 +35,7 @@ The nodes are defined by their unique node ID.
 |6|capzone17|LONG|    |    |CAPZONE|CMAP capacity zone|
 |7|IMArea|SHORT|    |    |BINARY|Illinois Vehicle Inspection and Maintenance Program area flag|
 
-## Links (Polyline Feature Class)
+# Links (Polyline Feature Class)
 
 The links get their ANODE and BNODE values from the node feature class. The links are defined by their unique ABB (calculated from ANODE-BNODE-BASELINK).
 
