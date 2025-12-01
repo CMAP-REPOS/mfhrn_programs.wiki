@@ -27,8 +27,8 @@ templates
 ```
 
 - **images** - this folder contains images which are shown in the README.md and the wiki.
-- **input** - this folder contains data which the programs use as input. NOTE: you must create the sub-directories! 
-  - **1_travel** - this contains input which is specific to travel modeling and involves the MHN/MRN.
+- **input** - this folder contains data which the programs use as input. **NOTE: YOU MUST CREATE THE SUBDIRECTORIES!**
+  - **1_travel** - this contains input which is specific to travel modeling and involves the MHN/MRN. 
   - **2_freight** - this contains input which is specific to freight modeling and involves the MFN.
 - **scripts** - this folder contains scripts for running the programs. 
   - **1_travel** - this contains scripts which are specific to travel modeling and involves information from the MHN/MRN. 
