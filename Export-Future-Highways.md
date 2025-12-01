@@ -1,4 +1,4 @@
-This page describes u_export_future_hwys.py, a utility to export future highway networks. To use this utility, run 
+This page describes 1_export_future_hwys.py, which exports future highway networks. To use this utility, run 
 
 `[path-to-utility]` with an optional -s (subset) flag if you only want certain projects to be built. 
 
@@ -19,3 +19,4 @@ input
 You need a csv file called input_years.csv and a copy of the MHN as MHN.gdb. If you only want certain projects to be built, you need a csv file called subset_hwy_projects.csv. 
 
 In templates, there is a template file called subset_hwy_projects_template.csv which you can just fill in. Put the TIPID-ABB combinations that you want built. You can put "all" in the ABB column as a shortcut to say "build everything in this project." 
+
