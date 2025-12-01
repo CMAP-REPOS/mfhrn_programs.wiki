@@ -4,7 +4,7 @@ This page describes 1_export_future_hwys.py, which exports future highway networ
 
 This utility is a translation of the [Export Future Network](https://github.com/CMAP-REPOS/mhn_programs/wiki/Export-Future-Network-%28Utilities%29-Tool) utility in the [mhn_programs](https://github.com/CMAP-REPOS/mhn_programs) repository, except you can generate multiple future networks. It does NOT work with bus data. 
 
-### Input
+## Input
 
 Ensure your input directory has this structure: 
 
@@ -21,7 +21,7 @@ You need a csv file called input_years.csv and a copy of the MHN as MHN.gdb. If 
 In templates, there is a template file called subset_hwy_projects_template.csv which you can just fill in. Put the TIPID-ABB combinations that you want built. You can put "all" in the ABB column as a shortcut to say "build everything in this project." 
 
 
-### Function
+## Function
 
 There are 3 major steps in the script. 
 
@@ -29,6 +29,7 @@ There are 3 major steps in the script.
 2. The project coding table is checked for errors. If there are any rows with errors, the script will keep running, but a field called "USE" will be flagged (by setting it to 0 as opposed to 1) that this row is invalid, and the project coding in that row will not be applied. 
 3. The future networks are built by applying the projects year by year, which can also be thought of as pushing the base year up year by year. 
 
+### Building up the networks 
 
 This works as a for loop inside of a for loop. For example, let's say that the build years specified were 2020 and 2025. Then this can be visualized as:
 
@@ -47,7 +48,7 @@ The outer for loop indicates what gdb is being worked on. `MHN_2015.gdb` gets co
 
 The inner for loop pushes up the base year. Once `MHN_2015.gdb` gets copied to `MHN_2020.gdb`, the base year is still 2015, so the base year then gets pushed up to 2016, then 2017, up to 2020. The base year is pushed up by the method [[hwy_forward_one_year()]]. If you want to modify my code, it is EXTREMELY important to understand that method. 
 
-### Output
+## Output
 
 ```
 output
