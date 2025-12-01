@@ -6,6 +6,8 @@ This utility is a translation of the [Export Future Network](https://github.com/
 
 ### Input
 
+Ensure your input directory has this structure: 
+
 ```
 input
 |-- input_years.csv
