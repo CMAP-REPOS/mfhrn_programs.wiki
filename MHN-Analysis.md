@@ -2,7 +2,7 @@
 
 The concept of the ArcGIS network is taken from graph theory. A graph consists of edges and nodes. There are two categories of graphs: directed and undirected. Intuitively, a transportation network is suited for a directed graph, ex. when you're driving down a road, you're driving a certain direction!
 
-![A directed graph and its undirected representation](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/graph_example.png)
+![A directed graph and its undirected representation](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/docs/images/graph_example.png)
 
 A directed graph is shown at the left of the figure. ANODE indicates the source node, and BNODE indicates the target node. The table below is the edge list of this graph. You can see that both edges 1->2 and 2->1 are stored. 
 
@@ -18,7 +18,7 @@ The base year is the year before any project is applied. All the regular links a
 
 The projects consist of an action code being applied to a base link. The project table is well maintained as long as the project hasn't been discontinued (completion year 9999). With my expanded definition of a skeleton link, we can represent the action codes as this: 
 
-![A graphic describing the project action codes](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/images/action_codes.png)
+![A graphic describing the project action codes](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/docs/images/action_codes.png)
 
 - **Action Code 1: Modify** - a regular link becomes a regular link with different attributes. 
 - **Action Code 3: Delete** - a regular link becomes a skeleton link. 
