@@ -1,1 +1,0 @@
-This file describes the input years and their corresponding scenarios. 
