@@ -34,3 +34,45 @@ The nodes are defined by their unique node ID.
 |5|zone17|LONG|    |    |ZONE|CMAP modeling zone|
 |6|capzone17|LONG|    |    |CAPZONE|CMAP capacity zone|
 |7|IMArea|SHORT|    |    |BINARY|Illinois Vehicle Inspection and Maintenance Program area flag|
+
+## Links (Polyline Feature Class)
+
+The links get their ANODE and BNODE values from the node feature class. The links are defined by their unique ABB (calculated from ANODE-BNODE-BASELINK).
+
+In the table below, PROJ refers to whether the field has a corresponding field in the highway project coding table. Skeleton links (where the baselink is 0) must have fields 7-28 set to the default (0 or in the case of parkres -), but can have information stored in fields 29-34. 
+
+**ANODE, BNODE, ABB, MILES, and BEARING are calculated automatically by the [[Incorporate Edits]] tool. Do not manually update!**
+
+**ANODE, BNODE, and SRA allows null values. Every other field is non-nullable.**
+
+|#|NAME|TYPE|LENGTH|DEFAULT|DOMAIN|PROJ|NOTE|
+|---|---|---|---|---|---|---|---|
+|1 & 2|ANODE & BNODE🔗|LONG|   |    |NODE|   |"From" and "To" node IDs|
+|3|BASELINK|TEXT|1|0|BASELINK|Y|Regular vs skeleton link|
+|4|**ABB**🔑|TEXT|13|   |   |Y|Link identifier (ANODE-BNODE-BASELINK)|
+|5|ROADNAME|TEXT|50|   |   |   |Name of road as string|
+|6|DIRECTIONS|TEXT|1|0|DIRECTIONS|Y|Link directions flag|
+|7 & 8|TYPE1 & 2|TEXT|2|0|VDF|Y|Volume displacement function flag|
+|9 & 10|AMPM1 & 2|TEXT|1|0|AMPM|Y|AMPM restriction flag|
+|11 & 12|POSTEDSPEED1 & 2|SHORT|   |0|POSITIVE|Y|Posted speed limit|
+|13 & 14|THRULANES1 & 2|SHORT|   |0|POSITIVE|Y|# of driving lanes|
+|15 & 16|THRULANEWIDTH1 & 2|SHORT|   |0|POSITIVE|Y|Width of lane (feet)|
+|17 & 18|PARKLANES1 & 2|SHORT|   |0|POSITIVE|Y|# of parking lanes|
+|19 & 20|PARKRES1 & 2|TEXT|2|-|PARKRES|Y|TOD parking restrictions, **coded separately for DIRECTIONS = 2**|
+|21 & 22|BUSLANES1 & 2|SHORT|    |0|BINARY|Y|Bus lane present- yes/no|
+|23|SIGIC|SHORT|    |0|BINARY|Y|Signal interconnect flag|
+|24|CLTL|SHORT|    |0|BINARY|Y|Bi-directional continuous left turn flag|
+|25|RRGRADECROSS|SHORT|    |0|BINARY|Y|At-grade railroad crossing flag|
+|26|TOLLDOLLARS|TEXT|255|0|    |Y| Toll amount ($)|
+|27|MODES|TEXT|3|0|HWYMODE|Y|Modes permitted on link|
+|28|VCLEARANCE|SHORT|    |0|VCLEARANCE|Y|Overhead clearance (inches), 999 = ? above 162|
+|29|NHSIC|SHORT|    |0|BINARY|    |National Highway System intermodal connector flag|
+|30|SRA|TEXT|6|    |SRA|    |Strategic Regional Arterial system route code|
+|31|CHIBLVD|SHORT|    |0|BINARY|    |Chicago boulevard system flag|
+|32|TOLLSYS|SHORT|    |0|BINARY|    |Current/future toll system link flag|
+|33|TRUCKRTE|TEXT|1|0|TRUCKRTE|    |Truck route code|
+|34|MESO|SHORT|    |0|BINARY|    |Meso-scale freight highway network flag|
+|35|MILES|DOUBLE|    |0|    |    |Link length in miles|
+|36|BEARING|TEXT|3|X|BEARING|    |Simple bearing of link in from-to direction|
+
+In order to allow the toll to change during the day, the toll can be either saved as a decimal (for example, "0.25" to indicate that it's $0.25 the entire day) or a string of 8 decimals separated by spaces, (for example "0 0.16 0.24 0.16 0.12 0.16 0.24 0.16" to indicate that's it $0 at TOD 1, $0.16 at TOD 2468, $0.24 at TOD 37, and $0.12 at TOD 5). 
