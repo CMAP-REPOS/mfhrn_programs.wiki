@@ -2,7 +2,7 @@ This page describes 1_export_future_hwys.py, which exports future highway networ
 
 `[path-to-utility]` with an optional -s (subset) flag if you only want certain projects to be built. 
 
-This utility is a translation of the [Export Future Network](https://github.com/CMAP-REPOS/mhn_programs/wiki/Export-Future-Network-%28Utilities%29-Tool) utility in the [mhn_programs](https://github.com/CMAP-REPOS/mhn_programs) repository, except you can generate multiple future networks. It does NOT work with bus data. 
+This script is a translation of the [Export Future Network](https://github.com/CMAP-REPOS/mhn_programs/wiki/Export-Future-Network-%28Utilities%29-Tool) utility in the [mhn_programs](https://github.com/CMAP-REPOS/mhn_programs) repository, except you can generate multiple future networks. It does NOT work with bus data. 
 
 ## Input
 
@@ -42,7 +42,9 @@ To elaborate on Step 3: This works as a for loop inside of a for loop. For examp
     -> 2021 -> 2022 -> 2023 -> 2024 -> 2025
 ```
 
-The outer for loop indicates what gdb is being worked on. `MHN_2015.gdb` gets copied to `MHN_2020.gdb`, and then `MHN_2020.gdb` gets copied to `MHN_2025.gdb`. The inner for loop pushes up the base year. Once `MHN_2015.gdb` gets copied to `MHN_2020.gdb`, the base year is still 2015, so the base year then gets pushed up to 2016, then 2017, up to 2020. 
+The outer for loop indicates what gdb is being worked on. `MHN_2015.gdb` gets copied to `MHN_2020.gdb`, and then `MHN_2020.gdb` gets copied to `MHN_2025.gdb`. 
+
+The inner for loop pushes up the base year. Once `MHN_2015.gdb` gets copied to `MHN_2020.gdb`, the base year is still 2015, so the base year then gets pushed up to 2016, then 2017, up to 2020. 
 
 ## Output
 
