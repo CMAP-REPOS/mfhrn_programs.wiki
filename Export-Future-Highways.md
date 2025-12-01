@@ -27,8 +27,25 @@ There are 3 major steps in the script.
 
 1. The feature classes (nodes, links, and projects) are checked for errors. If there are any errors with the feature classes, then the program will be crashed. 
 2. The project coding table is checked for errors. If there are any rows with errors, the script will keep running, but a field called "USE" will be flagged (by setting it to 0 as opposed to 1) that this row is invalid, and the project coding in that row will not be applied. 
-3. 
+3. The future networks are built by applying the projects year by year, which can also be thought of as pushing the base year up year by year. 
 
+
+This works as a for loop inside of a for loop. For example, let's say that the build years specified were 2020 and 2025. Then this can be visualized as:
+
+```
+--- 2015
+|
+|
+--> 2020 
+|   -> 2016 -> 2017 -> 2018 -> 2019 -> 2020
+|
+--> 2025 
+    -> 2021 -> 2022 -> 2023 -> 2024 -> 2025
+```
+
+The outer for loop indicates what gdb is being worked on. `MHN_2015.gdb` gets copied to `MHN_2020.gdb`, and then `MHN_2020.gdb` gets copied to `MHN_2025.gdb`. Once the new geodatabase is created, the current geodatabase is set to that geodatabase. 
+
+The inner for loop pushes up the base year. Once `MHN_2015.gdb` gets copied to `MHN_2020.gdb`, the base year is still 2015, so the base year then gets pushed up to 2016, then 2017, up to 2020. The base year is pushed up by the method [[hwy_forward_one_year()]]. If you want to modify my code, it is EXTREMELY important to understand that method. 
 
 ### Output
 
