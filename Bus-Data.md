@@ -37,3 +37,37 @@ Note: for base/current runs, HEADWAY describes the length of the TOD period that
 |14|FEEDLINE|TEXT|20|    |Unique ID based on raw GTFS data|
 
 The strikethrough fields (LONGNAME/ TERMINAL/ AM_SHARE) are legacy fields which do not have much use anymore. 
+
+**These fields are specific to bus future**:
+
+|#|NAME|TYPE|LENGTH|DEFAULT|NOTE|
+|---|---|---|---|---|---|
+|7|SCENARIO|TEXT|10|    |Scenarios bus line will be used in (ex. 234)|
+|8|REPLACE|TEXT|50|    |MODE-ROUTE_ID (s) which will be replaced by the future project, separated by colons. Only affects specified TOD|
+|9|REROUTE|TEXT|50|    |MODE-ROUTE_ID (s) which will be rerouted by the future project, separated by colons. Only affects specified TOD|
+|10|TOD|TEXT|10|0|Text string of affected time periods (0 indicates all)|
+|11|NOTES|TEXT|50|    |Optional additional information (such as TIPID)|
+
+## Bus Itineraries (Tables)
+
+There are 3 bus itinerary feature classes- base, present, and future. 
+
+**The fields in the following table are present for all 3 bus run feature classes.**
+
+|#|NAME|TYPE|LENGTH|DOMAIN|DEFAULT|NOTE|
+|---|---|---|---|---|---|---|
+|1|**TRANSIT_LINE**🔑🔗|TEXT|6|    |    |CMAP unique bus run ID|
+|2|**ITIN_ORDER**🔑|SHORT|    |POSITIVE|0|Order number of bus segment in itinerary, beginning with 1|
+|3|ITIN_A🔗|LONG|    |NODE|0|CMAP node number bus travels from|
+|4|ITIN_B🔗|LONG|    |NODE|0|CMAP node number bus travels to|
+|5|ABB🔗|TEXT|13|    |    |Unique link ID that bus travels on|
+|6|~LAYOVER~|SHORT|    |POSITIVE|0|Layover time (minutes) applied to ITIN_B|
+|7|DWELL_CODE|TEXT|1|DWELLCODE|0|Code for stops (corresponding Emme code), applied to ITIN_B|
+|8|~ZONE_FARE~|SHORT|    |POSITIVE|0|Incremental zone fare in cents|
+|9|LINE_SERV_TIME|FLOAT|    |    |0|Itinerary segment travel time (minutes)|
+|10|TTF|TEXT|1|TTF|1|Emme transit time function code|
+|15|F_MEAS|DOUBLE|    |    |0|Percentage of route already passed at ITIN_A (0-100)|
+|16|T_MEAS|DOUBLE|    |    |0|Percentage of route already passed at ITIN_B (0-100)|
+
+The strikethrough field LAYOVER is not used anymore (the value is always 3 minutes on the last line of a stop) and ZONE_FARE only applies to Metra. 
+
