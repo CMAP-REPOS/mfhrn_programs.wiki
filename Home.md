@@ -26,14 +26,12 @@ templates
 ```
 
 - **images** - this folder contains images which are shown in the README.md and the wiki.
-- **[[input]]** - this folder contains data which the programs use as input. 
-  - **[[1_travel (input)]]** - this contains input which is specific to travel modeling and involves the MHN/MRN.
-  - **[[2_freight (input)]]** - this contains input which is specific to freight modeling and involves the MFN.
-- **[[scripts]]** - this folder contains scripts for running the programs. 
-  - **[[1_travel (scripts)]]** - this contains scripts which are specific to travel modeling and involves information from the MHN/MRN. 
-  - **[[2_freight (scripts)]]** - this contains scripts which are specific to freight modeling and involves information from the MFN.
+- **input** - this folder contains data which the programs use as input. 
+  - **1_travel** - this contains input which is specific to travel modeling and involves the MHN/MRN.
+  - **2_freight** - this contains input which is specific to freight modeling and involves the MFN.
+- **scripts** - this folder contains scripts for running the programs. 
+  - **1_travel** - this contains scripts which are specific to travel modeling and involves information from the MHN/MRN. 
+  - **2_freight** - this contains scripts which are specific to freight modeling and involves information from the MFN.
 - **templates** - contains template input files. 
 
 After running the scripts, a folder called "output" will be created automatically. This will contain the output for the scripts. 
-
-**My goal is to make things so simple that unless you're planning on modifying my scripts, you don't need to know anything at all about them to use them.**
