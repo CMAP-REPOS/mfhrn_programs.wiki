@@ -17,6 +17,8 @@ Rectangles with rounded corners indicate feature classes (located in the hwynet 
 |9|**bus_current_itin**|Table|19|**rel_arcs_to_bus_future_itin**|Relationship Class (Simple)|
 |10|**bus_future_itin**|Table|20|**rel_nodes_to_parknride**|Relationship Class (Simple)|
 
+More information on the feature classes / tables is given below!
+
 ## Nodes (Point Feature Class)
 
 The nodes are defined by their unique node ID. 
