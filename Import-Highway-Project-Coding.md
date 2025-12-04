@@ -4,3 +4,19 @@ This page describes import_hwyproj_coding.py, which imports highway project codi
 
 This script is a translation of the [Import Highway Projects](https://github.com/CMAP-REPOS/mhn_programs/wiki/Import-Highway-Projects-Tool) tool in the [mhn_programs](https://github.com/CMAP-REPOS/mhn_programs) repository. 
 
+## Input
+
+```
+input
+|-- input_years.csv
+`-- 1_travel
+    `-- MHN.gdb
+    |-- import_hwyproj_coding.xlsx
+```
+
+You need a csv file called input_years.csv to specify the scenario years and a copy of the MHN as MHN.gdb. (While the scenario years are not logically relevant here, it is required for the code to work.)
+
+If you just want to check the validity of the project table, you do not need import_hwyproj_coding.xlsx. However, if you do want to import new project coding, you must have an excel file called import_hwyproj_coding.xlsx. There are 28 required columns in this excel file, and in the templates directory, there is a template file called import_hwyproj_coding_template.xlsx which you can just fill in. 
+
+The column "remove" indicates rows to be dropped from the project table. Set remove = Y if you want to remove that row. 
+
