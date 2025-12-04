@@ -73,5 +73,5 @@ output
 
 ## Notes
 
-1. Because of the way the script checks for errors, project coding can only be successfully added when the project already exists in the hwynet/hwyproj feature class (TIPID exists). If adding a totally new project, make sure to manually add the TIPID into hwynet/hwyproj first (creating a row with a null geometry). 
+1. Because of the way the script checks for errors, project coding can only be successfully added when the project already exists in the hwynet/hwyproj feature class. This means that the TIPID must already be in that feature class. If adding a totally new project, make sure to manually add the TIPID into hwynet/hwyproj first (creating a row with a null geometry). 
 2. The output file base_project_table_errors.xlsx has the 28 required columns, so you can directly edit it to fix the errors, change the name to import_hwy_project_coding.xlsx, and then stick it in the input folder to be re-imported. 
