@@ -2,7 +2,7 @@ This page describes 1_export_future_hwys.py, which exports future highway networ
 
 `[path-to-tool]` with an optional -s (subset) flag if you only want certain projects to be built. 
 
-This script is a translation of the [Export Future Network](https://github.com/CMAP-REPOS/mhn_programs/wiki/Export-Future-Network-%28Utilities%29-Tool) utility in the [mhn_programs](https://github.com/CMAP-REPOS/mhn_programs) repository, except you can generate multiple future networks. It does NOT work with bus data. 
+This script is a translation of the [Export Future Network](https://github.com/CMAP-REPOS/mhn_programs/wiki/Export-Future-Network-%28Utilities%29-Tool) utility in the [mhn_programs](https://github.com/CMAP-REPOS/mhn_programs) repository, except you can generate multiple future networks. 
 
 ## Input
 
