@@ -68,7 +68,7 @@ output
 1. The script outputs a new geodatabase called MHN_{base}.gdb. For example, if the base year is 2015, then it will be called MHN_2015.gdb. 
 2. The script outputs the file base_feature_class_errors.txt **IF AND ONLY IF** there were issues with the base feature classes.
 3. The script outputs the file import_project_coding_errors.csv **IF AND ONLY IF** the projects were not successfully imported. The csv file will contain the unusable rows. 
-4. The script outputs the files base_project_table_errors.txt and base_project_table_errors.xlsx if the projects were successfully imported- the text file will contain a summary of errors and warnings, and the excel file will have the rows with errors and warnings. 
+4. The script outputs the files base_project_table_errors.txt and base_project_table_errors.xlsx if the projects were successfully imported- the text file will contain a summary of errors and warnings about the project coding rows, and the excel file will have the project coding rows with errors and warnings. 
 5. The scripts outputs the file removed_projects.txt, which contains information on projects which no longer have corresponding coding. 
 
 ## Notes
