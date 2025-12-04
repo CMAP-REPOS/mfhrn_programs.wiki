@@ -24,11 +24,10 @@ The column "remove" indicates rows to be dropped from the project table. Set rem
 
 ## Function
 
-There are 3 major steps in the script.
+There are 4 major steps in the script.
 
-1. The feature classes (nodes, links, and projects) are checked for errors. If there are any errors with the feature classes, then the program will be crashed.
-2. If there is new project coding to import, the project coding will be imported. 
+### Step 1
+The feature classes (nodes, links, and projects) are checked for errors. If there are any errors with the feature classes, then the program will be crashed.
 
- LALALA
-
-3. askfdlsk
+### Step 2
+If there is new project coding to import, the project coding will be imported. 
