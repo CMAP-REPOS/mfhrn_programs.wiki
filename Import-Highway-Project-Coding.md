@@ -46,6 +46,10 @@ The imported rows are then divided into 3 groups.
 
 ### Step 3
 
-The project coding table is checked for errors. If there are any rows with errors, the script will keep running, but a field called "USE" will be flagged (by setting it to 0 as opposed to 1) that this row is invalid.
+The project coding table is checked for errors. If there are any rows with errors, the script will keep running, but a field called "USE" will be flagged (by setting it to 0 as opposed to 1) that this row is invalid. 
+
+### Step 4
+
+
 
 
