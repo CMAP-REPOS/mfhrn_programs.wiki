@@ -50,6 +50,8 @@ The project coding table is checked for errors. If there are any rows with error
 ### Step 4 - Finalize Highway Data
 The project coding table drops all invalid rows (where USE = 0). The project feature class has its geometry recalculated with the rows of hwyproj_coding which were kept. If a project no longer has a single valid corresponding row in the project coding table, then it is written to a file called removed_projects.txt. 
 
+More cleanup is done (removing temporary fields + adding relationship classes).
+
 
 
 
