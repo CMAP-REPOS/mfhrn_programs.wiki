@@ -24,13 +24,13 @@ In templates, there is a template file called subset_hwy_projects_template.csv w
 
 There are 3 major steps in the script. 
 
-### Step 1
+### Step 1 - Check Feature Classes
 The feature classes (nodes, links, and projects) are checked for errors. If there are any errors with the feature classes, then the program will be crashed. 
 
-### Step 2
+### Step 2 - Check Project Coding Table
 The project coding table is checked for errors. If there are any rows with errors, the script will keep running, but a field called "USE" will be flagged (by setting it to 0 as opposed to 1) that this row is invalid, and the project coding in that row will not be applied. 
 
-### Step 3
+### Step 3 - Build Future Networks
 The future networks are built by applying the projects year by year, which can also be thought of as pushing the base year up year by year. 
 
 This works as a for loop inside of a for loop. For example, let's say that the build years specified were 2020 and 2025. Then this can be visualized as:
