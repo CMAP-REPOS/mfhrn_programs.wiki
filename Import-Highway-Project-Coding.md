@@ -36,7 +36,7 @@ If there is new project coding to import, the project coding will be imported.
 2. ANODE-BNODE must correspond to a valid link in the highway network (so that ABB can be calculated). 
 3. Each row must be uniquely identifiable by its TIPID-ABB combination. 
 
-If any of the rows fail, the program crashes. Offending rows will be written to `import_project_coding_errors.csv`.
+If any of the rows fail, the program crashes. Offending rows will be written to a file called import_project_coding_errors.csv.
 
 The imported rows are then divided into 3 groups. 
 
