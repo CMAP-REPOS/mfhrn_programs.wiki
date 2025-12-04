@@ -6,6 +6,8 @@ This script is a translation of the [Import Highway Projects](https://github.com
 
 ## Input
 
+Ensure your input directory has this structure:
+
 ```
 input
 |-- input_years.csv
