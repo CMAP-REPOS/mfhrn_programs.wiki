@@ -71,6 +71,6 @@ output
 
 1. The script outputs a new geodatabase called MHN_{base}.gdb. For example, if the base year is 2015, then it will be called MHN_2015.gdb.
 2. The script outputs the file base_feature_class_errors.txt **IF AND ONLY IF** there were issues with the base feature classes.
-3. The script outputs the files base_project_table_errors.txt and base_project_table_errors.xlsx - the text file contains a summary of errors and warnings, and the excel file contains the rows with errors and warnings. 
+3. The script outputs the files base_project_table_errors.txt and base_project_table_errors.xlsx - the text file contains a summary of errors and warnings about the project coding rows, and the excel file contains the rows with errors and warnings. 
 4. The script outputs a new geodatabase called MHN_{year}.gdb for every specified build year. For example, if the years were 2020 and 2025, then there would be MHN_2020.gdb and MHN_2025.gdb. As indicated by the name, the network has been built to the year in the geodatabase. 
 5. All the useful information in the other geodatabases is combined into MHN_all.gdb. 
