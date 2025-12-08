@@ -6,4 +6,4 @@ This script is a translation of the [Generate Highway Files](https://github.com/
 
 ## Input
 
-**Note: Before you run this tool, you MUST have already ran the [[Export Future Networks]] tool, so that your output folder already contains MHN_all.gdb.** 
+**Note: Before you run this tool, you MUST have already ran the [[Export Future Highways]] tool, so that your output folder already contains MHN_all.gdb.** 
