@@ -6,4 +6,30 @@ This script is a translation of the [Generate Highway Files](https://github.com/
 
 ## Input
 
-**Note: Before you run this tool, you MUST have already ran the [[Export Future Highways]] tool, so that your output folder already contains MHN_all.gdb.** 
+**Note: Before you run this tool, you MUST have already have run the [[Export Future Highways]] tool, so that your output folder already contains MHN_all.gdb.** 
+
+```
+input
+`-- input_years.csv
+output
+`-- 1_travel
+    `-- MHN_all.gdb
+```
+
+## Function
+
+This script simply translates the already built highway network into text files suitable for importing into EMME. 
+
+## Output
+
+```
+output
+`-- 1_travel
+    `-- highway
+        `-- {scen_1}00
+        `-- {scen_2}00
+        *
+        *
+        *
+```
+
