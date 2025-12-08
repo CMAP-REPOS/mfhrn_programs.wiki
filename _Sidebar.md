@@ -6,7 +6,7 @@
 - [[MHN Coding]]
 - [[MHN Analysis]]
 
-### [[Scripts (travel)]]
+### Scripts (travel)
 1. [[Export Future Highways]]
 2. [[Generate Highway Files]]
 3. [[Create Bus Layers]]
@@ -15,6 +15,6 @@
 - [[Import Highway Project Coding]]
 - [[Incorporate Edits]]
 
-### [[Scripts (freight)]]
+### Scripts (freight)
 
 ### [[References]] 
