@@ -33,3 +33,6 @@ output
         *
 ```
 
+A directory called highway will be created. Inside will be a subdirectory for each scenario specified in the input- such as 100 for scenario 1, 200 for scenario 2, etcetera. 
+
+For each scenario, 2 link files and 2 node files will be generated for each TOD (with extensions l1, l2, n1, and n2, where "1" files are for required attributes and "2" files are for extra attributes). Additionally for each scenario, a linkshape file will be created containing the coordinates of the vertices of each link which exists in that scenario. 
