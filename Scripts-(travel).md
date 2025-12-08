@@ -1,3 +1,3 @@
-This directory contains scripts for freight modeling.
+This directory contains scripts for travel modeling.
 
-![Image of modeling path](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/docs/images/travel_concept.png)
+![A diagram showing the path travel modeling takes.](https://github.com/CMAP-REPOS/mfhrn_programs/blob/main/docs/images/travel_concept.png)
