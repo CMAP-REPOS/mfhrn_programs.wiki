@@ -30,3 +30,10 @@ The script runs in two main steps. The first step is not concerned with scenario
 4. For representative runs, the corresponding itinerary is imported into the GDB and checked for errors. Itinerary gaps and false links are noted and written to the error file error_file_1.txt.
 5. We can think of the bus_future feature class as already being in its collapsed state. The corresponding future itineraries are imported and checked for errors the same way as the GTFS itineraries, with itinerary gaps and false links being noted and written to the error file error_file_1.txt.
 6. The park and ride nodes are imported into the GDB. 
+
+## Step 2 - Create Bus Layers
+
+For each scenario and transit TOD:
+
+1. The available highway network is found. This is the collection of links and nodes which are available in that scenario and at that TOD. Buses can only travel on the links on this network.
+2. The GTFS runs are combined with the added and replaced future runs (added -> the run is added, replaced -> this new run replaces old runs with the specified MODE-ROUTE_ID combination). For added and replaced runs, the headway is calculated through a rather convoluted process. 
