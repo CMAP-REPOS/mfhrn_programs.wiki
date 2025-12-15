@@ -36,4 +36,4 @@ The script runs in two main steps. The first step is not concerned with scenario
 For each scenario and transit TOD:
 
 1. The available highway network is found. This is the collection of links and nodes which are available in that scenario and at that TOD. Buses can only travel on the links on this network.
-2. The GTFS runs are combined with the added and replaced future runs (added -> the run is added, replaced -> this new run replaces old runs with the specified MODE-ROUTE_ID combination). For added and replaced runs, the headway is calculated through a rather convoluted process. 
+2. The GTFS runs are combined with the added and replaced future runs (added means that the run is added, replaced means that this new run replaces old runs with the specified MODE-ROUTE_ID combination). For added and replaced runs, the headway is calculated through a rather convoluted process. 
