@@ -18,7 +18,7 @@ output
 
 ## Function
 
-This script simply translates the already built highway network into text files suitable for importing into EMME. 
+This script simply translates the already built highway networks into text files suitable for importing into EMME. 
 
 ## Output
 
