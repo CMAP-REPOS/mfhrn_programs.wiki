@@ -10,7 +10,7 @@ This script is a translation of the [Generate Highway Files](https://github.com/
 
 ```
 input
-`-- input_years.csv
+|-- input_years.csv
 output
 `-- 1_travel
     `-- MHN_all.gdb
