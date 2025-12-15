@@ -10,7 +10,7 @@ This script is a translation of the first half of the [Generate Transit Files](h
 
 ```
 input
-`-- input_years.csv
+|-- input_years.csv
 `-- 1_travel
     `-- MHN.gdb
 output
