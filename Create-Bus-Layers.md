@@ -38,4 +38,4 @@ For each scenario and transit TOD:
 1. The available highway network is found. This is the collection of links and nodes which are available in that scenario and at that TOD. Buses can only travel on the links on this network.
 2. The GTFS runs are combined with the added and replaced future runs (added means that the run is added, replaced means that this new run replaces old runs with the specified MODE-ROUTE_ID combination). For added and replaced runs, the headway is calculated through a rather convoluted process. 
 3. The corresponding itineraries are modified to satisfy the following requirements:
-   1. lalala
+   - If the MODE-ROUTE_ID specifies that the line should be rerouted, a reroute is performed. Lines which were unable to be rerouted are written to error_file_2.txt. 
