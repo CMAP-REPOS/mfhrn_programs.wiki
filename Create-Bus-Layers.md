@@ -39,3 +39,9 @@ For each scenario and transit TOD:
 2. The GTFS runs are combined with the added and replaced future runs (added means that the run is added, replaced means that this new run replaces old runs with the specified MODE-ROUTE_ID combination). For added and replaced runs, the headway is calculated through a rather convoluted process. 
 3. The corresponding itineraries are modified to satisfy the following requirements:
    - If the MODE-ROUTE_ID specifies that the line should be rerouted, a reroute is performed. Lines which were unable to be rerouted are written to error_file_2.txt. 
+   - If either the first node or the last node of the line is not found in the network, it will be replaced by the nearest available node. Lines where the first node or last node could not be replaced will be written to error_file_2.txt.
+   - For consecutive links of the itinerary which are not in the network, shortest paths will be calculated to fill them in. Lines where no shortest path is available will be written to error_file_2.txt.
+
+For each scenario overall:
+
+1. The park and ride nodes are selected for that scenario. A set of scenario nodes are created, meaning nodes which are available in that scenario at all times of day. If a park and ride node is not in that set of scenario nodes, the closet node **in the same zone** will be used as a replacement. If a replacement node cannot be found, this will be written to error_file_2.txt.
