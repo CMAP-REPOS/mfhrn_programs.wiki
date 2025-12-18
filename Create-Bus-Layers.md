@@ -45,3 +45,6 @@ For each scenario and transit TOD:
 For each scenario overall:
 
 1. The park and ride nodes are selected for that scenario. A set of scenario nodes are created, meaning nodes which are available in that scenario at all times of day. If a park and ride node is not in that set of scenario nodes, the closet node **in the same zone** will be used as a replacement. If a replacement node cannot be found, this will be written to error_file_2.txt.
+
+## Output
+
