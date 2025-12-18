@@ -62,4 +62,9 @@ output
         |-- error_file_2.txt
 ```
 
-A directory called bus_network will be created. 
+A directory called bus_network will be created. Everything else is created inside of it.
+
+1. A geodatabase called collapsed_routes.gdb will be created which contains the collapsed routes as described by Step 1 - Collapse Bus Routes. 
+2. A geodatabase will be created for each specified scenario as described by Step 2 - Create Bus Layers. Each of the geodatabases will contain the lines, itineraries, highway links + necessary park and ride nodes that applies to that scenario. 
+3. An error file called error_file_1.txt will be created that describes anything that went wrong while collapsing the bus routes.
+4. An error file called error_file_2.txt will be created that describes anything that went wrong while creating the bus layers. 
