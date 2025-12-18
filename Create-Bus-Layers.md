@@ -48,3 +48,18 @@ For each scenario overall:
 
 ## Output
 
+```
+output
+`-- 1_travel
+    `-- bus_network
+        `-- collapsed_routes.gdb
+        `-- SCENARIO_1.gdb
+        `-- SCENARIO_2.gdb
+        *
+        *
+        *
+        |-- error_file_1.txt
+        |-- error_file_2.txt
+```
+
+A directory called bus_network will be created. 
