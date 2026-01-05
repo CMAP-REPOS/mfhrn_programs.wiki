@@ -23,5 +23,8 @@ To run this script, you must have already run u_export_future_hwys.py from the 1
 3. The centroid nodes and logistic nodes are merged into a feature class called special_nodes
 4. The highway nodes (hwynode_all) are joined to their corresponding mesozones (Meso_External_CMAP_merge) which creates a new feature class (hwynode_zone). If anything goes wrong in this part, it's written to meso_join_errors.txt.
 5. For the years specified in the input csv, this method copies the highway links into a feature dataset called hwylinks_meso and subsets to the links which (1) exist in that year (NEW_BASELINK = 1), (2) are part of the meso-scale freight highway network (MESO = 1), and (3) are not centroid connectors (TYPE1 != 6).  
+6. With networkx's function to determine connected components, hanging nodes and links (nodes and links which are not connected to the rest of the meso network) are discovered and marked. 
+7. A feature dataset called conn_links is created. For each of the build years, the special nodes in the special_nodes feature class are connected to the ANODE of the nearest non-hanging link. 
+8. For the final network, a feature dataset called final_links is created. For each of the build years, non-hanging highway links are written into a feature class, as well as connector links. A feature dataset called final_nodes is created. For each of the build years, relevant nodes are written into a feature class. 
 
 ### Output
