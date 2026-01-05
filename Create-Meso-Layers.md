@@ -22,6 +22,6 @@ To run this script, you must have already run u_export_future_hwys.py from the 1
 2. Within that GDB, the required feature classes from the MFN are copied into a feature dataset called meso_info 
 3. The centroid nodes and logistic nodes are merged into a feature class called special_nodes
 4. The highway nodes (hwynode_all) are joined to their corresponding mesozones (Meso_External_CMAP_merge) which creates a new feature class (hwynode_zone). If anything goes wrong in this part, it's written to meso_join_errors.txt.
-
+5. For the years specified in the input csv, this method copies the highway links into a feature dataset called hwylinks_meso and subsets to the links which (1) exist in that year (NEW_BASELINK = 1), (2) are part of the meso-scale freight highway network (MESO = 1), and (3) are not centroid connectors (TYPE1 != 6).  
 
 ### Output
