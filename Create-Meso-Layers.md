@@ -18,4 +18,10 @@ To run this script, you must have already run u_export_future_hwys.py from the 1
 
 ### Function
 
+1. MHN_all.gdb is copied to a GDB called MFHN_all.gdb
+2. Within that GDB, the required feature classes from the MFN are copied into a feature dataset called meso_info 
+3. The centroid nodes and logistic nodes are merged into a feature class called special_nodes
+4. The highway nodes (hwynode_all) are joined to their corresponding mesozones (Meso_External_CMAP_merge) which creates a new feature class (hwynode_zone). If anything goes wrong in this part, it's written to meso_join_errors.txt.
+
+
 ### Output
