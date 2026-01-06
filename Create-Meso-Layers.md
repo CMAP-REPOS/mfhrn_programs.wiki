@@ -4,6 +4,8 @@ This page describes 1_create_meso_layers.py, a script which creates link and nod
 
 ### Input
 
+**Note: Before you run this tool, you MUST have already have run the [[Export Future Highways]] tool, so that your output folder already contains MHN_all.gdb.** 
+
 ```
 input
 |-- input_years.csv
@@ -13,8 +15,6 @@ output
 `-- 1_travel
     `-- MHN_all.gdb
 ```
-
-To run this script, you must have already run 1_export_future_hwys.py from the 1_travel folder. Make sure you are happy with your results.
 
 ### Function
 
