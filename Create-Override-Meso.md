@@ -6,7 +6,7 @@ This page describes create_override_meso.py, a script which creates a spatial ov
 input
 |-- input_years.csv
 `-- 1_travel
-    `-- MHN_all.gdb
+    `-- MHN.gdb
 ```
 
 ### Function
