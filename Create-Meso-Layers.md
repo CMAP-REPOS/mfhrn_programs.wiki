@@ -6,7 +6,7 @@ This page describes 1_create_meso_layers.py, a script which creates link and nod
 
 ```
 input
-`-- input_years.csv
+|-- input_years.csv
 `-- 2_freight
     `-- MFN.gdb
 output
